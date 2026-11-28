@@ -20,8 +20,17 @@ Variables de build:
 ```bash
 cp docker/.env.example docker/.env    # definir DB_PASSWORD
 docker compose -f docker/docker-compose.yml up -d --build
-curl -fsS http://127.0.0.1:8069/web/login >/dev/null && echo OK
 ```
+
+**Primer arranque:** la base de datos está vacía, así que `GET /web/login` devuelve 500 hasta que se
+inicialice. Es el comportamiento normal de Odoo, no un fallo de la imagen:
+
+```bash
+docker compose -f docker/docker-compose.yml run --rm odoo   odoo -d odoo -i base --without-demo=all --stop-after-init
+curl -fsS http://127.0.0.1:8069/web/login >/dev/null && echo OK   # ahora 200
+```
+
+El healthcheck apunta a `/web/health` (proceso + conexión a la base), no a `/web/login`.
 
 ## Instalar un módulo en una base nueva
 

@@ -1,0 +1,71 @@
+# Stack de referencia para la imagen ghcr.io/joserond0n/ventax:27 (Odoo 17.0 CE).
+# Secretos SOLO por entorno: cp docker/.env.example docker/.env
+name: ventax-27
+
+services:
+  db:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-odoo}
+      POSTGRES_USER: ${DB_USER:-odoo}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-odoo} -d ${DB_NAME:-odoo}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    mem_limit: 1g
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - dbnet
+
+  odoo:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        ODOO_SERIES: "17.0"
+        INSTALL_EXTRA_REQUIREMENTS: "${INSTALL_EXTRA_REQUIREMENTS:-1}"
+    image: ${IMAGE_REF:-ghcr.io/joserond0n/ventax:27}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      HOST: db
+      PORT: "5432"
+      USER: ${DB_USER:-odoo}
+      PASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
+    ports:
+      - "127.0.0.1:${HTTP_PORT:-8069}:8069"
+    volumes:
+      - odoo-data:/var/lib/odoo
+    mem_limit: 2g
+    cpus: "2.0"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    # read_only no es viable: Odoo escribe filestore y sesiones (ver docs/BUILD.md).
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8069/web/login >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 5s
+      start_period: 90s
+      retries: 5
+    networks:
+      - dbnet
+      - edge
+
+networks:
+  dbnet:
+    internal: true
+  edge: {}
+
+volumes:
+  db-data: {}
+  odoo-data: {}

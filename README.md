@@ -30,3 +30,22 @@ cp ../ventax27-server/config/odoo.conf.template /etc/odoo/odoo.conf   # exportar
 ```
 
 Detalle y límites: `docs/SNAPSHOT.md`.
+
+## Imagen Docker
+
+Rama **`27`** del repositorio `ventax` (serie Odoo 17.0 CE). Imagen: `ghcr.io/joserond0n/ventax:27`.
+
+```bash
+git clone -b 27 https://github.com/joserond0n/ventax.git ventax-27
+cd ventax-27
+docker build -f docker/Dockerfile -t ghcr.io/joserond0n/ventax:27 .
+cp docker/.env.example docker/.env && echo "DB_PASSWORD=$(openssl rand -hex 32)" >> docker/.env
+docker compose -f docker/docker-compose.yml up -d
+```
+
+Detalle y límites: `docs/BUILD.md`.
+
+## Ramas de este repositorio
+
+Cada rama es un snapshot completo e independiente de un proyecto desplegado (historias no
+relacionadas a propósito). La rama `main` solo contiene el índice del repositorio.

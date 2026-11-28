@@ -1,0 +1,12 @@
+# El contexto de build es la raíz del repo; solo entra lo necesario.
+*
+!addons_custom/
+!docker/
+!docker/Dockerfile
+!docker/odoo.conf
+!docker/requirements.txt
+**/__pycache__
+**/*.py[cod]
+**/node_modules
+**/*.zip
+**/*.tar.gz

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="ir_config_parameter_ollama_base_url" model="ir.config_parameter">
+        <field name="key">hm_ai_ollama.base_url</field>
+        <field name="value">http://localhost:11434/v1</field>
+    </record>
+</odoo>

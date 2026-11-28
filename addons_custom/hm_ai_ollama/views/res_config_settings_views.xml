@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_hm_ai_ollama" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.hm.ai.ollama</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="ai_app.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='ai_app']/block[@name='ai_providers']/setting[@id='google_provider']" position="after">
+                <setting id="ollama_provider" string="Use your own Ollama server" help="Provide your Ollama base URL. The API key is optional and only needed when your endpoint is protected." groups="base.group_system">
+                    <field name="ollama_enabled"/>
+                    <group invisible="not ollama_enabled">
+                        <div class="flex-grow-1 mb-2">
+                            <field name="ollama_base_url" placeholder="http://localhost:11434/v1" nolabel="1" class="w-100"/>
+                        </div>
+                        <div class="flex-grow-1">
+                            <field name="ollama_key" placeholder="Optional API key" password="True" nolabel="1" class="w-100"/>
+                        </div>
+                    </group>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

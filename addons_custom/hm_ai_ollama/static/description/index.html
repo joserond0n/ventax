@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>AI Ollama</title>
+</head>
+<body>
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h1 class="oe_slogan">AI Ollama</h1>
+            <h2 class="oe_slogan">Use Ollama as a provider for Odoo AI Agents</h2>
+            <p class="oe_mt32">
+                This module extends Odoo AI so your AI Agents can use models served by Ollama.
+                It is designed for teams that want to run local or remote Ollama models instead of relying only on hosted providers.
+            </p>
+        </div>
+    </section>
+
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h3>Features</h3>
+            <ul>
+                <li>Adds an <strong>Ollama</strong> provider in the <strong>AI &gt; Providers</strong> settings section.</li>
+                <li>Supports both <strong>local Ollama</strong> and <strong>remote Ollama-compatible endpoints</strong>.</li>
+                <li>Loads available models dynamically from the Ollama server.</li>
+                <li>Maps generic aliases such as <strong>qwen3</strong> or <strong>gemma4</strong> to installed local models when needed.</li>
+                <li>Integrates with the existing Odoo AI Agent flow without modifying the Odoo core module directly.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h3>How It Works</h3>
+            <p>
+                After installation, open the AI settings page and configure the Ollama base URL.
+                The module fetches available models from the configured Ollama server and makes them available in the AI Agent model selection.
+            </p>
+            <p>
+                If your server exposes models such as <strong>qwen3:8b</strong>, <strong>gemma4:e4b</strong>, or similar variants,
+                those models can be selected directly by Odoo AI Agents.
+            </p>
+        </div>
+    </section>
+
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h3 class="oe_slogan">Configuration</h3>
+            <div class="oe_span6">
+                <p>
+                    Typical local setup:
+                </p>
+                <pre>
+Ollama base URL: http://localhost:11434/v1
+Optional API key: empty
+                </pre>
+            </div>
+            <div class="oe_span6">
+                <p>
+                    Typical remote setup:
+                </p>
+                <pre>
+Ollama base URL: https://your-ollama-host.example.com/v1
+Optional API key: set if your endpoint is protected
+                </pre>
+            </div>
+        </div>
+    </section>
+
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h3 class="oe_slogan">Screenshot</h3>
+            <div class="oe_demo oe_picture oe_screenshot">
+                <img src="main_screenshot.png" alt="HM AI Ollama screenshot">
+            </div>
+        </div>
+    </section>
+
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h3>Notes</h3>
+            <ul>
+                <li>This module depends on <strong>ai_app</strong>.</li>
+                <li>Your Ollama server must already be running and reachable from Odoo.</li>
+                <li>Model availability depends on what is installed on the target Ollama server.</li>
+            </ul>
+        </div>
+    </section>
+</body>
+</html>

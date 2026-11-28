@@ -1,0 +1,16 @@
+Migration notes for Odoo 19:
+- Manifest updated with 'odoo': '19.0', 'application': False and 'auto_install': False.
+- Ensured 'requests' is listed in requirements.txt and as external python dependency in manifest.
+- Replaced usage of get_module_root with filesystem computation for module_dir to be robust across Odoo versions.
+- The module contains controllers exposing an HTTP JSON route (/dx_install_modules). Verify CSRF, auth and IP checks in Odoo 19.
+- This automated pass cannot run Odoo or fully validate runtime changes. You must install and test in a staging Odoo 19 instance.
+- Check for:
+  * ORM method signature warnings in logs (create/write/search/read).
+  * Any deprecation warnings: consider adding @api.private to methods not intended for RPC.
+  * Missing security/ir.model.access.csv — add entries if needed.
+  * JS/asset pipeline changes (none detected in this module).
+- To finalize:
+  1) Place this folder in your Odoo 19 addons path.
+  2) Install Python deps: pip install -r dx_users_modules_control/requirements.txt
+  3) Restart Odoo 19, update apps list and install module in a staging DB.
+  4) Share any traceback logs and I'll fix remaining issues and produce an updated ZIP.

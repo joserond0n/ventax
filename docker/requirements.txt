@@ -1,0 +1,2 @@
+# Dependencias Python declaradas por los módulos de addons_custom.
+requests

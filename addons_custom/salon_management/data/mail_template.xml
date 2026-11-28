@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="mail_template_salon_approved" model="mail.template">
+            <field name="name">Confirmacion De Cita E-mail</field>
+            <field name="email_from">{{ object.company_id and object.company_id.email or '' }}</field>
+            <field name="subject">Estimado  {{ object.name }} su Cita ha sido confirmada con exito</field>
+            <field name="email_to">{{ object.email }}</field>
+            <field name="lang">{{ object.language_id }}</field>
+            <field name="model_id" ref="salon_management.model_salon_booking" />
+            <field name="auto_delete" eval="True" />
+            <field name="body_html" type="html">
+                <div>
+                    <p>Dear <t t-out="object.name" />,<br />
+                    Gracias por solicitar su cita. <t t-out="object.company_id.name" />, Nos alegra saber que le confia en nuestros servios y les esperamos con los brazos abiertos!<br /><br /></p>
+                    Regards,<br />
+                    <t t-out="object.company_id.name" />
+                </div>
+            </field>
+        </record>
+
+        <record id="mail_template_salon_rejected" model="mail.template">
+            <field name="name">Cita no Disponible E-mail</field>
+            <field name="email_from">{{ object.company_id and object.company_id.email or '' }}</field>
+            <field name="subject">Lamentamos informarle que en este momento no seria posible asistirle {{ object.name }}</field>
+            <field name="email_to">{{ object.email }}</field>
+            <field name="lang">{{ object.language_id }}</field>
+            <field name="model_id" ref="salon_management.model_salon_booking" />
+            <field name="auto_delete" eval="True" />
+            <field name="body_html" type="html">
+                <div>
+                    <p>Dear <t t-out="object.name" />,<br />
+                    Gracias por utilizar nuestros servicios <t t-out="object.company_id.name" />, Y esperamos poderle asistir proximamente!<br />
+                    La razon es que en el horario seleccionado no tenemos disponibilidad.<br />
+                    Podria contactarnos directamente por Whatsapp y asistirle de manera mas directa si asi lo desea..<br /><br /></p>
+                    Un Caluroso Abrazo.<br />
+                    <t t-out="object.company_id.name" />
+                </div>
+            </field>
+       </record>
+
+    </data>
+</odoo>

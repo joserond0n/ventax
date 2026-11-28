@@ -1,0 +1,19 @@
+{
+  "project": "ventax26-server",
+  "description": "VentaX 26 - Odoo 16.0 CE",
+  "odoo_series": "16.0",
+  "edition": "CE",
+  "upstream_repo": "https://github.com/odoo/odoo.git",
+  "upstream_commit": "dd095cb3a5c66a439bf1a4dc85fc76ad4e30a3a6",
+  "upstream_commit_subject": "[I18N] *: fetch 16.0 translations",
+  "custom_modules": 280,
+  "core_patch_sha256": "71459bfa420baf4a63f3f01c137fc25fb5b9814e4af706fbebd644aaeb3e6b40",
+  "core_patch_lines": 731236,
+  "snapshot_date": "2026-11-28T17:29:18Z",
+  "snapshot_origin": "/opt/ventax26/ventax26-server",
+  "snapshot_size": "796M",
+  "addons_enterprise_included": false,
+  "notes": "addons_enterprise es area de referencia y NO forma parte del despliegue CE; no se incluye.",
+  "secrets_redacted": true,
+  "security_findings_doc": "docs/SECURITY_FINDINGS.md"
+}

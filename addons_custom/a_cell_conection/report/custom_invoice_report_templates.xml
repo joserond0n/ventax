@@ -1,0 +1,32 @@
+<odoo>
+    <template id="report_invoice_document_inherit" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@class='page']" position="inside">
+            <div class="page">
+                <t t-if="o.cchoja_entrada">
+                    <strong>Hoja de Entrada:</strong> <span t-esc="o.cchoja_entrada"/><br/>
+                </t>
+                <t t-if="o.ccnumero_orden">
+                    <strong>Número de Orden:</strong> <span t-esc="o.ccnumero_orden"/><br/>
+                </t>
+                <t t-if="o.ccnumero_pedido">
+                    <strong>Número de Pedido:</strong> <span t-esc="o.ccnumero_pedido"/><br/>
+                </t>
+                <t t-if="o.ccnombre_localidad">
+                    <strong>Nombre de Localidad:</strong> <span t-esc="o.ccnombre_localidad"/><br/>
+                </t>
+                <t t-if="o.ccnombre_ingeniero">
+                    <strong>Nombre de Ingeniero:</strong> <span t-esc="o.ccnombre_ingeniero"/><br/>
+                </t>
+                <t t-if="o.cctipo_trabajo">
+                    <strong>Tipo de Trabajo:</strong> <span t-esc="o.cctipo_trabajo"/><br/>
+                </t>
+                <t t-if="o.ccbrigada_asignada">
+                    <strong>Brigada Asignada:</strong> <span t-esc="o.ccbrigada_asignada"/><br/>
+                </t>
+                <t t-if="o.ccinspector">
+                    <strong>Inspector del Trabajo:</strong> <span t-esc="o.ccinspector"/><br/>.aa
+                </t>
+            </div>
+        </xpath>
+    </template>
+</odoo>

@@ -15,5 +15,15 @@
   "addons_enterprise_included": false,
   "notes": "addons_enterprise es area de referencia y NO forma parte del despliegue CE; no se incluye.",
   "secrets_redacted": true,
-  "security_findings_doc": "docs/SECURITY_FINDINGS.md"
+  "security_findings_doc": "docs/SECURITY_FINDINGS.md",
+  "product": "VentaX",
+  "repo": "https://github.com/joserond0n/ventax",
+  "repo_name": "ventax",
+  "branch": "26",
+  "docker_image": "ghcr.io/joserond0n/ventax:26",
+  "docker_base": "odoo:16.0",
+  "docker_context": ".",
+  "dockerfile": "docker/Dockerfile",
+  "compose_file": "docker/docker-compose.yml",
+  "python_requirements": 21
 }

@@ -1,0 +1,22 @@
+# Dependencias Python declaradas por los módulos de addons_custom.
+PyMuPDF
+anthropic
+chromadb-client
+emoji
+fal_client
+jinja2
+llama_index
+markdown2
+markdownify
+mistralai
+nltk
+numpy
+ollama
+openai
+pgvector
+pydantic>=2.0.0
+pyyaml
+qdrant-client
+replicate
+requests
+httpagentparser==1.8.1

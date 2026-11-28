@@ -36,10 +36,16 @@ services:
       db:
         condition: service_healthy
     environment:
+      # Nombres que consume el entrypoint de la imagen oficial.
       HOST: db
       PORT: "5432"
       USER: ${DB_USER:-odoo}
       PASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
+      # Nombres que consume libpq/wait-for-psql.py y que Odoo 19 lee de forma nativa.
+      PGHOST: db
+      PGPORT: "5432"
+      PGUSER: ${DB_USER:-odoo}
+      PGPASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
     ports:
       - "127.0.0.1:${HTTP_PORT:-8069}:8069"
     volumes:
@@ -52,7 +58,7 @@ services:
       - no-new-privileges:true
     # read_only no es viable: Odoo escribe filestore y sesiones (ver docs/BUILD.md).
     healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8069/web/login >/dev/null || exit 1"]
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8069/web/health >/dev/null || exit 1"]
       interval: 30s
       timeout: 5s
       start_period: 90s

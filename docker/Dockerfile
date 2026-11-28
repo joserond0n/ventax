@@ -7,9 +7,10 @@ FROM odoo:${ODOO_SERIES}
 
 USER root
 
-# Sin capa apt: la imagen oficial ya aporta Python 3 y el healthcheck no necesita curl.
-# Evita depender de repositorios de distribucion (Debian bullseye de odoo:16.0 esta EOL
-# y el pool de debian-security ya devuelve 404 para las versiones fijadas).
+# Dependencias de sistema. Vacío por defecto: el catálogo está en docs/BUILD.md.
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends curl \
+ && rm -rf /var/lib/apt/lists/*
 
 # Módulos propios del proyecto, tal como están en producción (sin venv, sin caché).
 COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
@@ -18,11 +19,10 @@ COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
 # INSTALL_EXTRA_REQUIREMENTS=0 permite una imagen mínima sin el stack de IA.
 ARG INSTALL_EXTRA_REQUIREMENTS=1
 COPY --chown=odoo:odoo docker/requirements.txt /tmp/requirements.txt
+# PEP 668: las imágenes base recientes marcan el Python del sistema como externamente gestionado.
 RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ] && [ -s /tmp/requirements.txt ]; then \
-      # Escalera tolerante: PEP 668 (externally-managed) y paquetes de Debian sin RECORD.\
-      pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt \
-      || pip3 install --no-cache-dir --break-system-packages --ignore-installed -r /tmp/requirements.txt \
-      || pip3 install --no-cache-dir -r /tmp/requirements.txt; \
+      (pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt \
+       || pip3 install --no-cache-dir -r /tmp/requirements.txt); \
     fi \
  && rm -f /tmp/requirements.txt
 
@@ -32,7 +32,7 @@ COPY --chown=odoo:odoo docker/odoo.conf /etc/odoo/odoo.conf
 USER odoo
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=90s --retries=5 \
-  CMD python3 -c "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8069/web/login', timeout=5).status < 500 else 1)"
+  CMD curl -fsS http://127.0.0.1:8069/web/health >/dev/null || exit 1
 
 LABEL org.opencontainers.image.title="ghcr.io/joserond0n/ventax" \
       org.opencontainers.image.version="28" \

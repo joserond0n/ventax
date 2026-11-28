@@ -49,3 +49,10 @@ Detalle y límites: `docs/BUILD.md`.
 
 Cada rama es un snapshot completo e independiente de un proyecto desplegado (historias no
 relacionadas a propósito). La rama `main` solo contiene el índice del repositorio.
+
+## Autoría y asistencia
+
+Snapshot, documentación y automatización generados con asistencia de **Eli Agent**
+(AR Multiservices int. SRL) bajo dirección de Jose Anibal Rondon. La validación, la decisión de
+publicar y cualquier paso a producción son del propietario. Alcance real, con lo que hizo y lo que
+no hizo el agente: `docs/AI_ASSISTANCE.md`.

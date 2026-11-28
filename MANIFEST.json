@@ -1,0 +1,19 @@
+{
+  "project": "ventax27-server",
+  "description": "VentaX 27 - Odoo 17.0 CE",
+  "odoo_series": "17.0",
+  "edition": "CE",
+  "upstream_repo": "https://github.com/odoo/odoo.git",
+  "upstream_commit": "97d8fdbcd363e17569ac420049989959258aa0b7",
+  "upstream_commit_subject": "[REV] account_edi_ubl_cii: one app build fails",
+  "custom_modules": 361,
+  "core_patch_sha256": "7b557c1fba68af9b1326d1e8da49bc436103026fdf6d5012ca87eeede20e78f9",
+  "core_patch_lines": 659825,
+  "snapshot_date": "2026-11-28T17:30:28Z",
+  "snapshot_origin": "/opt/ventax27/ventax27-server",
+  "snapshot_size": "830M",
+  "addons_enterprise_included": false,
+  "notes": "addons_enterprise es area de referencia y NO forma parte del despliegue CE; no se incluye.",
+  "secrets_redacted": true,
+  "security_findings_doc": "docs/SECURITY_FINDINGS.md"
+}

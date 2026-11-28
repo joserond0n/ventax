@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="account_fiscal_sequence_form_inherit" model="ir.ui.view">
+        <field name="name">account.fiscal.sequence.form.inherit</field>
+        <field name="model">account.fiscal.sequence</field>
+        <field name="inherit_id" ref="l10n_do_accounting.account_fiscal_sequence_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="%(l10n_do_ecf_connector.document_to_acecf_action)d" string="Send Annulation Rango"
+                        data-hotkey="l" type="action" invisible="state != 'active' or type in ['Exportación Electrónica', 'Pago al Exterior Electrónica']"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

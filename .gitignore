@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+node_modules/
+*.zip
+*.tar.gz
+*.tgz
+*.log
+.env

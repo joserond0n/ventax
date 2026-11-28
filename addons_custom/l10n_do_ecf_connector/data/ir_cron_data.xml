@@ -1,0 +1,57 @@
+<odoo noupdate="1">
+    <record id="ecf_cron_invoices_to_sent" model="ir.cron">
+        <field name="name">ECF: To Sent to NETVUX</field>
+        <field name="model_id" ref="l10n_do_ecf_connector.model_ecf_document"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_ecf_invoices_to_sent_netvux(max_doc=10)</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">5</field>
+        <field name="interval_type">minutes</field>
+        <field name="numbercall">-1</field>
+        <field eval="False" name="doall"/>        
+    </record>
+    <record id="ecf_cron_invoices_not_sent" model="ir.cron">
+        <field name="name">ECF: Invoice Not Sent to NETVUX</field>
+        <field name="model_id" ref="l10n_do_ecf_connector.model_ecf_document"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_ecf_invoices_not_sent(max_doc=10)</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">5</field>
+        <field name="interval_type">minutes</field>
+        <field name="numbercall">-1</field>
+        <field eval="False" name="doall"/>
+    </record>
+    <record id="ecf_cron_invoices_delivered_pending" model="ir.cron">
+        <field name="name">ECF: Send Invoice Pending to NETVUX</field>
+        <field name="model_id" ref="l10n_do_ecf_connector.model_ecf_document"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_ecf_invoices_pending_send_netvux(max_doc=10)</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">5</field>
+        <field name="interval_type">minutes</field>
+        <field name="numbercall">-1</field>
+        <field eval="False" name="doall"/>
+    </record>
+    <record id="acecf_cron_update_customer_decision" model="ir.cron">
+        <field name="name">ACECF: Update Customer Decision to NETVUX</field>
+        <field name="model_id" ref="l10n_do_ecf_connector.model_ecf_document"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_acecf_update_customer_decision_netvux(max_doc=10)</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="numbercall">-1</field>
+        <field eval="False" name="doall"/>
+    </record>
+<!--    <record id="ecf_cron_invoices_send_to_api_reception" model="ir.cron">-->
+<!--        <field name="name">ARECF: Send to API Reception</field>-->
+<!--        <field name="model_id" ref="l10n_do_ecf_connector.model_ecf_document"/>-->
+<!--        <field name="state">code</field>-->
+<!--        <field name="code">model.cron_arecf_sent_to_api_reception(max_doc=3)</field>-->
+<!--        <field name="user_id" ref="base.user_root"/>-->
+<!--        <field name="interval_number">1</field>-->
+<!--        <field name="interval_type">days</field>-->
+<!--        <field name="numbercall">-1</field>-->
+<!--        <field eval="False" name="doall"/>-->
+<!--    </record>-->
+</odoo>

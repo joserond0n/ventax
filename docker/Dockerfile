@@ -20,7 +20,9 @@ COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
 ARG INSTALL_EXTRA_REQUIREMENTS=1
 COPY --chown=odoo:odoo docker/requirements.txt /tmp/requirements.txt
 RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ] && [ -s /tmp/requirements.txt ]; then \
-      pip3 install --no-cache-dir -r /tmp/requirements.txt; \
+      # PEP 668: las imagenes base nuevas marcan Python como externally-managed.
+      (pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt \
+       || pip3 install --no-cache-dir -r /tmp/requirements.txt); \
     fi \
  && rm -f /tmp/requirements.txt
 

@@ -22,13 +22,19 @@ COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
 # INSTALL_EXTRA_REQUIREMENTS=0 permite una imagen mínima sin el stack de IA.
 ARG INSTALL_EXTRA_REQUIREMENTS=1
 COPY --chown=odoo:odoo docker/requirements.txt /tmp/requirements.txt
-# Dos trampas conocidas de la base oficial (Ubuntu 24.04 / Debian):
-#  - PEP 668: el Python del sistema es "externally managed" -> --break-system-packages.
-#  - typing_extensions viene del paquete Debian sin RECORD y pip no puede desinstalarlo.
+# Tres trampas conocidas de la base oficial, resueltas en tiempo de build porque la imagen cambia
+# según la serie (Debian 11 con pip 20 en la 16; Ubuntu 24.04 con pip 24 en la 18/19):
+#  1. PEP 668: el Python del sistema puede ser "externally managed" -> --break-system-packages.
+#     Ese flag no existe antes de pip 23, así que se comprueba antes de usarlo.
+#  2. typing_extensions/idna/urllib3 vienen del paquete Debian SIN RECORD: pip no puede
+#     desinstalarlas. --ignore-installed instala la copia en /usr/local, que va antes en sys.path.
 RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ] && [ -s /tmp/requirements.txt ]; then \
-      (pip3 install --no-cache-dir --break-system-packages --ignore-installed typing_extensions \
-        || true) \
-      && pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt ; \
+      PIPFLAGS="--no-cache-dir --ignore-installed"; \
+      if pip3 install --help 2>&1 | grep -q -- "--break-system-packages"; then \
+        PIPFLAGS="$PIPFLAGS --break-system-packages"; \
+      fi; \
+      echo "pip3 install $PIPFLAGS"; \
+      pip3 install $PIPFLAGS -r /tmp/requirements.txt ; \
     fi \
  && rm -f /tmp/requirements.txt
 

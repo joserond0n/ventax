@@ -7,10 +7,13 @@ FROM odoo:${ODOO_SERIES}
 
 USER root
 
-# Dependencias de sistema. Vacío por defecto: el catálogo está en docs/BUILD.md.
-RUN apt-get update \
- && apt-get install -y --no-install-recommends curl \
- && rm -rf /var/lib/apt/lists/*
+# curl solo si la imagen base no lo trae: en series antiguas (Debian bullseye) el repositorio de
+# seguridad ya devuelve 404 y `apt-get install curl` rompe el build sin necesidad.
+RUN if ! command -v curl >/dev/null 2>&1; then \
+      apt-get update \
+      && apt-get install -y --no-install-recommends curl \
+      && rm -rf /var/lib/apt/lists/* ; \
+    fi
 
 # Módulos propios del proyecto, tal como están en producción (sin venv, sin caché).
 COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
@@ -19,10 +22,13 @@ COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
 # INSTALL_EXTRA_REQUIREMENTS=0 permite una imagen mínima sin el stack de IA.
 ARG INSTALL_EXTRA_REQUIREMENTS=1
 COPY --chown=odoo:odoo docker/requirements.txt /tmp/requirements.txt
-# PEP 668: las imágenes base recientes marcan el Python del sistema como externamente gestionado.
+# Dos trampas conocidas de la base oficial (Ubuntu 24.04 / Debian):
+#  - PEP 668: el Python del sistema es "externally managed" -> --break-system-packages.
+#  - typing_extensions viene del paquete Debian sin RECORD y pip no puede desinstalarlo.
 RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ] && [ -s /tmp/requirements.txt ]; then \
-      (pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt \
-       || pip3 install --no-cache-dir -r /tmp/requirements.txt); \
+      (pip3 install --no-cache-dir --break-system-packages --ignore-installed typing_extensions \
+        || true) \
+      && pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt ; \
     fi \
  && rm -f /tmp/requirements.txt
 

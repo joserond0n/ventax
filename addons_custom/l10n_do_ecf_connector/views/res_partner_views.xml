@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_form_partner_inherit" model="ir.ui.view">
+        <field name="name">view.form.partner.inherit</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='street2']" position="after">
+                <field name="res_municipality_id" placeholder="Municipality..." invisible="'DO' not in fiscal_country_codes"
+                       context="{'state_id': state_id, 'default_state_id': state_id}" class="oe_edit_only"/>
+            </xpath>
+            <xpath expr="//group[@name='purchase']" position="after">
+                <group string="Endpoint Receptor" name="endpoint_receptor">
+                    <field name="use_url"/>
+                    <field name="url_reception" invisible="not use_url"/>
+                    <field name="url_acceptance" invisible="not use_url"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

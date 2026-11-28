@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="document_to_acecf_view_form" model="ir.ui.view">
+        <field name="name">document.to.acecf.view.form</field>
+        <field name="model">ecf.document.to.anecf</field>
+        <field name="arch" type="xml">
+            <form string="Lost Reason">
+                <group>
+                    <group class="oe_title">
+                        <field name="ncf_from"/>
+                        <field name="ncf_to"/>
+                    </group>
+                    <group class="oe_title">
+                        <field name="quantity"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="send_ANECF" string="Submit" type="object" class="btn-primary"
+                            data-hotkey="q"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel" data-hotkey="z"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="document_to_acecf_action" model="ir.actions.act_window">
+        <field name="name">Annulled Rango</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">ecf.document.to.anecf</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="document_to_acecf_view_form"/>
+        <field name="target">new</field>
+    </record>
+</odoo>

@@ -1,0 +1,9 @@
+Migration notes for Odoo 18:
+- Replaced usage of get_module_root with a filesystem-based module_dir computation for compatibility.
+- Added external dependency 'requests' in requirements.txt and manifest external_dependencies.
+- Set manifest 'odoo' to '18.0' and disabled auto_install to avoid unexpected installs.
+- You should review controller routes and security; this module had no views or access CSV included.
+- Manual checks recommended:
+  * Verify model overrides on res.users and ir.module.module work as intended in Odoo 18.
+  * Ensure 'confs' backend URL and IP checks are correct.
+  * Add security/ir.model.access.csv if needed to expose models to groups.

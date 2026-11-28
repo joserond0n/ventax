@@ -1,1 +1,3 @@
 # Falsos positivos verificados a mano. Rutas RELATIVAS al repo (gitleaks dir . desde la raiz).
+# libreria de terceros minificada
+addons_custom/queue_job/static/lib/vis/vis-network.min.js:generic-api-key:26

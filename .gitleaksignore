@@ -1,2 +1,1 @@
-# Falsos positivos verificados a mano (librerias de terceros minificadas)
-/srv/snapshots/ventax27-server/addons_custom/queue_job/static/lib/vis/vis-network.min.js:generic-api-key:26
+# Falsos positivos verificados a mano. Rutas RELATIVAS al repo (gitleaks dir . desde la raiz).

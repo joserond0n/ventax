@@ -53,6 +53,12 @@ RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ] && [ -s /tmp/requirements.txt ]; 
     fi \
  && rm -f /tmp/requirements.txt
 
+# Los módulos pueden subir `cryptography` por encima de lo que soporta el `pyOpenSSL` de la base y
+# dejar la imagen rota al importar (AttributeError: module 'lib' has no attribute 'GEN_EMAIL').
+# Se realinea y se verifica en el build: si no importa, el build falla aquí y no en producción.
+RUN pip3 install --no-cache-dir --break-system-packages -U "pyOpenSSL>=24" \
+ && python3 -c "import OpenSSL; from OpenSSL import crypto; print('pyOpenSSL', OpenSSL.__version__)"
+
 # Configuración sin secretos: las credenciales entran por variables de entorno.
 COPY --chown=odoo:odoo docker/odoo.conf /etc/odoo/odoo.conf
 

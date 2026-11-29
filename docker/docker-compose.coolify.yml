@@ -1,0 +1,102 @@
+# docker-compose para Coolify — VentaX 28 (Odoo 18.0 CE, árbol completo)
+#
+# Coolify: New Resource → Docker Compose (from Git, rama 28, ruta docker/docker-compose.coolify.yml).
+#
+# 1) REGISTRO PRIVADO (la imagen está en GHCR y es privada):
+#    Coolify → Settings → Registries → ghcr.io / usuario joserond0n / PAT con scope read:packages.
+# 2) DOMINIO: Coolify genera SERVICE_FQDN_ODOO_8069; con esa variable publica y pone HTTPS (Traefik).
+# 3) ARM: la imagen es un manifiesto multi-arquitectura (amd64 + arm64). En un servidor ARM Coolify
+#    baja sola la variante arm64. No fijes `platform:` salvo que quieras forzarla.
+#
+# Variables que Coolify genera (no las definas a mano):
+#   SERVICE_USER_POSTGRES · SERVICE_PASSWORD_POSTGRES · SERVICE_FQDN_ODOO_8069
+
+services:
+  odoo:
+    image: 'ghcr.io/joserond0n/ventax:28'
+    pull_policy: always
+    command: '--proxy-mode'
+    environment:
+      - SERVICE_FQDN_ODOO_8069
+      - HOST=postgresql
+      - PORT=5432
+      - USER=$SERVICE_USER_POSTGRES
+      - PASSWORD=$SERVICE_PASSWORD_POSTGRES
+      - PGHOST=postgresql
+      - PGPORT=5432
+      - PGUSER=$SERVICE_USER_POSTGRES
+      - PGPASSWORD=$SERVICE_PASSWORD_POSTGRES
+      - DB_NAME=${DB_NAME:-odoo}
+    volumes:
+      - 'odoo-web-data:/var/lib/odoo'
+    healthcheck:
+      # /web/health exige base inicializada: por eso odoo-init corre antes.
+      test:
+        - CMD-SHELL
+        - 'curl -fsS http://127.0.0.1:8069/web/health >/dev/null || exit 1'
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 90s
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      odoo-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+  # Crea e inicializa la base la PRIMERA vez; en los siguientes despliegues no hace nada.
+  odoo-init:
+    image: 'ghcr.io/joserond0n/ventax:28'
+    pull_policy: always
+    restart: 'no'
+    environment:
+      - HOST=postgresql
+      - PORT=5432
+      - USER=$SERVICE_USER_POSTGRES
+      - PASSWORD=$SERVICE_PASSWORD_POSTGRES
+      - PGHOST=postgresql
+      - PGPORT=5432
+      - PGUSER=$SERVICE_USER_POSTGRES
+      - PGPASSWORD=$SERVICE_PASSWORD_POSTGRES
+      - DB_NAME=${DB_NAME:-odoo}
+    command:
+      - bash
+      - -c
+      - |
+        set -e
+        if python3 -c "import os,psycopg2; psycopg2.connect(host=os.environ['HOST'], port=5432, user=os.environ['USER'], password=os.environ['PASSWORD'], dbname=os.environ['DB_NAME'], connect_timeout=5).close()" 2>/dev/null; then
+          echo "== la base $$DB_NAME ya existe: no se inicializa"
+        else
+          echo "== creando e inicializando la base $$DB_NAME"
+          odoo -d "$$DB_NAME" -i base --without-demo=all --stop-after-init
+        fi
+    depends_on:
+      postgresql:
+        condition: service_healthy
+
+  postgresql:
+    image: 'postgres:16-alpine'
+    environment:
+      - POSTGRES_USER=$SERVICE_USER_POSTGRES
+      - POSTGRES_PASSWORD=$SERVICE_PASSWORD_POSTGRES
+      # La base que usa Odoo la crea `odoo-init`, no Postgres.
+      - POSTGRES_DB=postgres
+    volumes:
+      - 'postgresql-data:/var/lib/postgresql/data'
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'pg_isready -U $${POSTGRES_USER} -d postgres'
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  odoo-web-data:
+  postgresql-data:

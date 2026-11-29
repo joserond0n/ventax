@@ -29,15 +29,18 @@ COPY --chown=root:root addons/ /usr/lib/python3/dist-packages/odoo/addons/
 
 
 # ── Módulos propios y raíces de addons adicionales ───────────────────────────
-COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
-COPY --chown=odoo:odoo addons_dms/ /mnt/extra-addons/addons_dms/
-COPY --chown=odoo:odoo addons_ecf/ /mnt/extra-addons/addons_ecf/
-COPY --chown=odoo:odoo addons_ncf/ /mnt/extra-addons/addons_ncf/
-COPY --chown=odoo:odoo addons_openhrms/ /mnt/extra-addons/addons_openhrms/
-COPY --chown=odoo:odoo addons_pos/ /mnt/extra-addons/addons_pos/
-COPY --chown=odoo:odoo addons_rentals/ /mnt/extra-addons/addons_rentals/
-COPY --chown=odoo:odoo addons_repair/ /mnt/extra-addons/addons_repair/
-COPY --chown=odoo:odoo addons_restapi/ /mnt/extra-addons/addons_restapi/
+# OJO: la imagen oficial declara VOLUME /mnt/extra-addons. Copiar los módulos ahí los deja
+# TAPADOS por un volumen anónimo (y Compose reutiliza el del contenedor anterior al recrear),
+# además de desaparecer si alguien monta un volumen vacío. Van a /opt/addons, que es del image.
+COPY --chown=odoo:odoo addons_custom/ /opt/addons/
+COPY --chown=odoo:odoo addons_dms/ /opt/addons/addons_dms/
+COPY --chown=odoo:odoo addons_ecf/ /opt/addons/addons_ecf/
+COPY --chown=odoo:odoo addons_ncf/ /opt/addons/addons_ncf/
+COPY --chown=odoo:odoo addons_openhrms/ /opt/addons/addons_openhrms/
+COPY --chown=odoo:odoo addons_pos/ /opt/addons/addons_pos/
+COPY --chown=odoo:odoo addons_rentals/ /opt/addons/addons_rentals/
+COPY --chown=odoo:odoo addons_repair/ /opt/addons/addons_repair/
+COPY --chown=odoo:odoo addons_restapi/ /opt/addons/addons_restapi/
 
 
 # Dependencias Python declaradas por los propios módulos.
@@ -60,11 +63,22 @@ RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ] && [ -s /tmp/requirements.txt ]; 
     fi \
  && rm -f /tmp/requirements.txt
 
+# ── Versiones exactas del servidor de producción ─────────────────────────────
+# (sin lista de versiones fijadas en esta build)
+
 # Los módulos pueden subir `cryptography` por encima de lo que soporta el `pyOpenSSL` de la base y
 # dejar la imagen rota al importar (AttributeError: module 'lib' has no attribute 'GEN_EMAIL').
-# Se realinea y se verifica en el build: si no importa, el build falla aquí y no en producción.
-RUN pip3 install --no-cache-dir --break-system-packages -U "pyOpenSSL>=24" \
- && python3 -c "import OpenSSL; from OpenSSL import crypto; print('pyOpenSSL', OpenSSL.__version__)"
+# Solo se toca si de verdad está roto, y SIEMPRE con wheels: subir pyOpenSSL/cryptography a ciegas
+# obliga a compilar desde fuente (necesita Rust) en las series antiguas y rompe el build.
+RUN if ! python3 -c "from OpenSSL import crypto" 2>/dev/null; then \
+      PIPFLAGS="--no-cache-dir --only-binary=:all:"; \
+      if pip3 install --help 2>&1 | grep -q -- "--break-system-packages"; then \
+        PIPFLAGS="$PIPFLAGS --break-system-packages"; \
+      fi; \
+      echo "pyOpenSSL/cryptography desalineados: realineando con wheels"; \
+      pip3 install $PIPFLAGS -U pyOpenSSL cryptography; \
+      python3 -c "from OpenSSL import crypto; print('pyOpenSSL OK')"; \
+    fi
 
 # Configuración sin secretos: las credenciales entran por variables de entorno.
 COPY --chown=odoo:odoo docker/odoo.conf /etc/odoo/odoo.conf

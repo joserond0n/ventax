@@ -1,0 +1,15 @@
+# Serie 16.0 — SIN versiones fijadas, a propósito.
+#
+# La imagen base de Odoo 16 trae Python 3.9 y buena parte del entorno del servidor exige 3.10+:
+# numpy 2.4, pandas 3, aiohttp, boto3/botocore, google-auth, fsspec, maxminddb... no tienen
+# distribución para 3.9. Forzar los pins dejaría la imagen sin construir o con media lista
+# aplicada, que es peor que no fijar nada.
+#
+# Lo que SÍ queda garantizado en esta serie:
+#   - las dependencias de los módulos (docker/requirements.txt), resueltas por pip en el build;
+#   - la pareja pyOpenSSL/cryptography alineada (paso condicional del Dockerfile), que es el fallo
+#     real que rompía la imagen;
+#   - verificación final `import odoo` + `from OpenSSL import crypto` en el build.
+#
+# Para fijar versiones aquí habría que subir la serie a Odoo 17+ o construir sobre una base con
+# Python 3.10+.

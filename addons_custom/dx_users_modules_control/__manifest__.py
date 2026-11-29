@@ -12,7 +12,7 @@
     'version': '0.1',
     'depends': ['base'],
     'installable': True,
-    'auto_install': True,
+    'auto_install': False,
     'live_test_url': '',
     'license': 'OPL-1'
 }

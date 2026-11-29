@@ -1,0 +1,20 @@
+# Politica de secretos del snapshot. La aplica: gitleaks dir . -c .gitleaks.toml
+# Se allowlistan por RUTA zonas que no son codigo propio o que son material de prueba publico:
+#   addons/  -> modulos base de Odoo (codigo upstream, LGPL)
+#   odoo/    -> core de Odoo (codigo upstream)
+#   patches/ -> parche diferencial del core (incluye el certificado sandbox ZATCA de l10n_sa_edi)
+#   /static/lib/ y *.min.js -> librerias JavaScript de terceros
+# NUNCA se allowlistan addons_custom/ ni las raices de addons propias: ahi se exige 0 hallazgos.
+title = "Eli snapshot - politica de secretos"
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Codigo upstream de Odoo, parches y librerias de terceros"
+paths = [
+  '^addons/',
+  '^odoo/',
+  '^patches/',
+  '/static/lib/',
+  '[.]min[.]js$',
+]

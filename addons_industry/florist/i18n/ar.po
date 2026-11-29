@@ -1,0 +1,1150 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * florist
+#
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-23 11:22+0000\n"
+"PO-Revision-Date: 2025-09-17 03:01+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-19/florist/"
+"ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "+1 555-555-5556"
+msgstr "+1 555-555-5556"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ", and feel free to"
+msgstr "، ويمكنك"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "01"
+msgstr "01"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "02"
+msgstr "02"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "03"
+msgstr "03"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "04"
+msgstr "04"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "<b>Designed</b> for companies"
+msgstr "<b>مصمم</b> من أجل الشركات"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid ""
+"<b>My Company</b><br/>250 Executive Park Blvd, Suite 3400 <br/> San "
+"Francisco CA 94134 <br/>United States"
+msgstr ""
+"<b>شركتي</b><br/>250 Executive Park Blvd, Suite 3400 <br/> San Francisco CA "
+"94134 <br/>الولايات المتحدة الأمريكية"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>hello@bloomworks.co.uk"
+msgstr "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>hello@bloomworks.co.uk"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                  <span class=\"o_force_ltr\">\n"
+"                    <small>+1 555-555-5556</small>\n"
+"                  </span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                  <span class=\"o_force_ltr\">\n"
+"                    <small>+1 555-555-5556</small>\n"
+"                  </span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                <span class=\"o_force_ltr\">\n"
+"                  <small>+1 555-555-5556</small>\n"
+"                </span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                <span class=\"o_force_ltr\">\n"
+"                  <small>+1 555-555-5556</small>\n"
+"                </span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid "<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>͏"
+msgstr "<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>͏"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">45 Rosewood Lane,&amp;nbsp;Cambridge, CB2 3DQ</span>"
+msgstr ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">45 Rosewood "
+"Lane,&amp;nbsp;Cambridge, CB2 3DQ</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Info\">💡</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">🎉</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Success\">🎉</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">🚀</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Info\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Warning\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<small class=\"d-flex align-items-center\"><i class=\"fa fa-1x fa-fw fa-usd fa-stack me-1\"/>\n"
+"                        Low Price Guarantee\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class=\"fa fa-1x fa-fw fa-shopping-basket fa-stack me-1\"/>\n"
+"                        30 Days Online Returns\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class=\"fa fa-1x fa-fw fa-truck fa-stack me-1\"/>\n"
+"                        Standard Shipping\n"
+"                    </small>"
+msgstr ""
+"<small class=\"d-flex align-items-center\"><i class="
+"\"fa fa-1x fa-fw fa-usd fa-stack me-1\"/>\n"
+"                         ضمان السعر المخفض\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class="
+"\"fa fa-1x fa-fw fa-shopping-basket fa-stack me-1\"/>\n"
+"                        30 يوم للإرجاع أونلاين\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class="
+"\"fa fa-1x fa-fw fa-truck fa-stack me-1\"/>\n"
+"                        الشحن القياسي\n"
+"                    </small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+msgstr ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/> "
+"info@yourcompany.example.com</small>"
+msgstr ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/> "
+"info@yourcompany.example.com</small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid "<small>Free Returns and Standard Shipping</small>"
+msgstr "<small>الإرجاع المجاني والشحن القياسي</small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "<span class=\"base-fs\">Floralize My Event </span>"
+msgstr "<span class=\"base-fs\">Floralize My Event </span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"<span class=\"base-fs\">Planning a wedding, birthday, or corporate "
+"event?&amp;nbsp;<br/>Let BloomWorks create breathtaking floral decor "
+"tailored to your vision. From elegant bridal bouquets to stunning "
+"centerpieces and venue designs, we’ll make your event bloom with "
+"beauty.</span>"
+msgstr ""
+"<span class=\"base-fs\">هل تخطط لحفل زفاف، أو عيد ميلاد، أو مناسبة خاصة "
+"بشركتك؟ <br/>دع BloomWorks تبتكر ديكورات زهور مبهرة مصممة خصيصاً لتناسب "
+"رؤيتك. بدءاً من باقات الزفاف الأنيقة إلى الباقات المركزية المذهلة وتصاميم "
+"الديكور، سنجعل مناسبتك تزدهر بالجمال.</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid "<span class=\"o_force_ltr\">+1 555-555-5556</span>"
+msgstr "<span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">رقم الهاتف</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">الموضوع</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">بريدك الإلكتروني</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">اسمك</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Question</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">سؤالك</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>\n"
+"                    <font style=\"color: rgb(113, 75, 103);\">The Point of Sale app </font><font class=\"text-o-color-5\"><span style=\"font-weight: normal;\">h</span></font>\n"
+"                </strong>\n"
+"                andles in-store sales of bouquets, flowers, gift cards, and more."
+msgstr ""
+"<strong>\n"
+"                    يتعامل <font style=\"color: rgb(113, 75, 103);\">تطبيق "
+"نقطة البيع</font><font class=\"text-o-color-5\"><span style=\"font-weight: "
+"normal;\"></span></font>\n"
+"                </strong>\n"
+"                مع مبيعات باقات الزهور، والورود، وبطاقات الهدايا، وغيرها "
+"داخل المتجر."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>\n"
+"                    <font style=\"color: rgb(113, 75, 103);\">The Sales app </font>\n"
+"                    <font class=\"text-o-color-5\"><span style=\"font-weight: normal;\">makes it simple to handle customer orders, including big floral arrangements for weddings, corporate events, and other special occasions.</span></font>\n"
+"                </strong>"
+msgstr ""
+"<strong>\n"
+"                    <font style=\"color: rgb(113, 75, 103);\">تطبيق المبيعات "
+"</font>\n"
+"                    <font class=\"text-o-color-5\"><span style=\"font-weight:"
+" normal;\">يسهل عليك معالجة طلبات العملاء، والتي تشمل تنسيقات الأزهار لحفلات "
+"الزفاف وفعاليات الشركات والاحتفالات الخاصة الأخرى.</span></font>\n"
+"                </strong>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">The CRM "
+"app</font></strong><font class=\"text-o-color-5\"> helps you manage customer"
+" relationships, event requests, and flower inquiries easily.</font><br/>"
+msgstr ""
+"يساعدك <strong><font style=\"color: rgb(113, 75, 103);\">تطبيق إدارة علاقات "
+"العملاء</font></strong><font class=\"text-o-color-5\"> على إدارة علاقات "
+"عملائك وطلبات الفعاليات والاستفسارات المتعلقة بالزهور بسهولة.</font><br/>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">The Purchase "
+"app</font></strong> manages vendor and ensures your shop is stocked with the"
+" freshest flowers."
+msgstr ""
+"يُشرف <strong><font style=\"color: rgb(113, 75, 103);\">تطبيق "
+"المشتريات</font></strong> على البائعين ويضمن تزويد متجرك بأجمل الأزهار."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">The Website app "
+"</font></strong>allows customers to showcase your flowers vision and "
+"services online."
+msgstr ""
+"يتيح <strong><font style=\"color: rgb(113, 75, 103);\">تطبيق الموقع "
+"الإلكتروني</font></strong> للعملاء عرض منتجاتك وخدماتك عبر الإنترنت."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<strong><strong><i class=\"fa fa-phone fa-"
+"fw\"/></strong></strong>&amp;nbsp;+44 1223 123456"
+msgstr ""
+"<strong><strong><i class=\"fa fa-phone fa-fw\"/></strong></strong>&amp;nbsp;+"
+"44 1223 123456"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Activate payment methods: </strong>Activate payment options such as "
+"Cash, Card, Mobile Payments, and Gift Cards directly in your POS settings."
+msgstr ""
+"<strong>تفعيل طرق الدفع: </strong> فعِّل خيارات الدفع مثل النقد والبطاقة "
+"والمدفوعات عبر الهاتف المحمول وبطاقات الهدايا مباشرةً في إعدادات نقاط البيع."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "<strong>Basics</strong>"
+msgstr "<strong>الأساسيات</strong>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Choose the best deal</strong>: Pick the vendor offering the best "
+"deal for the requested materials."
+msgstr ""
+"<strong>اختر أفضل المورّدين</strong>: اختر المورّد الذي يعرض أفضل سعر للمواد "
+"المطلوبة."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Create a Purchase Order</strong>: Order the flowers, plants, and "
+"accessories you need for your business."
+msgstr ""
+"<strong>إنشاء أمر شراء</strong>: اطلب الأزهار والنباتات والإكسسوارات التي "
+"تحتاجها لشركتك."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Create tailored sales quotations: </strong>Generate a customized "
+"Sales Quotation for weddings, birthdays, or corporate floral events, "
+"directly on the sales app."
+msgstr ""
+"<strong>أنشئ عروض أسعار مبيعات مخصصة:</strong> قم بإنشاء عرض أسعار بيع مخصص "
+"لحفلات الزفاف أو أعياد الميلاد أو مناسبات الزهور الخاصة بالشركات، مباشرةً على "
+"تطبيق المبيعات."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Extend your offerings: </strong>Configure Gift Cards to offer "
+"flexible floral gifts and provide more options for your clients."
+msgstr ""
+"<strong>وسّع نطاق عروضك: </strong>قم بإعداد بطاقات الهدايا لتقديم هدايا من "
+"الزهور بشكل مرن وتوفير المزيد من الخيارات لعملائك."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Manage customer requests</strong>: Track customer inquiries coming from your Website (such as wedding floral requests or custom bouquet orders), manage engagement, follow up easily, and convert them into confirmed sales\n"
+"            opportunities."
+msgstr ""
+"<strong>إدارة طلبات العملاء</strong>: تتبَّع استفسارات العملاء الواردة من "
+"موقعك الإلكتروني (مثل طلبات زهور الزفاف أو طلبات باقات الزهور المخصصة)، وقم "
+"بإدارة تفاعل العملاء والمتابعة بسهولة، وتحويلها إلى\n"
+"             فرص بيع مؤكدة."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Organize event projects: </strong>Create a project to manage and "
+"organize specific events, assign tasks, set deadlines, and track progress."
+msgstr ""
+"<strong>تنظيم مشاريع الفعاليات: </strong>أنشئ مشروعًا لإدارة وتنظيم فعاليات "
+"محددة، وتعيين المهام، وتحديد المواعيد النهائية، وتتبع التقدم المحرز."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Set up product offering: </strong>Create and configure your flower products and add variants if you have different size or color for the same product. You can also add an extra charges for specific options (e.g., +£2 for a\n"
+"            red tulip, +£10 for a medium bouquet)."
+msgstr ""
+"<strong>قم بإعداد أسعار المنتج: </strong>قم بإنشاء وتهيئة منتجات الزهور "
+"الخاصة بك وإضافة متغيرات إذا كانت لديك أحجام أو ألوان مختلفة لنفس المنتج. "
+"يمكنك أيضاً إضافة رسوم إضافية لخيارات محددة (على سبيل المثال، +2£\n"
+"            لباقة الزنبق الأحمر، +10£ لباقة متوسطة الحجم)."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Showcase your floral vision and offer: </strong>Configure your "
+"website to highlight your floral style, present your services and get new "
+"opportunities through a contact form."
+msgstr ""
+"<strong>قم بعرض رؤيتك وعروضك في مجال الأزهار:</strong>  قم بتهيئة موقعك "
+"الإلكتروني لإظهار أسلوبك الخاص فيما يتعلق بالأزهار وعرض خدماتك والحصول على "
+"فرص جديدة من خلال استمارة التواصل."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Take orders in Point of Sale</strong>: Open a register and process "
+"in-store purchases such as bouquets, flowers, cards, and more."
+msgstr ""
+"<strong>تسلّم الطلبات في نقاط البيع</strong>: قم بفتح آلة تسجيل النقد ومعالجة "
+"المشتريات داخل المتجر مثل باقات الزهور، والورود، والبطاقات، وغيرها."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "<strong>Use Case</strong>"
+msgstr "<strong>حالة استخدام</strong>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>You didn't import demo data?</strong> You can still do it. Go to "
+"<strong>Apps &gt; Industries &gt; Upgrade your Florist Package</strong> and "
+"check the related box."
+msgstr ""
+"<strong>لم تقم باستيراد بياناتك التجريبية؟</strong> لا يزال بإمكانك القيام "
+"بذلك. اذهب إلى <strong>التطبيقات > قطاعات الأعمال > ترقية باقة متجر الأزهار</"
+"strong> الخاصة بك،  ثم قم بتحديد المربع ذو الصلة."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Add the <strong>eCommerce </strong>features to extend your floral business."
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Add<strong> product categories</strong> to organize your point of sales and "
+"make your products easier to find during busy periods. (e.g. Bouquets, "
+"Flowers, Plants, Other,...)"
+msgstr ""
+"أضف <strong>فئات المنتجات</strong> لتنظيم نقاط البيع الخاصة بك والعثور على "
+"منتجاتك بسهولة خلال فترات الازدحام. (مثل: الباقات، الزهور، الورود، النباتات، "
+"غير ذلك...)"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Also, create beautiful <strong>Quotation Templates</strong> for specific "
+"requests like wedding floral packages, making it faster and easier to send "
+"offers to clients."
+msgstr ""
+"يمكنك أيضاً إنشاء <strong>قوالب عروض أسعار</strong> مميزة لطلبات محددة مثل "
+"باقات زهور الزفاف، مما يجعل إرسال العروض إلى العملاء أسرع وأسهل."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Because: we can buy ourselves flowers! 💐"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "BloomWorks Floral Boutique"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "BloomWorks&amp;nbsp;brings creativity and passion in every petal"
+msgstr ""
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_2
+#: model:product.pricelist,name:florist.product_pricelist_2
+msgid "Bouquet"
+msgstr "باقة"
+
+#. module: florist
+#: model_terms:product.template,public_description:florist.product_template_7
+msgid ""
+"Bright tulips to bring sunshine to any bouquet. Ideal for spring "
+"arrangements."
+msgstr "زهور التوليب الزاهية تضفي البهجة على أي باقة. مثالية لباقات الربيع."
+
+#. module: florist
+#: model:uom.uom,name:florist.uom_uom_30
+msgid "Bunch of 10"
+msgstr ""
+
+#. module: florist
+#: model:uom.uom,name:florist.uom_uom_31
+msgid "Bunch of 5"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"By uploading this module's demo data, your database has been filled with a "
+"few contacts."
+msgstr ""
+"عند رفع البيانات التجريبية لهذا التطبيق، سيتم ملء قاعدة البيانات الخاصة بك "
+"ببضع جهات اتصال تجريبية."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Camille Rose"
+msgstr "كاميل روز"
+
+#. module: florist
+#: model:pos.payment.method,name:florist.pos_payment_method_2
+msgid "Card"
+msgstr "البطاقة"
+
+#. module: florist
+#: model:pos.payment.method,name:florist.pos_payment_method_1
+msgid "Cash"
+msgstr "نقدي"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"Contact us about anything related to our company or services.<br/>\n"
+"                                    We'll do our best to get back to you as soon as possible."
+msgstr ""
+"لا تتردد في التواصل معنا إذا كان لديك أي استفسار متعلق بشركتنا أو خدماتنا.<"
+"br/>\n"
+"                                    سوف نبذل قصارى جهدنا للتواصل معك في أقرب "
+"وقت ممكن."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Creativity"
+msgstr "الإبداع"
+
+#. module: florist
+#: model:pos.payment.method,name:florist.pos_payment_method_3
+msgid "Customer Account"
+msgstr "حساب العميل"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_19
+msgid "Delivery & Setup"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr "اكتشف المزيد عن أودو من خلال التعرف على"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Do You Want to Go Further?"
+msgstr "أتود التعمق أكثر؟"
+
+#. module: florist
+#: model:project.task.type,name:florist.project_task_type_3
+msgid "Done"
+msgstr "تم الانتهاء"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_16
+msgid "Dry Flowers Bouquet"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Easily handle your accounting with the integrated <strong>Accounting "
+"App</strong>."
+msgstr "قم بإدارة حساباتك بكل سهولة مع <strong>تطبيق المحاسبة</strong> المدمج."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Easily process in-store purchases and offer flexible payment options."
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Easily turn event requests from Website into beautiful floral creations by "
+"creating projects"
+msgstr ""
+"حوّل طلبات الفعاليات من الموقع الإلكتروني بسهولة إلى تنسيقات زهور مبدعة من "
+"خلال إنشاء مشاريع"
+
+#. module: florist
+#: model:project.project,name:florist.project_project_1
+msgid "Emily & Paul Wedding"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Ensure you have fresh flowers at all times."
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Event Creator&amp;nbsp;"
+msgstr "منشئ الفعاليات&amp;nbsp;"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Every customer is at the center of what we do"
+msgstr "كافة عملائنا هم محور اهتمامنا"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Excellence"
+msgstr "التميز"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Floral Designs for Life’s Special Events&amp;nbsp;"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Florist"
+msgstr "منسق أزهار"
+
+#. module: florist
+#: model:hr.job,name:florist.hr_job_2
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Flower Shop Director"
+msgstr ""
+
+#. module: florist
+#: model:hr.department,name:florist.hr_department_2
+#: model:hr.job,name:florist.hr_job_1
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Flower Shop Sales Assistant"
+msgstr ""
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_1
+msgid "Flowers"
+msgstr "أزهار"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Flowers for Every Moment"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "Follow us"
+msgstr "تابعنا"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"Founded by flower lovers for flower lovers, BloomWorks is your neighborhood "
+"florist with a flair for elegance. We believe every flower has a story to "
+"tell, and we're here to help you express it. Whether it’s a gift, a wedding,"
+" or a workspace refresh, we craft each arrangement with heart and soul."
+msgstr ""
+"تأسست شركة BloomWorks من قِبَل عشاق الزهور لعشاق الزهور الآخرين، تُعد "
+"BloomWorks بمثابة بائع الزهور القريب منك والذي يتميز بالأناقة. نحن نؤمن أن "
+"لكل زهرة قصة ترويها ونحن هنا لمساعدتك في التعبير عنها. سواءً كانت هدية، أو "
+"حفل زفاف، أو تجديد مساحة العمل، فإننا نصنع كل باقة زهور بقلب وروح."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Get to know us"
+msgstr "تعرّف علينا"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_15
+msgid "Gift Card"
+msgstr "بطاقة الهدايا"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Hugo Petal"
+msgstr "هيوغو بيتال"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "I can buy myself flowers.&amp;nbsp;"
+msgstr ""
+
+#. module: florist
+#: model:project.task.type,name:florist.project_task_type_2
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_10
+msgid "Iris"
+msgstr "Iris"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Lily Scott"
+msgstr "ليلي سكوت"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Link the \"Contact Us\" button on your website’s contact form to "
+"automatically <strong>create an opportunity </strong>in your CRM."
+msgstr ""
+"اربط زر ”تواصل معنا“ في استمارة التواصل على موقعك الإلكتروني لإنشاء "
+"<strong>فرصة </strong>تلقائيًا في نظام إدارة علاقات العملاء (CRM)."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Event Requests and Deliver Floral Success"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Opportunities and Handle Tailor-Made Orders"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Purchases"
+msgstr "إدارة المشتريات"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Sales and Payments in Point of Sale"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Odoo is entirely integrated into an App. Download it to turn your phone into"
+" a tool to manage your entire workflow."
+msgstr ""
+"إن نظام أودو مدمج بالكامل في تطبيق. قم بتنزيله لتحويل هاتفك إلى أداة تتيح لك "
+"إدارة سير عملك بالكامل."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Odoo offers endless customization possibilities for your flower business:"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Of course, this is just an overview of the features included in this "
+"package. Feel free to add new apps, delete/modify demo data, and test "
+"everything around!"
+msgstr ""
+"بالطبع، هذه مجرد لمحة عامة عن الخصائص التي تشملها هذه الباقة. لا تتردد في "
+"إضافة تطبيقات جديدة، وحذف/تعديل البيانات التجريبية، واختبار كل شيء حولك!"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Organize flower workshops to engage with customers using the <strong>Events "
+"App</strong>."
+msgstr ""
+"نظم ورش عمل متخصصة في الزهور للتفاعل مع العملاء باستخدام <strong>تطبيق "
+"فعاليات</strong>."
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_3
+msgid "Other"
+msgstr "غير ذلك"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Passion for Service"
+msgstr ""
+
+#. module: florist
+#: model:product.template,name:florist.product_template_6
+msgid "Peonies"
+msgstr "زهور الفاونيا"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Schedule a demo"
+msgstr "قم بجدولة عرض توضيحي"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_11
+msgid "Seasonal Bouquet (Mixed Flowers)"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Set up recurring delivery services for offices or homes, such as a weekly "
+"bouquet delivery, with the <strong>Subscriptions App</strong>."
+msgstr ""
+"قم بإعداد خدمات التوصيل المتكررة للمكاتب أو المنازل، مثل توصيل باقة زهور "
+"أسبوعية، باستخدام <strong>تطبيق الاشتراكات</strong>."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Set up<strong> pricelists</strong> to manage promotions easily, like "
+"offering <strong>15% off all bouquets for Mother’s &amp; Father's "
+"Day</strong> or other seasonal events."
+msgstr ""
+"قم بإعداد <strong>قوائم أسعار</strong> لإدارة العروض الترويجية بسهولة، مثل "
+"تقديم <strong>خصم بنسبة 15% على كافة باقات الزهور بمناسبة عيد الأم؛ أو عيد "
+"الأب</strong> أو المناسبات الموسمية الأخرى."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "Submit"
+msgstr "إرسال"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_9
+msgid "Sunflower"
+msgstr "زهرة عباد الشمس"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Sustainability"
+msgstr "الاستدامة"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_17
+msgid "Table Centerpieces"
+msgstr "الزينة المركزية للطاولات"
+
+#. module: florist
+#: model:project.project,label_tasks:florist.project_project_1
+msgid "Tasks"
+msgstr "المهام"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"The package includes the Point of Sale (POS) app for handling in-store purchases, the Sales app for managing quotations and orders, the Website to showcase your floral vision and the Project app to track tasks and deadlines for specific\n"
+"        event requests. Whether you're creating a seasonal bouquet for a gift or planning floral arrangements for a wedding, Odoo helps you stay organized and deliver beautiful results to your clients."
+msgstr ""
+"تتضمن الباقة تطبيق نقطة البيع (POS) لإدارة عمليات الشراء داخل المتجر، وتطبيق "
+"المبيعات لإدارة عروض الأسعار والطلبات، والموقع الإلكتروني لعرض رؤيتك، وتطبيق "
+"إدارة المشاريع لتتبع المهام والمواعيد النهائية\n"
+"         لطلبات مناسبات معينة. سواءً كنت تُنشئ باقة موسمية لهدية أو تخطط "
+"لتنسيق الأزهار لحفل زفاف، يساعدك أودو على البقاء منظماً وتقديم نتائج جميلة "
+"لعملائك."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"There are millions of other ways to adapt your Odoo setup to fit your "
+"business needs."
+msgstr "توجد ملايين الطرق الأخرى لتكييف إعدادات أودو لتناسب احتياجات عملك."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"These all go free in your current subscription; feel free to explore! 🙃"
+msgstr "كافة هذه الخصائص مجانية في اشتراكك الحالي؛ فلا تتردد في استكشافها! 🙃"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"This setup is perfect for florists who specialize in providing fresh flowers, customized bouquets, and event floral designs, catering to walk-in customers and fulfilling orders for occasions like weddings, birthday dinners, or corporate\n"
+"        events."
+msgstr ""
+"هذا الإعداد مثالي لبائعي الزهور المتخصصين في تقديم الزهور النضرة وباقات "
+"الزهور المخصصة وتصاميم زهور المناسبات، وتلبية طلبات العملاء القادمين دون "
+"موعد مسبق وتلبية طلبات المناسبات مثل حفلات الزفاف أو حفلات أعياد الميلاد أو "
+"مناسبات\n"
+"        الشركات."
+
+#. module: florist
+#: model:project.task.type,name:florist.project_task_type_1
+msgid "To Do"
+msgstr "المهام المراد تنفيذها"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Track stock in real-time, manage multiple storage locations, automate "
+"restocking, and monitor flowers freshness and avoid shortages with the "
+"<strong>Inventory App</strong>."
+msgstr ""
+"تتبع المخزون في الوقت الفعلي، وقم بإدارة مواقع تخزين متعددة، وأتمتة عمليات "
+"إعادة تزويد المخزون، ومراقبة جودة الزهور وتجنب نقص المخزون باستخدام "
+"<strong>تطبيق إدارة المخزون</strong>."
+
+#. module: florist
+#: model:product.template,name:florist.product_template_7
+msgid "Tulips"
+msgstr "أزهار الزنبق"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Use the <strong>Planning App</strong> to schedule your team’s shifts, "
+"ensuring the right staffing for busy event days."
+msgstr ""
+"استخدم <strong>تطبيق التخطيط</strong> لجدولة نوبات عمل فريقك، مما يضمن توفر "
+"الموظفين المناسبين في أيام الفعاليات المزدحمة."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Use the <strong>Sales Reporting</strong> to analyze flower sales trends "
+"around major events like Valentine's Day, Mother's Day, Father's Day, or "
+"during summer wedding seasons."
+msgstr ""
+"استخدم <strong>تقارير المبيعات</strong> لتحليل اتجاهات مبيعات الزهور في "
+"المناسبات الكبرى مثل عيد الحب أو عيد الأم أو عيد الأب أو خلال مواسم الزفاف "
+"الصيفية."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Use the chatter of a Purchase Order to communicate with the vendor about a "
+"specific delivery and post a picture if something is missing compared to "
+"what was ordered."
+msgstr ""
+"استخدم الدردشة الخاصة بطلب الشراء للتواصل مع البائع بشأن عملية تسليم محددة "
+"ونشر صورة إذا كان هناك شيء مفقود مقارنة بما تم طلبه."
+
+#. module: florist
+#: model:product.template,name:florist.product_template_18
+msgid "Venue Floral Design"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid ""
+"We are a team of passionate people whose goal is to improve everyone's life "
+"through disruptive products. We build great products to solve your business "
+"problems. Our products are designed for small to medium size companies "
+"willing to optimize their performance."
+msgstr ""
+"نحن فريق من الأفراد الذين يملؤهم الشغف، نهدف إلى جعل حياة الجميع أسهل عن "
+"طريق المنتجات المطورة. نحن نصنع منتجات رائعة لنقوم بحل كافة المشاكل التي قد "
+"تواجهك أثناء عملك. منتجاتنا مصممة خصيصاً من أجل الشركات الصغيرة إلى المتوسطة "
+"التي تسمو إلى تحسين أدائها."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"We are committed to quality at every step: from the first bud to the final "
+"arrangement.&amp;nbsp;<br/>"
+msgstr ""
+"نحن ملتزمون بالجودة في كل خطوة: من البراعم الأولى وحتى التنسيقات "
+"النهائية.&amp;nbsp;<br/>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"We design unique floral arrangements that capture the personality of every "
+"client and every occasion.&amp;nbsp;<br/>"
+msgstr ""
+"نصمم تنسيقات أزهار فريدة من نوعها تعكس شخصية كل عميل ومناسبة.&amp;nbsp;<br/>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"We partner with local and seasonal growers to promote eco-friendly, fresh "
+"flower sourcing.&amp;nbsp;<br/>"
+msgstr ""
+"نحن نتعاون مع مزارعين محليين وموسميين لتعزيز توريد الزهور النضرة الصديقة "
+"للبيئة.&amp;nbsp;<br/>"
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_4
+msgid "Wedding"
+msgstr "حفل الزفاف"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_12
+msgid "Wedding Bouquet"
+msgstr "باقة أزهار العروس"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Welcome to the <strong>Odoo Florist Package</strong>!"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr "هل ترغب في مناقشة إعدادات أودو معنا أو تريد التعمق أكثر؟"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"You can access every installed App in your Odoo database on your main "
+"dashboard."
+msgstr ""
+"يمكنك الوصول إلى كل تطبيق تم تثبيته في قاعدة بيانات أودو الخاصة بك على لوحة "
+"بياناتك الرئيسية."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"You should be able to execute the following flows to have an overview of "
+"various processes you can quickly execute with this package using Odoo."
+msgstr ""
+"من المفترض أن تكون قادراً على تنفيذ العمليات التالية حتى تحصل على نظرة عامة "
+"على العمليات المختلفة التي يمكنك تنفيذها بسرعة باستخدام هذه الباقة باستخدام "
+"أودو."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "academy"
+msgstr "أكاديمية"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "and"
+msgstr "و"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "blue flower with black background"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "documentation"
+msgstr "التوثيق"
+
+#. module: florist
+#: model:crm.tag,name:florist.crm_tag_1
+msgid "event"
+msgstr "الفعالية"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "green leafed plant clip art"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "green leaves"
+msgstr "أوراق خضراء"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "hello@mycompany.com"
+msgstr "hello@mycompany.com"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "if you need help!"
+msgstr "في حال احتجت إلى المساعدة!"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_6
+msgid "large"
+msgstr "كبير"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_5
+msgid "medium"
+msgstr "وسط"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "orange flower under blue sky during daytime"
+msgstr ""
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_2
+msgid "purple"
+msgstr "بنفسجي"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "purple flower under blue sky during daytime"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "purple, white, and pink floral painting"
+msgstr ""
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_3
+msgid "red"
+msgstr "أحمر"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "request a demo"
+msgstr "طلب عرض توضيحي"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_4
+msgid "small"
+msgstr "صغير"
+
+#. module: florist
+#: model:crm.tag,name:florist.crm_tag_2
+msgid "wedding"
+msgstr "عرس"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "white flowers in macro shot"
+msgstr ""
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "white-and-brown sunflower field during daytime"
+msgstr ""
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_1
+msgid "yellow"
+msgstr "أصفر"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "yellow and red flower under blue sky during daytime"
+msgstr ""

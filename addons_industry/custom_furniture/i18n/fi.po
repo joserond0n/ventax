@@ -1,0 +1,1315 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * custom_furniture
+#
+# Translators:
+# Henri Komulainen <henri.komulainen@web-veistamo.fi>, 2024
+# Svante Suominen <svante.suominen@web-veistamo.fi>, 2024
+# Kim Asplund <kim.asplund@gmail.com>, 2024
+# Veikko Väätäjä <veikko.vaataja@gmail.com>, 2024
+# Martin Trigaux, 2024
+# Ossi Mantylahti <ossi.mantylahti@obs-solutions.fi>, 2024
+# Tiffany Chang, 2024
+# Tuomo Aura <tuomo.aura@web-veistamo.fi>, 2024
+# Jarmo Kortetjärvi <jarmo.kortetjarvi@gmail.com>, 2024
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-09-30 16:04+0000\n"
+"PO-Revision-Date: 2025-09-17 03:00+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Finnish <https://translate.odoo.com/projects/odoo-19/"
+"custom_furniture/fi/>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"*This list will, of course, depend on your installed apps and configuration."
+msgstr ""
+"*Tämä luettelo riippuu tietenkin asennetuista sovelluksista ja määrityksistä."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+", and feel free\n"
+"                        to"
+msgstr ", ja voit rohkeasti"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "1. Opportunities &amp; CRM 🎯"
+msgstr "1. Myyntimahdollisuudet &amp; CRM 🎯"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "2. Products &amp; services 🪑"
+msgstr "2. Tuotteet &amp; palvelut 🪑"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "3. Quotations &amp; sales 💰"
+msgstr "3. Tarjoukset &amp; myynti 💰"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_24_product_template
+msgid "3/8 Hex Head Bolts"
+msgstr "3/8 kuusiokantapultit"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_28_product_template
+msgid "38x38 - 270 pine"
+msgstr "38x38 - 270 mäntyä"
+
+#. module: custom_furniture
+#: model:planning.role,name:custom_furniture.planning_role_3
+msgid "3D Designer"
+msgstr "3D-suunnittelija"
+
+#. module: custom_furniture
+#: model:account.analytic.account,name:custom_furniture.account_analytic_account_1
+#: model:project.project,name:custom_furniture.project_project_1
+msgid "3D Renderings"
+msgstr "3D-luonnokset"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "4. Purchases &amp; inventory 📦"
+msgstr "4. Ostot &amp; varastot 📦"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "5. Project &amp; Field Services 🦺"
+msgstr "5. Projekti &amp; Kenttähuolto 🦺"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "6. Manufacture &amp; Quality ✅"
+msgstr "6. Valmistus &amp; laatu ✅"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "7. Planning &amp; resources 🗓️"
+msgstr "7. Suunnittelu &amp; resurssit 🗓️"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "8. Invoicing 🧾"
+msgstr "8. Laskutus 🧾"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<span class=\"h1-fs\"><strong>Do you want to go further? 🚀</strong></span>"
+msgstr ""
+"<span class=\"h1-fs\"><strong>Haluatko jatkaa pidemmälle? 🚀</strong></span>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<span style=\"font-weight: normal;\">🎓 Reordering rules</span>"
+msgstr "<span style=\"font-weight: normal;\">🎓 Uudelleentilaussäännöt</span>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong><span class=\"h1-fs\" style=\"font-size: 3rem;\">Custom Furniture "
+"Production</span></strong>"
+msgstr ""
+"<strong><span class=\"h1-fs\" style=\"font-size: 3rem;\""
+">Mittatilauskalusteiden valmistus</span></strong>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<strong><span class=\"h1-fs\">Use case:</span></strong>"
+msgstr "<strong><span class=\"h1-fs\">Käyttötapaus:</span></strong>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<strong><span class=\"h4-fs\">Goods</span></strong>"
+msgstr "<strong><span class=\"h4-fs\">Tavarat</span></strong>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<strong><span class=\"h4-fs\">Services</span></strong>"
+msgstr "<strong><span class=\"h4-fs\">Palvelut</span></strong>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Based on timesheets, subcontracted</strong> (Design presentation "
+"&amp; revisions, this config will create a new Purchase Order to buy this "
+"prestation and create a task in the dedicated project)."
+msgstr ""
+"<strong>Työaikataulujen perusteella, alihankinta</strong> (Design "
+"presentaatiot &amp; tarkistukset, tämä asetus luo uuden ostotilauksen tämän "
+"esiasetuksen ostamiseen ja luo tehtävän vastaavaan projektiin)."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Based on timesheets</strong> (Concept Development and 3D renderings,"
+" this one will create a specific task in the existing \"3D Renderings\" "
+"Project)"
+msgstr ""
+"<strong>Työaikataulujen perusteella</strong> (konseptin kehittäminen ja 3D-"
+"versiot, tämä luo erityisen tehtävän olemassa olevaan \"3D-versiot\""
+"-projektiin)"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Based on timesheets</strong> - Field services (Delivery and "
+"installation &amp; Electrical and lighting installation) will automatically "
+"create a task in the Field Service App."
+msgstr ""
+"<strong>Perustuu työaikakirjauksiin</strong> - Kenttäpalvelut (toimitus ja "
+"asennus &amp; sähkö- ja valaistusasennus) luo automaattisesti tehtävän "
+"Kenttähuolto-sovellukseen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "<strong>Basics:</strong>"
+msgstr "<strong>Perustiedot:</strong>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Components </strong>that will serve to create manufactured products."
+msgstr "<strong>Komponentit </strong>, joista luodaan valmistettuja tuotteita."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Consumable goods:</strong> These will not be tracked (Such as bolts,"
+" finish painting, and sandpaper)."
+msgstr ""
+"<strong>Kulutustavarat:</strong> (Kuten pultit, maalaus ja hiekkapaperi)."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Jane Design</strong>: She is your subcontractor for Design "
+"presentations and revisions."
+msgstr ""
+"<strong>Jane Design</strong>: Hän on alihankkijasi design presentaatioiden "
+"ja tarkistusten osalta."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Manufactured Goods </strong>will be manufactured based on a Bill of "
+"Material."
+msgstr ""
+"<strong>Valmistetut tavarat </strong>valmistetaan materiaaliluettelon "
+"perusteella."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>My Chairs Vendor</strong>: Will provide you Conference chairs to "
+"complete your order."
+msgstr ""
+"<strong>Tuolieni toimittaja</strong>: Tarjoaa sinulle tuoleja "
+"konferensseihin tilauksesi loppuun saattamiseksi."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>My Metal Vendor</strong>: Will provide the Conference Table Metal "
+"Legs you need to manufacture the conference table."
+msgstr ""
+"<strong>Metallin toimittaja</strong>: Tarjoaa konferenssipöytiin "
+"metallijalat, joita tarvitset konferenssipöydän valmistamiseen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>My Rug Vendor</strong>: Will provide you the custom area rug in "
+"sufficient square meters."
+msgstr ""
+"<strong>Mattojen toimittaja</strong>: Tarjoaa sinulle mittatilaustyönä "
+"tehdyn maton."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>My Wood Vendor</strong>: Will send you the Oak Wood Panels you need "
+"to create the tables."
+msgstr ""
+"<strong>Puun toimittaja</strong>: Lähettää sinulle pöytien luomiseen "
+"tarvitsemasi tammipuupaneelit."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Prepaid services, fixed price</strong> (Initial design consultation "
+"&amp; Final Inspection. Note that the first one will also create a new "
+"project for each confirmed order to ensure Project follow-up)."
+msgstr ""
+"<strong>Ennakkoon maksetut palvelut, kiinteään hintaan</strong> ("
+"Alkuperäinen suunnittelukonsultaatio &amp; lopputarkastus. Huomaa, että "
+"ensimmäinen luo myös uuden projektin jokaiselle vahvistetulle tilaukselle "
+"projektin seurannan varmistamiseksi)."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"<strong>Purchased Goods</strong> that will be purchased and sold to your "
+"customers."
+msgstr ""
+"<strong>Ostetut tavarat</strong>, jotka ostetaan ja myydään asiakkaillesi."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"A Quality Check Point has been set for each product. It requires your worker"
+" or the Quality Team to take a picture of any manufactured item. Use any "
+"image to pass the check for this demo."
+msgstr ""
+"Kullekin tuotteelle on asetettu laaduntarkistuspiste. Asetus edellyttää, "
+"että työntekijäsi tai laatutiimi ottaa kuvan valmistetusta tuotteesta. Voit "
+"käyttää mitä tahansa kuvaa läpäistäksesi tarkastuksen tässä demossa."
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_7_product_template
+msgid "Accent chairs"
+msgstr "Koristetuolit"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"All these components will give you an accurate overview on the project "
+"profitability."
+msgstr ""
+"Kaikki nämä osat antavat sinulle kattavan yleiskuvan projektin "
+"kannattavuudesta."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Analytic Items ➡️ Track any cost using Analytic Items from the Accounting "
+"App"
+msgstr ""
+"Analyyttiset tuotteet ➡️ Seuraa mitä tahansa kustannuksia Kirjanpito-"
+"sovelluksen analyyttisten erien avulla"
+
+#. module: custom_furniture
+#: model:planning.role,name:custom_furniture.planning_role_2
+msgid "Architect"
+msgstr "Arkkitehti"
+
+#. module: custom_furniture
+#: model:project.task.type,name:custom_furniture.project_task_type_17
+msgid "Backlog"
+msgstr "Kehitysjono"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Basics:"
+msgstr "Perustiedot:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Before generating an intermediary invoice in the\n"
+"                <strong>\n"
+"                        <font class=\"text-o-color-1\">Invoicing</font>\n"
+"                </strong>\n"
+"                app, freeze the project status in the\n"
+"                <strong>\n"
+"                        <font class=\"text-o-color-1\">Project</font>\n"
+"                </strong>\n"
+"                app to get an overview of the progress in terms of:"
+msgstr ""
+"Ennen välityslaskun luomista <strong>\n"
+"                                        <font class=\"text-o-color-1\""
+">Laskutus</font>\n"
+"                                </strong>\n"
+"                                -sovelluksessa, jäädytä projektin tila "
+"<strong>\n"
+"                                        <font class=\"text-o-color-1\""
+">Projekti</font>\n"
+"                                </strong>\n"
+"                                -sovelluksessa saadaksesi yleiskuvan "
+"edistymisestä seuraavissa asioissa:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Bills of Materials"
+msgstr "Osaluettelot"
+
+#. module: custom_furniture
+#: model:product.attribute.value,name:custom_furniture.product_attribute_value_1
+msgid "Black"
+msgstr "Musta"
+
+#. module: custom_furniture
+#: model:product.attribute.value,name:custom_furniture.product_attribute_value_3
+msgid "Blue"
+msgstr "Sininen"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"By default, there is a filter on \"Sales\" products; remove it from the "
+"search bar to see all products available."
+msgstr ""
+"Oletusarvoisesti \"Myyntituotteet\" on suodatetaan; poista suodatin "
+"hakupalkista nähdäksesi kaikki saatavilla olevat tuotteet."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"By uploading this module's demo data, your database has been filled with a "
+"complete flow from the opportunity to delivery and some demo data to execute"
+" the flows described hereunder."
+msgstr ""
+"Kun lataat tämän moduulin demotiedot, tietokantaasi lisätään täysi "
+"työnkulku, joka opastaa sinut myyntimahdollisuudesta toimitukseen, ja "
+"joitakin demotietoja, joiden avulla voit suorittaa alla kuvatut työnkulut."
+
+#. module: custom_furniture
+#: model:sale.order.template.line,name:custom_furniture.sale_order_template_line_1
+msgid "Concept & Creation"
+msgstr "Konsepti & luominen"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_3_product_template
+msgid "Concept development and 3D renderings"
+msgstr "Konseptin kehittäminen ja 3D-renderöinnit"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_template_19
+msgid "Conference Table Metal Legs"
+msgstr "Kokouspöydän metallijalat"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_9_product_template
+msgid "Conference chairs"
+msgstr "Konferenssituolit"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Confirm the quotation. Your top bar shows that it creates different tasks in different projects, an upcoming delivery, a purchase, and various hours to plan. These are all automated actions based on your product configuration.\n"
+"                These will be detailed in the following topics."
+msgstr ""
+"Vahvista tarjous. Yläpalkkisi näyttää, että se luo erilaisia tehtäviä eri "
+"projekteihin, tulevan toimituksen, oston ja erilaisia tunteja "
+"suunniteltavaksi. Nämä kaikki ovat automaattisia toimintoja, jotka "
+"perustuvat tuotekonfiguraatioihisi.\n"
+"                Niistä kerrotaan tarkemmin seuraavissa aiheissa."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Create a down payment from the sales order as the first invoicing step. This will generate the first invoice in the\n"
+"                <strong>\n"
+"                        <font class=\"text-o-color-1\">Invoicing</font>\n"
+"                </strong>\n"
+"                app. Then, schedule one or several \"Invoicing Schedule\" activities on the sales order so you never forget to send an intermediary invoice to sustain your cash flow."
+msgstr ""
+"Luo ennakkomaksu myyntitilauksesta ensimmäisenä laskutusvaiheena. Tämä luo "
+"ensimmäisen laskun\n"
+"                <strong>\n"
+"                        <font class=\"text-o-color-1\">Laskutus</font>\n"
+"                </strong>\n"
+"                -sovelluksessa. Aikatauluta sitten yksi tai useampi "
+"\"Laskutusaikataulu\"-toiminto myyntitilauksessa, jotta et koskaan unohda "
+"lähettää välilaskuja kassavirran ylläpitämiseksi."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Create a stunning <strong><font class=\"text-o-color-1\">website</font></strong> and start receiving orders directly in Odoo. Go live with your <strong><font class=\"text-o-color-1\">E-shop</font></strong> in a few\n"
+"                        minutes."
+msgstr ""
+"Luo upea <strong><font class=\"text-o-color-1\">verkkosivu</font></strong> "
+"ja ota tilauksia vastaan suoraan Odoossa. Ota käyttöön <strong><font class="
+"\"text-o-color-1\">Verkkokauppa</font></strong> muutamassa \n"
+"                            minuutissa."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Create an opportunity each time you face a potential customer, receive a "
+"phone call, etc."
+msgstr ""
+"Luo myyntimahdollisuus joka kerta, kun kohtaat potentiaalisen asiakkaan, kun "
+"saat puhelun jne."
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_12_product_template
+msgid "Custom area rug"
+msgstr "Räätälöity matto"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_template_8
+msgid "Custom conference table"
+msgstr "Räätälöity neuvottelupöytä"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_10_product_template
+msgid "Custom dresser"
+msgstr "Räätälöity lipasto"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_5_product_template
+msgid "Custom reception desk"
+msgstr ""
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_11_product_template
+msgid "Custom wall shelving unit"
+msgstr "Räätälöity seinähyllystö"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Dashboard ➡️ Your project's status at a glance."
+msgstr "Koontinäyttö ➡️ Projektin tila yhdellä silmäyksellä."
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_13_product_template
+msgid "Delivery and installation"
+msgstr "Toimitus ja asennus"
+
+#. module: custom_furniture
+#: model:account.analytic.account,name:custom_furniture.account_analytic_account_4
+#: model:project.project,name:custom_furniture.project_project_4
+msgid "Design Subcontracting"
+msgstr "Suunnittelun alihankinta"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_4_product_template
+msgid "Design presentation and revisions"
+msgstr "Suunnittelun esittely ja tarkistukset"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr "Lue lisää Odoosta sukeltamalla meidän"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Discover the basics of this package and explore all the possibilities Odoo "
+"offers to improve your experience."
+msgstr ""
+"Tutustu tämän paketin perustietoihin ja kaikkiin Odoon tarjoamiin "
+"käyttökokemuksesi parannusmahdollisuuksiin."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Do you want to go further? 🚀"
+msgstr "Haluatko jatkaa? 🚀"
+
+#. module: custom_furniture
+#: model:project.task.type,name:custom_furniture.project_task_type_21
+msgid "Done"
+msgstr "Valmis"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_14_product_template
+msgid "Electrical and lighting installation"
+msgstr "Sähkö- ja valaistusasennukset"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Ensure a frictionless manufacturing process by accessing the Manufacture "
+"App."
+msgstr "Varmista kitkaton tuotantoprosessi käyttämällä Tuotanto-sovellusta."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Ensure a perfect follow-up of your projects with <strong><font class=\"text-"
+"o-color-1\">Project</font></strong> &amp; <strong><font class=\"text-o-"
+"color-1\">Field Services Apps</font></strong>."
+msgstr ""
+"Varmista hankkeidesi täydellinen seuranta <strong><font class="
+"\"text-o-color-1\">Projekti-</font></strong> &amp; <strong><font class="
+"\"text-o-color-1\">Kenttähuolto-sovelluksilla</font></strong>."
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_6_product_template
+msgid "Executive chairs"
+msgstr "Johdon tuolit"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Explore our documentation to ensure the correct configuration for each "
+"product, and do not hesitate to duplicate and edit an existing product."
+msgstr ""
+"Tutustu dokumentaatioomme varmistaaksesi, että kunkin tuotteen kokoonpano on "
+"tehty oikein, äläkä epäröi kopioida ja muokata olemassa olevaa tuotetta."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Fasten your <strong><font class=\"text-o-"
+"color-1\">Purchases</font></strong>. Keep track of your inventory, and "
+"follow your deliveries in the <strong><font class=\"text-o-"
+"color-1\">Inventory App</font></strong>."
+msgstr ""
+"Vedä<strong><font class=\"text-o-color-1\">Ostohousut</font></strong> "
+"jalkaan. Pidä kirjaa varastostasi ja seuraa toimituksiasi <strong><font "
+"class=\"text-o-color-1\">Varastointi-sovelluksella</font></strong>."
+
+#. module: custom_furniture
+#: model:account.analytic.account,name:custom_furniture.account_analytic_account_3
+msgid "Field Service"
+msgstr "Kenttähuolto"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_15_product_template
+msgid "Final inspection and client walkthrough"
+msgstr "Lopputarkastus ja harjoitus asiakkaan kanssa"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Follow your equipment status and maintenance with the <strong><font "
+"class=\"text-o-color-1\">Maintenance App</font></strong>."
+msgstr ""
+"Seuraa laitteiden tilaa ja huoltoa <strong><font class=\"text-o-color-1\""
+">Huolto-sovelluksella</font></strong>."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Follow your planning and keep track of worked time in the <strong><font "
+"class=\"text-o-color-1\">Planning &amp; Timesheets Apps</font></strong>."
+msgstr ""
+"Seuraa suunnitelmiasi ja pidä kirjaa työajasta <strong><font class="
+"\"text-o-color-1\">Suunnittelu- &amp; Työaikataulut-"
+"sovelluksella</font></strong>."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"For this use case, open the David Patel quotation. You can see a complete "
+"setup using all the products mentioned in the previous topic."
+msgstr ""
+"Avaa tätä käyttötapausta varten David Patelin tarjous. Näet täydellisen "
+"asennuksen, jossa käytetään kaikkia edellisessä kappaleessa mainittuja "
+"tuotteita."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "From WH ➡️ Deliveries from your warehouse to this specific customer"
+msgstr "Varastosta ➡️ Toimitukset varastostasi kyseiselle asiakkaalle"
+
+#. module: custom_furniture
+#: model:sale.order.template.line,name:custom_furniture.sale_order_template_line_3
+msgid "Furnitures"
+msgstr "Huonekalut"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Go to the Shop Floor App and validate the first step of your production by "
+"clicking on it. Continue with the other steps until you can register your "
+"production."
+msgstr ""
+"Siirry Valmistusketju-sovellukseen ja vahvista tuotannon ensimmäinen vaihe "
+"klikkaamalla sitä. Edistä muita vaiheita, kunnes voit rekisteröidä "
+"tuotantosi."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Hello there!"
+msgstr "Hei vaan!"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"If you do not have a specific installation task or want to deliver it "
+"separately, you can do it in the Inventory App."
+msgstr ""
+"Jos sinulla ei ole tiettyä asennustehtävää tai haluat toimittaa sen "
+"erikseen, voit tehdä sen Varastointi-sovelluksessa."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"If you usually structure your quotations similarly, use the Quotation "
+"Template feature. It will allow you to configure a set of products and "
+"sections that will always be imported when you select it."
+msgstr ""
+"Jos rakennat tarjouksesi yleensä samalla kaavalla, käytä tarjousmalli-"
+"toimintoa. Sen avulla voit määrittää joukon tuotteita ja osioita, jotka "
+"tuodaan aina, kun valitset sen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"If you want to execute a practical guided tour of this module, you should "
+"Import demo data and try the Demo - Use Case. (In the next Knowledge "
+"Article)"
+msgstr ""
+"Jos haluat tutustua moduuliin käytännössä, sinun kannattaa tuoda demotiedot "
+"ja kokeilla Demo - käyttötapausta. (Seuraavassa Tietokirjaston artikkelissa)"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"If you want to remove this part of your process, you can use reordering "
+"rules. These will ensure a fluid replenishment based on minimum quantities "
+"of each product or based on orders."
+msgstr ""
+"Jos haluat poistaa tämän osan prosessista, voit käyttää "
+"uudelleenjärjestämissääntöjä. Niillä varmistat sujuvan täydennystoiminnan "
+"kunkin tuotteen vähimmäismäärien tai tilausten perusteella."
+
+#. module: custom_furniture
+#: model:project.task.type,name:custom_furniture.project_task_type_19
+msgid "In progress"
+msgstr "Kesken"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"In the Purchase Apps, you can see all your Requests For Quotation, which are"
+" ready to be sent to your providers. When you have confirmation that your "
+"order has been placed, confirm each RFQ to continue the process."
+msgstr ""
+"Ostot-sovelluksessa näet kaikki tarjouspyyntösi, jotka ovat valmiina "
+"lähetettäväksi palveluntarjoajille. Kun saat vahvistuksen siitä, että "
+"tilauksesi on tehty, vahvista jokainen tarjouspyyntö jatkaaksesi prosessia."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"In this App, you can see that the delivery is not yet ready to be shipped, as you currently don't have the necessary products. If you navigate to Operations &gt; Replenishment, you will find the list of suggested purchase/manufacture\n"
+"                orders missing to complete this order. Select everything, and click on \"Replenish\" &gt; \"Order.\""
+msgstr ""
+"Tässä sovelluksessa näet, että toimitus ei ole vielä valmis lähetettäväksi, "
+"koska sinulla ei ole tällä hetkellä tarvittavia tuotteita. Jos siirryt "
+"kohtaan Toiminnot &gt; Täydennys, löydät luettelon ehdotetuista puuttuvien "
+"komponenttien osto-/tuotanto-\n"
+"                tilauksista, jotka tulisi tämän tilauksen valmistumiseksi. "
+"Valitse kaikki ja napsauta \"Täydennä\" &gt; \"Tilaa\""
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_2_product_template
+msgid "Initial design consultation and space assessment"
+msgstr "Alustava suunnittelukonsultaatio ja tilojen arviointi"
+
+#. module: custom_furniture
+#: model:sale.order.template.line,name:custom_furniture.sale_order_template_line_5
+msgid "Installation"
+msgstr "Asennus"
+
+#. module: custom_furniture
+#: model:planning.role,name:custom_furniture.planning_role_1
+msgid "Installer"
+msgstr "Asentaja"
+
+#. module: custom_furniture
+#: model:product.attribute.value,name:custom_furniture.product_attribute_value_6
+msgid "Invisible"
+msgstr "Näkymättömissä"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Invoice at the right time with the <strong><font class=\"text-o-"
+"color-1\">Invoice App</font></strong>."
+msgstr ""
+"Laskuta täsmällisesti <strong><font class=\"text-o-color-1\">Laskutus-"
+"sovelluksella</font></strong>."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Invoices"
+msgstr "Laskut"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Level up your Manufacture process with the <strong><font class=\"text-o-"
+"color-1\">Manufacture App</font></strong>."
+msgstr ""
+"Tehosta tuotantoprosessiasi <strong><font class=\"text-o-color-1\">Tuotanto-"
+"sovelluksella</font></strong>."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Manage all your communication channels in one place with Odoo <strong><font class=\"text-o-color-1\">Marketing Automation</font></strong>, <strong><font class=\"text-o-color-1\">Email Marketing</font></strong>, \n"
+"                        <strong><font class=\"text-o-color-1\">Social Media Marketing</font></strong>, and <strong><font class=\"text-o-color-1\">SMS Marketing</font></strong>."
+msgstr ""
+"Hallinnoi kaikkia viestintäkanavia yhdestä paikasta yhdessä paikassa Odoon "
+"<strong><font class=\"text-o-color-1\">Markkinointiautomaation</font></"
+"strong>, <strong><font class=\"text-o-color-1\""
+">Sähköpostimarkkinoinnin</font></strong>, \n"
+"                        <strong><font class=\"text-o-color-1\""
+">Somemarkkinoinnin</font></strong> ja<strong><font class=\"text-o-color-1\""
+">Tekstiviestimarkkinoinnin</font></strong> avulla."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Manage your accounting easier than ever with a completely integrated "
+"environment. (<strong><font class=\"text-o-color-1\">Accounting "
+"App</font></strong>)"
+msgstr ""
+"Hallitse kirjanpitoa helpommin kuin koskaan täysin integroidussa "
+"ympäristössä. (<strong><font class=\"text-o-color-1\">Kirjanpito-"
+"sovellus</font></strong>)"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Manage your employees and all your human resources using the <strong><font "
+"class=\"text-o-color-1\">HR Suite.</font></strong>"
+msgstr ""
+"Hallinnoi työntekijöitäsi ja kaikkia henkilöstöresurssejasi käyttämällä "
+"<strong><font class=\"text-o-color-1\">Henkilöstöhallinto-"
+"sovelluksia.</font></strong>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Manage your entire projects with the Project App. You can see that your Sale Order has created a Project with a bunch of already configured tasks. Follow the evolution of your project with tasks, stages, status, and\n"
+"                activities."
+msgstr ""
+"Hallitse koko projektiasi Projekti-sovelluksella. Näet, että "
+"myyntitilauksesi on luonut projektin, jossa on jo joukko ennaltamääritettyjä "
+"tehtäviä. Seuraa projektin kehitystä tehtävien, vaiheiden, tilan ja\n"
+"                toimenpiteiden avulla."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Managing your products and their characteristics is critical in Odoo. This "
+"package includes several configs, which you can explore by navigating to the"
+" Sales App -&gt; Products."
+msgstr ""
+"Tuotteiden ja niiden ominaisuuksien hallinta on Odoossa kriittisen tärkeää. "
+"Tämä paketti sisältää useita konfiguraatioita, joihin voit tutustua "
+"siirtymällä Myynti-sovellukseen &gt; Tuotteet."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Manufacturing Orders"
+msgstr "Tuotantotilaukset"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Materials purchased."
+msgstr "Ostetut materiaalit."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Materials sold."
+msgstr "Myydyt materiaalit."
+
+#. module: custom_furniture
+#: model:product.attribute.value,name:custom_furniture.product_attribute_value_5
+msgid "Natural"
+msgstr "Luonnollinen"
+
+#. module: custom_furniture
+#: model:project.task.type,name:custom_furniture.project_task_type_1
+#: model:project.task.type,name:custom_furniture.project_task_type_15
+msgid "New"
+msgstr "Uusi"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_33_product_template
+msgid "Oak Wood Panel 120x160"
+msgstr "Tamminen puupaneeli 120x160"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_18_product_template
+msgid "Oak Wood Panel 320x160"
+msgstr "Tamminen puupaneeli 320x160"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Odoo is also integrated into an App. You may want your worker to complete "
+"their reports and follow the task on their mobile phone!"
+msgstr ""
+"Odoo on myös integroitu sovellukseen. Ehkä haluat, että työntekijäsi voi "
+"täyttää raporttinsa ja seurata tehtävää matkapuhelimellaan!"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Odoo is entirely integrated into an App. Download it to turn your phone into"
+" an additional cashier (and much more)."
+msgstr ""
+"Odoo on täysin integroitu sovellukseen. Lataa se ja tee puhelimestasi "
+"ylimääräinen kassa (ja paljon muuta)."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Odoo offers you infinite possibilities, such as :"
+msgstr "Odoo tarjoaa sinulle rajattomia mahdollisuuksia, kuten:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Of course, this is just an overview of the features included in this "
+"package. Feel free to add new apps, delete/modify demo data, and test "
+"everything around!"
+msgstr ""
+"Tämä on tietenkin vain yleiskatsaus paketin sisältämistä ominaisuuksista. "
+"Voit vapaasti lisätä uusia sovelluksia, poistaa/muuttaa demotietoja ja "
+"testata ihan kaikkea!"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"On your dashboard, you can see 1 order \"To Launch\" in the Core Board "
+"Composing Machine. Open it to start logging your manufacturing process."
+msgstr ""
+"Koontinäytölläsi näet yhden tilauksen \"Käynnistä\" Core Board Composing "
+"Machine -kohdassa. Avaa se aloittaaksesi tuotantoprosessin kirjaaminen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Once all your orders are confirmed, you are ready to receive them in the "
+"Inventory App. Access it and select the 4 to process button in the Receipts "
+"category. You can now validate the reception of all your orders."
+msgstr ""
+"Kun kaikki tilauksesi on vahvistettu, olet valmis vastaanottamaan ne "
+"Varastointi-sovelluksessa. Siirry sovellukseen ja valitse 4 käsittelyyn -"
+"painike kuitit-kategoriassa. Voit nyt vahvistaa kaikkien tilausten "
+"vastaanoton."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Once your products are correctly set up, creating perfect quotations is "
+"extremely easy. Access the Sales App and click the New button to create a "
+"new quotation. Select your customer and start adding your products."
+msgstr ""
+"Kun tuotteesi on määritetty oikein, täydellisten tarjousten luominen on "
+"erittäin helppoa. Mene Myynti-sovellukseen ja napsauta \"Uusi\"-painiketta "
+"luodaksesi uuden tarjouksen. Valitse asiakkaasi ja aloita tuotteiden "
+"lisääminen."
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_product_27_product_template
+msgid "Orbital Sander 20x20"
+msgstr "Hiomakone 20x20"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Organise your events and connect with your customers easily with the<strong>"
+" <font class=\"text-o-color-1\">Events App</font></strong>."
+msgstr ""
+"Järjestä tapahtumia ja pidä yhteyttä asiakkaisiisi helposti "
+"käyttämällä<strong> <font class=\"text-o-color-1\">Tapahtumat-"
+"sovellusta</font></strong>."
+
+#. module: custom_furniture
+#: model:sale.order.template.line,name:custom_furniture.sale_order_template_line_4
+msgid "Others"
+msgstr "Muut"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Planning"
+msgstr "Suunnittelu"
+
+#. module: custom_furniture
+#: model:product.template,name:custom_furniture.product_template_21
+msgid "Polyurethane Finish 10L"
+msgstr "Polyuretaani viimeistely 10L"
+
+#. module: custom_furniture
+#: model:sale.order.template.line,name:custom_furniture.sale_order_template_line_2
+msgid "Production"
+msgstr "Valmistus"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Provide an excellent after-sales service using the <strong><font "
+"class=\"text-o-color-1\">Helpdesk App</font></strong>."
+msgstr ""
+"Tarjota erinomaista myynnin jälkeistä palvelua käyttämällä apuna "
+"<strong><font class=\"text-o-color-1\">Asiakaspalvelu-"
+"sovellusta</font></strong>."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Purchase Orders"
+msgstr "Ostotilaukset"
+
+#. module: custom_furniture
+#: model:product.attribute.value,name:custom_furniture.product_attribute_value_4
+msgid "Purple"
+msgstr "Violetti"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Reach us"
+msgstr "Tavoitat meidät"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Record your employees' time spent on each project using the Timesheets app. "
+"On the employee form, remember to define an hourly cost."
+msgstr ""
+"Kirjaa työntekijöidesi kuhunkin projektiin käyttämä aika Työaikakirjaukset-"
+"sovelluksen avulla. Muista määritellä työntekijälomakkeella tuntikustannus."
+
+#. module: custom_furniture
+#: model:product.attribute.value,name:custom_furniture.product_attribute_value_2
+msgid "Red"
+msgstr "Punainen"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Redirect the emails sent to"
+msgstr "Uudelleenohjaa sähköpostit osoitteeseen"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Sales Orders"
+msgstr "Myyntitilaukset"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Suppose you navigate to the Field Service App. You can also find service tasks like Delivery and Installation or Electrical and lighting installation. This will allow your workers to log time, pick products, and keep track of the tasks\n"
+"                directly from there."
+msgstr ""
+"Oletetaan, että siirryt Kenttähuolto-sovellukseen. Löydät myös "
+"palvelutehtäviä, kuten Toimitus ja Asennus tai Sähkö- ja valaistusasennus. "
+"Näin työntekijäsi voivat kirjata aikaa, keräillä tuotteita ja seurata "
+"tehtäviä\n"
+"                suoraan sovelluksessa."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Take advantage of every opportunity. The <strong> <font class=\"text-o-color-1\">CRM</font> </strong> centralizes everything and allows you to ensure the efficient follow-up of each request. If the request becomes concrete, create\n"
+"                the customer in the <strong> <font class=\"text-o-color-1\">Contact</font> </strong> app."
+msgstr ""
+"Hyödynnä jokainen mahdollisuus. <strong> <font class=\"text-o-color-1\">CRM</"
+"font> </strong> keskittää kaiken ja mahdollistaa jokaisen pyynnön tehokkaan "
+"seurannan. Jos pyyntö konkretisoituu, luo\n"
+"                asiakas <strong> <font class=\"text-o-color-1\""
+">Yhteystiedot</font> </strong>-sovelluksessa."
+
+#. module: custom_furniture
+#: model:project.project,label_tasks:custom_furniture.project_project_1
+#: model:project.project,label_tasks:custom_furniture.project_project_4
+#: model:project.project,label_tasks:custom_furniture.project_project_6
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Tasks"
+msgstr "Tehtävät"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"The <font class=\"text-o-color-1\"> <strong>CRM</strong> </font> application"
+" allows you to collect requests from your potential customers by aggregating"
+" several sources:"
+msgstr ""
+"<font class=\"text-o-color-1\"> <strong>CRM</strong></font>-sovelluksen "
+"avulla voit kerätä potentiaalisilta asiakkailtasi tulevat pyynnöt "
+"yhdistämällä useita lähteitä:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"The Manufacture App comes with the Shop Floor app. This will provide a "
+"specific view for your worker to keep track of any task in a particular Work"
+" Center."
+msgstr ""
+"Tuotanto-sovelluksen mukana saat Valmistusketju-sovelluksen. Tämä tarjoaa "
+"työntekijälle erityisen näkymän, jonka avulla hän voi seurata mitä tahansa "
+"tehtävää tietyssä työpisteessä."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"There are 4 different kinds of services available in this configuration:"
+msgstr "Tässä kokoonpanossa on saatavilla neljä erilaista palvelua:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"These all go free in your current subscription; feel free to explore! 🙃"
+msgstr ""
+"Nämä kaikki ovat ilmaisia nykyisessä tilauksessasi; tutustu niihin vapaasti! "
+"🙃"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "This will create two purchase orders and a manufacturing order."
+msgstr "Näin luodaan kaksi ostotilausta ja tuotantotilaus."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Time spent on the project."
+msgstr "Projektiin käytetty aika."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Timesheets"
+msgstr "Työaikakirjaukset"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "To WH ➡️ Products sent back to your warehouse"
+msgstr "Varastoon ➡️ Tuotteet lähetetään takaisin varastoosi"
+
+#. module: custom_furniture
+#: model:project.task.type,name:custom_furniture.project_task_type_18
+msgid "To do"
+msgstr "Tehtävänä"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"To manage your inventory and everything you need to complete the order, "
+"navigate to the Inventory App."
+msgstr ""
+"Voit hallita varastoa ja kaikkea, mitä tarvitset tilauksen tekemiseen, "
+"siirtymällä Varasstointi-sovellukseen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Use case:"
+msgstr "Käyttötapaus:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Use the <strong><font class=\"text-o-color-1\">CRM</font></strong> and the "
+"<strong><font class=\"text-o-color-1\">Sales Apps </font></strong>to manage "
+"your customer relations, your opportunities and create stunning quotations."
+msgstr ""
+"Käytä <strong><font class=\"text-o-color-1\">CRM</font></strong>- ja "
+"<strong><font class=\"text-o-color-1\">Myynti-sovelluksia </font></"
+"strong>hallitaksesi asiakassuhteita, myyntimahdollisuuksia ja luodaksesi "
+"upeita tarjouksia."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Use the <strong><font class=\"text-o-color-1\">Website App</font></strong> "
+"to create a contact form that will redirect all the requests to the <strong>"
+" <font class=\"text-o-color-1\">CRM</font></strong>."
+msgstr ""
+"Käytä <strong><font class=\"text-o-color-1\">Verkkosivu-sovellusta</font></"
+"strong> luodaksesi yhteydenottolomakkeen, joka ohjaa kaikki pyynnöt <strong> "
+"<font class=\"text-o-color-1\">CRM</font></strong>-sovellukseen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"Use the Planning in the Field Service <strong><font class=\"text-o-color-1\">​</font> </strong> app to organize the work of your employees. Define which project and when they have to work. Easily manage shift conflicts, workload, and\n"
+"                replacements in case of leave."
+msgstr ""
+"Käytä Suunnittelu-ominaisuutta <strong><font class=\"text-o-color-1\""
+">Kenttähuolto</font> </strong>-sovelluksessa, jotta voit organisoida "
+"työntekijöidesi työtehtävät. Määrittele, minkä projektin parissa ja milloin "
+"heidän tulee työskennellä. Hallitse helposti työvuororistiriitoja, työmäärää "
+"ja\n"
+"                sijaisia lomien aikana."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"When you are done with your production, you can finally deliver the complete order to your customer. To do so, navigate to the Field Service Apps. From the Installation task, you can see 31 Products that require pick-up. Click\n"
+"                on the smart button and validate this picking."
+msgstr ""
+"Kun olet saanut tuotantosi valmiiksi, voit vihdoin toimittaa koko tilauksen "
+"asiakkaallesi. Siirry tätä varten Kenttähuolto-sovelluksiin. "
+"Asennustehtävästä näet 31 tuotetta, jotka vaativat noutoa. Napsauta \n"
+"                älypainiketta ja vahvista tämä nouto."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr ""
+"Haluatko keskustella kanssamme Odoo-asetuksestasi tai jatkaa vielä "
+"pidemmälle?"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You can access every installed App in your Odoo database on your main "
+"dashboard."
+msgstr ""
+"Pääset käsiksi kaikkiin Odoo-tietokantaan asennettuihin sovelluksiin "
+"pääkoontinäytöltä."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You can adapt your overview for each project by selecting the small "
+"\"Sliders\" icon at the top right of your screen. It will allow you to add a"
+" bunch of practical views to get the complete overview of your project, "
+"including* :"
+msgstr ""
+"Voit räätälöidä jokaisen projektin yleiskatsausta valitsemalla näytön "
+"oikeassa yläkulmassa olevan pienen \"Säätimet\"-kuvakkeen. Sen avulla voit "
+"lisätä joukon käytännöllisiä näkymiä saadaksesi täydellisen yleiskuvan "
+"projektistasi, mukaan lukien*:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You can add other views with specific filters and ease your project follow-"
+"up."
+msgstr ""
+"Voit lisätä muita näkymiä tietyillä suodattimilla ja helpottaa projektin "
+"seurantaa."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "You can also find 4 different kinds of goods:"
+msgstr "Löydät myös neljä erilaista tuotetta:"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You can see a new Manufacture order has been posted by navigating into "
+"Operations &gt; Manufacture Orders."
+msgstr ""
+"Näet, että uusi valmistustilaus on lähetetty siirtymällä kohtaan Toiminnot "
+"&gt; Tuotantotilaukset."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You completed that demo use case! There are millions of other ways to adapt "
+"your Odoo setup to fit your business needs."
+msgstr ""
+"Sait demon käyttötapauksen valmiiksi! On olemassa monia muitakin tapoja "
+"mukauttaa Odoo-asetuksia vastaamaan yrityksesi tarpeita."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You didn't import demo data? You can still do it if you like. Go to Apps "
+"&gt; Industries &gt; Upgrade your Custom Furniture Production package and "
+"check the related box."
+msgstr ""
+"Etkö tuonut demotietoja? Voit vielä tehdä sen, jos haluat. Siirry kohtaan "
+"Sovellukset &gt; Toimialat &gt; Mittatilauskalusteiden valmistuksen "
+"versionkorotus -paketti ja ruksaa siihen liittyvä ruutu."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You just installed the Odoo package for Custom Furniture Production "
+"companies. By doing so, we have installed many necessary apps to run your "
+"company efficiently."
+msgstr ""
+"Olet juuri asentanut Odoo-paketin mittatilauskalusteita valmistaville "
+"yrityksille. Näin olemme asentaneet monia tarvittavia sovelluksia, jotta "
+"yrityksesi toimisi tehokkaasti."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid ""
+"You should be able to execute the following flows to have an overview of "
+"various actions you can quickly execute with this package using Odoo."
+msgstr ""
+"Sinun pitäisi pystyä suorittamaan seuraavat työnkulut, jotta saat yleiskuvan "
+"erilaisista toimista, joita voit nopeasti suorittaa tämän paketin avulla "
+"Odoossa."
+
+#. module: custom_furniture
+#: model:account.analytic.account,name:custom_furniture.account_analytic_account_6
+#: model:project.project,name:custom_furniture.project_project_6
+msgid "[TEMPLATE] Interior Design Project"
+msgstr "[MALLIPOHJA] Sisustusprojekti"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "academy"
+msgstr "akatemia"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "and"
+msgstr "ja"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "documentation"
+msgstr "dokumentointi"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "if you need help!<br/>"
+msgstr "jos tarvitset apua! <br/>"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "info@my-construction-business.com"
+msgstr "info@my-construction-business.com"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "request a demo"
+msgstr "pyytää esittelyä"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "to the <strong> <font class=\"text-o-color-1\">CRM</font></strong>."
+msgstr ""
+"<strong><font class=\"text-o-color-1\">CRM</font></strong>-sovellukseen."
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "🎓 Activities"
+msgstr "🎓 Toiminnot"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "🎓 CRM"
+msgstr "🎓 CRM"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "🎓 Invoicing"
+msgstr "🎓 Laskutus"
+
+#. module: custom_furniture
+#: model_terms:ir.ui.view,arch_db:custom_furniture.welcome_article_body
+msgid "🎓 Timesheets"
+msgstr "🎓 Työaikakirjaus"

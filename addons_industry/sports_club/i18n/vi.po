@@ -1,0 +1,583 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sports_club
+#
+# Translators:
+# Thi Huong Nguyen, 2024
+# Wil Odoo, 2024
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-07 09:58+0000\n"
+"PO-Revision-Date: 2025-09-16 03:00+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-19/"
+"sports_club/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "&amp;nbsp;and get to play with our members"
+msgstr "&amp;nbsp;và chơi với các thành viên của chúng tôi"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "+1 (650) 555-0111"
+msgstr "+1 (650) 555-0111"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<b>Ready to play?</b>"
+msgstr "<b>Bạn đã sẵn sàng chơi chưa?</b>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<font class=\"text-white\">Book a court</font>"
+msgstr "<font class=\"text-white\">Đặt sân</font>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<font style=\"font-size: 62px;\">Get your new Gear&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+msgstr ""
+"<font style=\"font-size: 62px;\">Có trong tay vật dụng mới&amp;nbsp;🔥</font>"
+"\n"
+"                                    <br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden "
+"o_default_snippet_text\">Tiếp</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Tiếp</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden "
+"o_default_snippet_text\">Trước</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Trước</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Coach</span>"
+msgstr ""
+"<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Huấn luyện viên</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Member</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Thành viên</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Member since "
+"2017</span>"
+msgstr ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Thành viên kể từ năm "
+"2017</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">100</span>"
+msgstr "<span class=\"s_number display-4\">100</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">142</span>"
+msgstr "<span class=\"s_number display-4\">142</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">1500+</span>"
+msgstr "<span class=\"s_number display-4\">1500+</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">97%</span>"
+msgstr "<span class=\"s_number display-4\">97%</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "About us"
+msgstr "Về chúng tôi"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_5
+msgid "Advanced"
+msgstr "Nâng cao"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Aline Turner, CTO"
+msgstr "Aline Turner, CTO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Aline is one of the iconic people in life who can say they love what they "
+"do. She mentors 100+ in-house developers and looks after the community of "
+"thousands of developers."
+msgstr ""
+"Aline là một trong những hình mẫu yêu mến công việc tiêu biểu trong cuộc "
+"sống. Cô ấy cố vấn cho hơn 100 nhà phát triển nội bộ và hỗ trợ cộng đồng "
+"hàng nghìn nhà phát triển."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "An address must be specified for a map to be embedded"
+msgstr "Phải chỉ định một địa chỉ để nhúng bản đồ vào trang"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_18
+msgid "Aquadrink "
+msgstr "Aquadrink "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_15
+msgid "Bag of Crisps "
+msgstr "Túi khoai tây chiên "
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_1
+msgid "Bags"
+msgstr "Túi"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_5
+msgid "Bar"
+msgstr "Cột"
+
+#. module: sports_club
+#: model:planning.role,name:sports_club.planning_role_1
+msgid "Barman/Maid"
+msgstr "Nhân viên pha chế"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_14
+msgid "Beer"
+msgstr "Bia"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_3
+msgid "Beginners"
+msgstr "Người bắt đầu"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_12
+#: model_terms:ir.ui.view,arch_db:sports_club.sports_club_custom_cta_btn
+msgid "Book a Court"
+msgstr "Đặt sân"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_1
+msgid "Cash"
+msgstr "Tiền mặt"
+
+#. module: sports_club
+#: model:account.journal,name:sports_club.cash
+msgid "Cash (Sports)"
+msgstr "Tiền mặt (Thể thao)"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_5
+msgid "Chimera"
+msgstr "Chimera"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_10
+msgid "Club Bag "
+msgstr "Túi CLB "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_9_product_template
+msgid "Club Towel"
+msgstr "Khăn CLB"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_17
+msgid "Coffee"
+msgstr "Cà phê"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Connect with us"
+msgstr "Kết nối với chúng tôi"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Contact us"
+msgstr "Liên hệ"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_16
+msgid "Croque-Monsieur"
+msgstr "Croque-Monsieur"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_2
+msgid "Customer Account"
+msgstr "Tài khoản khách hàng"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_1
+msgid "Drinks"
+msgstr "Đồ uống"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_8
+msgid "Equipment"
+msgstr "Thiết bị"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "F.A.Q."
+msgstr "Hỏi - Đáp."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Follow us"
+msgstr "Theo dõi chúng tôi"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_2
+msgid "Food"
+msgstr "Thực phẩm"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"For all those that are still hesitating, just go ahead and give this sport a"
+" try. It's great fun!"
+msgstr ""
+"Đối với tất cả những ai vẫn còn do dự, hãy cứ thử môn thể thao này. Nó rất "
+"thú vị!"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Founder and chief visionary, Tony is the driving force behind the company. He loves\n"
+"                                                                to keep his hands full by participating in the development of the software,\n"
+"                                                                marketing, and customer experience strategies."
+msgstr ""
+"Là nhà sáng lập và có tầm nhìn xa trông rộng, Tony là động lực phát triển "
+"của công ty. Anh\n"
+"                              thích tạo sự bận rộn cho bản thân bằng cách "
+"tham gia phát triển phần mềm,\n"
+"                              marketing, và các chiến lược về trải nghiệm "
+"khách hàng."
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_13
+msgid "Friday Free Play"
+msgstr "Thứ 6 chơi miễn phí"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_2
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Friday Night Free Play"
+msgstr "Tối thứ 6 chơi miễn phí"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_2_product_template
+msgid "Furiosa"
+msgstr "Furiosa"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Give us a call and we'll be happy to offer you a free introduction with our "
+"dedicated coaches."
+msgstr ""
+"Đừng ngần ngại liên hệ và chúng tôi sẽ rất vui lòng giới thiệu miễn phí cho "
+"bạn với đội ngũ huấn luyện viên tận tâm của chúng tôi."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Home"
+msgstr "Trang chủ"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Hours of lessons per week"
+msgstr "Giờ học mỗi tuần"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_4_product_template
+msgid "Hydra"
+msgstr "Hydra"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"I love this club! The courts are great and there's always someone to play "
+"with."
+msgstr "Tôi thích câu lạc bộ này! Sân rất tuyệt và luôn có người chơi cùng."
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_4
+msgid "Intermediate"
+msgstr "Trung cấp"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Iris Joe, CFO"
+msgstr "Iris Joe, CFO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Iris, with her international experience, helps us easily understand the "
+"numbers and improves them. She is determined to drive success and delivers "
+"her professional acumen to bring the company to the next level."
+msgstr ""
+"Iris, với kinh nghiệm quốc tế của mình, giúp chúng tôi dễ dàng hiểu các con "
+"số và cải thiện chúng. Cô quyết tâm thúc đẩy thành công và thể hiện sự nhạy "
+"bén trong nghề nghiệp của mình để đưa công ty phát triển lên một tầm cao "
+"mới."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Just register to our"
+msgstr "Chỉ cần đăng ký"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_4
+msgid "MISC"
+msgstr "KHÁC"
+
+#. module: sports_club
+#: model_terms:appointment.type,message_intro:sports_club.appointment_type_2
+msgid ""
+"Meet new players!<br>Every Friday evening, come alone or with friends and "
+"get to play with new players."
+msgstr ""
+"Gặp gỡ những người chơi mới!<br> Vào mỗi tối thứ sáu, hãy đến một mình hoặc "
+"cùng bạn bè và chơi cùng những người chơi mới."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Members"
+msgstr "Thành viên"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Mich Stark, COO"
+msgstr "Mich Stark, COO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Mich loves taking on challenges. With his multi-year experience as "
+"Commercial Director in the software industry, Mich has helped the company to"
+" get where it is today. Mich is among the best minds."
+msgstr ""
+"Mich rất thích thử thách. Với kinh nghiệm nhiều năm làm Giám đốc Thương mại "
+"trong ngành phần mềm, Mich đã giúp công ty có được vị trí như ngày hôm nay. "
+"Mich là một trong số những người tài giỏi nhất."
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_6
+msgid "Minotaur"
+msgstr "Minotaur"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_6
+msgid "Misc"
+msgstr "Thông tin khác"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Next"
+msgstr "Tiếp theo"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "No worries, just ask for one at the reception desk!"
+msgstr "Đừng lo, chỉ cần hỏi ở quầy lễ tân!"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_7_product_template
+msgid "Pack of 3 balls"
+msgstr "Bộ 3 bóng"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_7
+msgid "Play"
+msgstr "Mở"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Positive energy, great team spirit, hard workers and awesome people! Gotta "
+"love those players! :-)"
+msgstr ""
+"Năng lượng tích cực, tinh thần đồng đội tuyệt vời, những con người chăm chỉ "
+"và tuyệt vời! Họ thật đáng mến! :-)"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Previous"
+msgstr "Trước đó"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_7
+msgid "Racket"
+msgstr "Vợt"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_20
+msgid "Racket Rental"
+msgstr "Thuê vợt"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_2
+msgid "Rackets"
+msgstr "Vợt"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_6
+msgid "Shop"
+msgstr "Cửa hàng"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_3
+msgid "Snacks"
+msgstr "Đồ ăn vặt"
+
+#. module: sports_club
+#: model:crm.team,name:sports_club.crm_team_5
+msgid "Sport Club Admins"
+msgstr "QTV CLB thể thao"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_1
+msgid "Sport Court Booking"
+msgstr "Đặt sân chơi thể thao"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_11
+msgid "The Club"
+msgstr "The Club"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Then it is very easy, just"
+msgstr "Lúc này thì mọi thứ rất đơn giản, chỉ cần"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Time to show who's best! Book a court and get working."
+msgstr "Đã đến lúc thể hiện ai là người giỏi nhất! Đặt sân và bắt đầu chơi."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Tony Fred, CEO"
+msgstr "Tony Fred, CEO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Trophies Won"
+msgstr "Cúp đã giành được"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Useful Links"
+msgstr "Liên kết hữu ích"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We are a team of passionate people who loves to Play.<br/>"
+msgstr "Chúng tôi là một nhóm những người đam mê và thích chơi thể thao.<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We provide courts, greats and courses if needed."
+msgstr "Chúng tôi cung cấp sân, sàn tập và khoá học nếu cần."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provided both a filter and a template to use.<br/>"
+msgstr ""
+"Đoạn snippet động của bạn sẽ được hiển thị ở đây... Thông báo này được hiển "
+"thị vì bạn không cung cấp cả bộ lọc và mẫu để sử dụng.<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "and get started!&amp;nbsp;"
+msgstr "và bắt đầu!"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "book a court"
+msgstr "đặt sân"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "happy customers"
+msgstr "happy customers"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't have anyone to play with..."
+msgstr "🤔 Tôi không có ai để chơi cùng..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't know how to play..."
+msgstr "🤔 Tôi không biết chơi..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 Where can I play...<br/>"
+msgstr "🤔 Tôi có thể chơi ở đâu...<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔I don't have a racket<br/>"
+msgstr "🤔 Tôi không có vợt<br/>"

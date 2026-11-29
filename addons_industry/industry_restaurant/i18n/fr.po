@@ -1,0 +1,1096 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * industry_restaurant
+#
+# Translators:
+# Wil Odoo, 2024
+# Manon Rondou, 2024
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-09-10 15:03+0000\n"
+"PO-Revision-Date: 2025-09-15 11:25+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-19/"
+"industry_restaurant/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
+"1000000 == 0) ? 1 : 2);\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Beef Carpaccio</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">$10.50</span>&#13;"
+msgstr ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Carpaccio de bœuf</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">10,50 $</span>&#13;"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Cheese Onion Rings</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">$9.00</span>&#13;"
+msgstr ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Onion rings au fromage</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">9 $</span>&#13;"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Chefs Fresh Soup of the Day</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">$7.50</span>&#13;"
+msgstr ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Potage du jour</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">7,50 $</span>&#13;"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Farm Friendly Chicken Supreme</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">$15.50</span>&#13;"
+msgstr ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Suprême de poulet fermier</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">15,50 $</span>&#13;"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Filet Mignon 8oz</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">$15.50</span>&#13;"
+msgstr ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Filet Mignon 8oz</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">15,50 $</span>&#13;"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Tuna and Salmon Burger</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">$12.00</span>&#13;"
+msgstr ""
+"&#13;\n"
+"                        <span class=\"s_product_catalog_dish_name s_product_catalog_dish_dot_leaders\">Burger au thon et au saumon</span>&#13;\n"
+"                        <span class=\"s_product_catalog_dish_price ms-auto ps-2\">12 $</span>&#13;"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ", and feel free to"
+msgstr "et n'hésitez pas à"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"1. First, create all your employees in the database. Navigate to the "
+"Employee App to do so."
+msgstr ""
+"1. Tout d'abord, créez tous vos employés dans la base de données. Pour ce "
+"faire, accédez à l'application Employés."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "1. Point of sale"
+msgstr "1. Point de Vente"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"1. You are ready to welcome your first customers. To do so, select a table "
+"on the floor map and select the products they asked for from the list."
+msgstr ""
+"1. Vous êtes prêt à accueillir vos premiers clients. Sélectionnez pour cela "
+"une table sur le plan de la salle et choisissez dans la liste les produits "
+"demandés."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"2. Create your employees' roles under the \"Work Information\" tab. Some are"
+" already created for this demo."
+msgstr ""
+"2. Ajoutez le rôle de vos employés sous l'onglet « Informations "
+"professionnelles ». Pour cette démo, certains rôles ont déjà été créés."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "2. Replenishment"
+msgstr "2. Réassort"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "2. Table booking"
+msgstr "2. Réservation de table"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"2. To make it more interesting, feel free to create a second order. For this"
+" one, select the \"Burger Menu Combo\" product. You can choose 2 burger "
+"options and 4 different drinks. This \"Combo\" feature will allow you to "
+"create a menu with several courses and choices for each."
+msgstr ""
+"2. Pour rendre le processus plus intéressant, n'hésitez pas à créer une "
+"deuxième commande. Pour celle-ci, sélectionnez le produit \" Menu Burger "
+"Combo \". Vous pouvez choisir 2 options de hamburgers et 4 boissons "
+"différentes. Cette fonction \" Combo \" vous permettra de créer un menu avec"
+" plusieurs plats et options."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"3. After placing your orders, look at our Kitchen Display. Click the "
+"\"Backend\" menu in the right corner to return to your backend, then switch "
+"to the Kitchen Display App."
+msgstr ""
+"3. Après avoir passé commande, consultez l'écran de cuisine. Cliquez sur le "
+"menu \" Backend \" dans le coin droit pour revenir à votre backend, puis "
+"passez à l'application Écran de cuisine."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "3. Plan your services"
+msgstr "3. Planifiez vos services"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"3. Return to the Planning App. You can see a few shifts ready to be planned."
+" Select the down arrow next to the publish button and click \"Auto Plan.\" "
+"Your shifts will be automatically assigned based on your employees' "
+"availability."
+msgstr ""
+"3. Retournez à l'application Planification. Vous pouvez y observer plusieurs"
+" équipes prêtes à être planifiées. Sélectionnez la flèche vers le bas à côté"
+" du bouton « Publier » et cliquez sur « Planifier automatiquement ». Vos "
+"équipes seront automatiquement attribuées en fonction de la disponibilité de"
+" vos employés."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "3. Website and online menu"
+msgstr "3. Site web et menu en ligne"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"4. Open your preparation screen. Your orders are there. You can now mark "
+"them as done either line by line or the entire order by clicking on the top."
+msgstr ""
+"4. Ouvrez votre écran de préparation. Vous y trouverez vos commandes. "
+"Indiquez une commande terminée, ligne par ligne, ou la totalité de la "
+"commande, en cliquant sur le haut de la page."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "4. Replenishment"
+msgstr "4. Réassort"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "4. You can still reassign any shift to adapt the planning."
+msgstr ""
+"4. Il est toujours possible de réaffecter une équipe et adapter la "
+"planification."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"5. Once you are happy with it, send it to your co-workers by smashing the "
+"publish button."
+msgstr ""
+"5. Une fois satisfait, envoyez le fichier à vos collègues en appuyant sur le"
+" bouton « Publier »."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "5. Plan your services"
+msgstr "5. Planifiez vos services"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid ""
+"<b class=\"o_default_snippet_text\">50,000+ companies</b> run Odoo to grow "
+"their businesses."
+msgstr ""
+"<b class=\"o_default_snippet_text\">Plus de 50.000 sociétés</b> utilisent "
+"Odoo pour développer leurs activités."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "<b>50,000+ companies</b> run Odoo to grow their businesses."
+msgstr ""
+"<b>Plus de 50.000 sociétés</b> utilisent Odoo pour faire croître leur "
+"business."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid ""
+"<br/>Let the symphony of tastes and textures transport you to distant lands,"
+" where every bite is a discovery and every meal a celebration of the senses."
+" Indulge in the artistry of the chef as each plate is presented with care "
+"and passion, inviting you to experience a world of culinary delights right "
+"at your table."
+msgstr ""
+"<br/>Laissez-vous transporter par la symphonie des saveurs et des textures "
+"pour découvrir des contrées lointaines, où chaque bouchée est une découverte"
+" et chaque repas une célébration des sens. Laissez-vous séduire par le "
+"savoir-faire du chef, qui présente chaque assiette avec soin et passion, et "
+"vous invite à découvrir un monde de délices culinaires."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid "<font class=\"text-white\">Seasoned | Savory | Delicious</font>"
+msgstr "<font class=\"text-white\">Relevé | Savoureux | Délicieux</font>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<i class=\"mb-3 fst-normal\">⚠️</i>"
+msgstr "<i class=\"mb-3 fst-normal\">⚠️</i>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<i class=\"mb-3 fst-normal\">🎉</i>"
+msgstr "<i class=\"mb-3 fst-normal\">🎉</i>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<i class=\"mb-3 fst-normal\">💡</i>"
+msgstr "<i class=\"mb-3 fst-normal\">💡</i>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<i class=\"mb-3 fst-normal\">🔁</i>"
+msgstr "<i class=\"mb-3 fst-normal\">🔁</i>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<i class=\"mb-3 fst-normal\">🚀</i>"
+msgstr "<i class=\"mb-3 fst-normal\">🚀</i>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.industry_restaurant_appointment
+msgid "<small class=\"text-uppercase text-muted\">Table Booking Details</small>"
+msgstr ""
+"<small class=\"text-uppercase text-muted\">Détails de la réservation de "
+"table</small>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid ""
+"<span class=\"h3-fs\">Welcome to</span>\n"
+"                                    <br/>\n"
+"                                    <font class=\"text-o-color-3\">Your Odoo Restaurant</font>"
+msgstr ""
+"<span class=\"h3-fs\">Bienvenue dans</span>\n"
+"                                    <br/>\n"
+"                                    <font class=\"text-o-color-3\">Votre Restaurant Odoo</font>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"<strong>1. Flow 1:</strong> Most products need a human assessment as the "
+"remaining quantity cannot be automatically computed. For those, a Recurring "
+"Task is created in the Project App. This task reappears every week, and you "
+"can personalize it with a checklist to avoid forgetting anything."
+msgstr ""
+"<strong>1. Flux 1 :</strong> La plupart des produits nécessitent une "
+"évaluation humaine car la quantité restante ne peut pas être calculée "
+"automatiquement. Pour ces produits, une tâche récurrente est créée dans "
+"l'application Projet. Cette tâche réapparaît chaque semaine et vous pouvez "
+"la personnaliser avec une checklist pour ne rien oublier."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"<strong>2. Flow 2:</strong> For products that can be tracked, such as "
+"bottled beers and sodas, you can use automated purchases. To try it, "
+"navigate to your Point of Sale and sell a Blond Beer to a customer."
+msgstr ""
+"<strong>2. Flux 2:</strong> Pour les produits qui peuvent être suivis, comme"
+" les bières et les sodas en bouteille, vous pouvez utiliser les achats "
+"automatisés. Pour faire un essai, accédez à votre Point de Vente et vendez "
+"une bière blonde à un client."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<strong>Basics:</strong>"
+msgstr "<strong>Les bases :</strong>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<strong>Do you want to go further?</strong>"
+msgstr "<strong>Souhaitez-vous aller plus loin ?</strong>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "<strong>Use Case:</strong>"
+msgstr "<strong>Cas d'utilisation :</strong>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid "A gustative travel"
+msgstr "Un voyage gustatif"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Add a menu description."
+msgstr "Ajoutez une description de menu."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "All You Can Eat"
+msgstr "À volonté"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"At the end of your service, remember to close your register. To do so, in "
+"the Point of Sale App, select \"Close Register\" in the top-right menu. You "
+"can then precise your cash amount and validate the closing."
+msgstr ""
+"À la fin de votre service, n'oubliez pas de fermer votre caisse. Allez dans "
+"l'application Point de vente et sélectionnez « Fermer la caisse » dans le "
+"menu en haut à droite. Vous pouvez alors préciser le montant en liquide de "
+"votre caisse et valider la clôture."
+
+#. module: industry_restaurant
+#: model:planning.role,name:industry_restaurant.planning_role_2
+msgid "Bar"
+msgstr "Bar"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Basics:"
+msgstr "Les bases :"
+
+#. module: industry_restaurant
+#: model:product.template,name:industry_restaurant.product_product_54_product_template
+msgid "Beef 1kg"
+msgstr "Boeuf 1 kg"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Beef Carpaccio, Filet Mignon 8oz and Cheesecake"
+msgstr "Carpaccio de bœuf, filet mignon de 250 grammes et gâteau au fromage"
+
+#. module: industry_restaurant
+#: model:product.template,name:industry_restaurant.product_product_59_product_template
+msgid "Blond Beer"
+msgstr "Bière blonde"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_header
+msgid "Book a Table"
+msgstr "Réserver une table"
+
+#. module: industry_restaurant
+#: model:appointment.type,name:industry_restaurant.appointment_type_1
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid "Book a table"
+msgstr "Réserver une table"
+
+#. module: industry_restaurant
+#: model:product.template,name:industry_restaurant.product_product_55_product_template
+msgid "Butter"
+msgstr "Beurre"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "By doing so, you have only 23 beers left in your stock."
+msgstr ""
+"Ce faisant, il ne vous reste plus que 23 bières dans votre inventaire."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"By the way, you can see another project with recurring tasks. This one is a "
+"demo for cleaning tasks."
+msgstr ""
+"D'ailleurs, vous pouvez également consulter un autre projet avec des tâches "
+"récurrentes. Il s'agit d'une démo pour les tâches de nettoyage."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"By uploading this module's demo data, your database has been filled with a "
+"few products, an appointment type, a website, and a sample planning."
+msgstr ""
+"En téléchargeant les données de démonstration de ce module, quelques "
+"produits, un type de rendez-vous, un site web et un exemple de planning ont "
+"été ajoutés à votre base de données."
+
+#. module: industry_restaurant
+#: model:pos.payment.method,name:industry_restaurant.pos_payment_method_3
+msgid "Cash"
+msgstr "Espèces"
+
+#. module: industry_restaurant
+#: model:account.journal,name:industry_restaurant.cash
+msgid "Cash (Restaurant)"
+msgstr "Espèces (Restaurant)"
+
+#. module: industry_restaurant
+#: model:product.template,name:industry_restaurant.product_product_56_product_template
+msgid "Cheese 250gr"
+msgstr "Fromage 250 g"
+
+#. module: industry_restaurant
+#: model:project.project,name:industry_restaurant.project_project_2
+msgid "Cleaning"
+msgstr "Nettoyage"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Contact us"
+msgstr "Contactez-nous"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr "Découvrez-en plus sur Odoo en vous plongeant dans notre"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Discover the basics of this package and explore all the possibilities Odoo "
+"offers to improve your experience."
+msgstr ""
+"Découvrez les bases de ce package et explorez toutes les possibilités "
+"proposées par Odoo afin d'améliorer votre expérience."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Do you want to go further?"
+msgstr "Vous souhaitez aller plus loin ?"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Do you want to test it and see how it looks on your website? Click on the "
+"\"Preview\" button."
+msgstr ""
+"Voulez-vous effectuer un test et voir ce que cela donne sur votre site web ?"
+" Cliquez sur le bouton \" Aperçu \"."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Don't forget to hit the \"Order\" button each time you change an order. This"
+" will forward the order to the Kitchen Display."
+msgstr ""
+"N'oubliez pas de cliquer sur le bouton « Commander » chaque fois que vous "
+"modifiez une commande. La commande sera ainsi transmise à la cuisine."
+
+#. module: industry_restaurant
+#: model:project.task.type,name:industry_restaurant.project_task_type_2
+msgid "Done"
+msgstr "Fait"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Fine Dining Restaurant"
+msgstr "Restaurant gastronomique"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "From the Point of Sale, open your register on the main dashboard."
+msgstr ""
+"Depuis le Point de Vente, ouvrez votre caisse sur le tableau de bord "
+"principal."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Get visibility and share your menu with a great <font class=\"text-o-"
+"color-1\"><strong>Website</strong></font>."
+msgstr ""
+"Obtenez de la visibilité et partagez votre menu grâce à un <font "
+"class=\"text-o-color-1\"><strong>Site web</strong></font> de qualité."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Go to your Purchase App to easily create Requests for Proposal or Purchase "
+"Orders."
+msgstr ""
+"Accédez à votre application Achat pour créer facilement des demandes de "
+"proposition ou des bons de commande."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"Great stories are <b>for everyone</b> even when only written <b>for just one"
+" person</b>. If you try to write with a wide, general audience in mind, your"
+" story will sound fake and lack emotion. No one will be interested. Write "
+"for one person. If it’s genuine for the one, it’s genuine for the rest."
+msgstr ""
+"Les grandes histoires sont pour <b>tout le monde</b>, même lorsqu'elles ne "
+"sont écrites que <b>pour une seule personne</b>. Si vous essayez d'écrire en"
+" pensant à un public large et général, votre histoire sonnera fausse et "
+"manquera d'émotion. Personne ne sera intéressé. Ecrire pour une personne en "
+"particulier signifie que si c'est authentique pour l'un, c'est authentique "
+"pour le reste."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid ""
+"Great stories have a <b>personality</b>. Consider telling a great story that"
+" provides personality. Writing a story with personality for potential "
+"clients will assist with making a relationship connection. This shows up in "
+"small quirks like word choices or phrases. Write from your point of view, "
+"not from someone else's experience."
+msgstr ""
+"Les grandes histoires ont une <b>personnalité</b>. Envisagez de raconter une"
+" belle histoire qui donne de la personnalité. Écrire une histoire avec de la"
+" personnalité pour des clients potentiels aidera à établir un lien "
+"relationnel. Cela se traduit par de petites spécificités comme le choix des "
+"mots ou des phrases. Écrivez de votre point de vue, pas de l'expérience de "
+"quelqu'un d'autre."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Hello there!"
+msgstr "Salut !"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"If you navigate to your Purchase App, you can see a new Purchase Order that "
+"is ready to be sent. You can choose a packaging if your product has an "
+"existing one."
+msgstr ""
+"Si vous vous rendez dans votre application Achat, vous verrez un nouveau bon"
+" de commande prêt à être envoyé. Vous pouvez choisir un emballage si votre "
+"produit en a déjà un."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"If you want to assign them an Odoo user account, you can select a related "
+"user in the \"HR Settings\" tab."
+msgstr ""
+"Si vous souhaitez leur attribuer un compte utilisateur Odoo, vous pouvez "
+"sélectionner un utilisateur associé dans l'onglet « Paramètres RH »."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"If you want to execute a practical guided tour of this module, you should "
+"Import demo data and try the Demo - Use Case. (In the next Knowledge "
+"Article)"
+msgstr ""
+"Si vous souhaitez effectuer une visite guidée pratique de ce module, "
+"importez les données de démonstration et essayez la démonstration du cas "
+"d'utilisation - (dans le prochain article Connaissances)."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Join us and make your company a better place."
+msgstr "Rejoignez-nous et passez à la vitesse supérieure."
+
+#. module: industry_restaurant
+#: model:product.template,name:industry_restaurant.product_product_57_product_template
+msgid "Ketchup 500ml"
+msgstr "Ketchup 500 ml"
+
+#. module: industry_restaurant
+#: model:planning.role,name:industry_restaurant.planning_role_3
+msgid "Kitchen"
+msgstr "Cuisine"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Let your customer book a table anytime with the <font class=\"text-o-"
+"color-1\"><strong>Appointment App</strong></font>."
+msgstr ""
+"Donnez à vos clients la possibilité de réserver une table à tout moment "
+"grâce à l'application <font class=\"text-o-color-1\"><strong>Rendez-"
+"vous</strong></font>."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Main Course"
+msgstr "Plat principal"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Manage all your communication channels in one place with Odoo <font "
+"class=\"text-o-color-1\"><strong>Marketing Automation</strong></font>, <font"
+" class=\"text-o-color-1\"><strong>Email Marketing</strong></font>, <font "
+"class=\"text-o-color-1\"><strong>Social Media Marketing</strong></font>, and"
+" <font class=\"text-o-color-1\"><strong>SMS Marketing</strong></font>."
+msgstr ""
+"Gérez tous vos canaux de communication depuis un seul endroit avec les "
+"applications Odoo <font class=\"text-o-color-1\"><strong>Marketing "
+"Automation</strong></font>, <font class=\"text-o-color-1\"><strong>E-mail "
+"Marketing</strong></font>, <font class=\"text-o-color-1\"><strong>Social "
+"Media Marketing</strong></font>, and <font class=\"text-o-"
+"color-1\"><strong>SMS Marketing</strong></font>."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Manage your accounting easier than ever with a completely integrated "
+"environment. (<font class=\"text-o-color-1\"><strong>Accounting "
+"App</strong></font>)"
+msgstr ""
+"Gérez votre comptabilité plus facilement que jamais grâce à un environnement"
+" totalement intégré. (<font class=\"text-o-"
+"color-1\"><strong>Comptabilité</strong></font>)"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Manage your booking using the Appointment App."
+msgstr "Gérez votre réservation à l'aide de l'application Rendez-vous."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Mediterranean buffet of starters, main dishes and desserts"
+msgstr "Buffet méditerranéen d'entrées, de plats principaux et de desserts"
+
+#. module: industry_restaurant
+#: model:website.menu,name:industry_restaurant.website_menu_14
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Menu"
+msgstr "Menu"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Menu One"
+msgstr "Menu Un"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Menu Two"
+msgstr "Menu Deux"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Odoo is entirely integrated into an App. Download it to turn your phone into"
+" an additional cashier (and much more)."
+msgstr ""
+"Odoo est entièrement intégré dans une application. Téléchargez-la et "
+"transformez votre téléphone en caisse supplémentaire (et bien plus encore)."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Odoo offers you infinite possibilities, such as :"
+msgstr "Odoo offre une infinité de possibilités, telles que :"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Of course, this is just an overview of the features included in this "
+"package. Feel free to add new apps, delete/modify demo data, and test "
+"everything around!"
+msgstr ""
+"Bien entendu, il ne s'agit que d'un aperçu des fonctionnalités incluses dans"
+" ce paquet. N'hésitez pas à ajouter de nouvelles applications, à "
+"supprimer/modifier les données de démonstration et à tout tester !"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Once the products are there, you can click the \"Receipt\" smart button to "
+"validate your receipt and add these new products to your stock."
+msgstr ""
+"Une fois que les produits sont là, cliquez sur le bouton « Reçu » pour "
+"valider la réception et ajouter ces nouveaux produits à votre inventaire."
+
+#. module: industry_restaurant
+#: model:pos.payment.method,name:industry_restaurant.pos_payment_method_2
+msgid "Online Payment"
+msgstr "Paiement en ligne"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Organise your events and connect with your customers easily with the <font "
+"class=\"text-o-color-1\"><strong>Events App</strong></font>."
+msgstr ""
+"Organisez vos événements et communiquez avec vos clients en toute simplicité"
+" grâce à l'application<font class=\"text-o-"
+"color-1\"><strong>Événements</strong></font>."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Our Menus"
+msgstr "Nos menus"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.homepage
+msgid "Our menu&amp;nbsp;<span class=\"fa fa-angle-right ms-2\"/>"
+msgstr "Notre menu&amp;nbsp;<span class=\"fa fa-angle-right ms-2\"/>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Plan your services easily using the Planning App."
+msgstr ""
+"Planifiez facilement vos services à l'aide de l'application Planification."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Reach us"
+msgstr "Contactez-nous"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Reordering rules are displayed in the smart buttons on top of your product. "
+"You can see a minimum quantity, and a maximum. Each time the forecast stock "
+"lowers beneath the minimum stock, it automatically creates a purchase order "
+"to replenish to the maximum quantity."
+msgstr ""
+"Les règles de réapprovisionnement sont affichées sous forme de boutons "
+"intelligents en haut de votre produit. Vous pouvez voir une quantité "
+"minimale et une quantité maximale. Chaque fois que le niveau de stock prévu "
+"passe en dessous du stock minimum, une commande est automatiquement créée "
+"pour réapprovisionner le produit jusqu'à la quantité maximale."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Replenishment is essential but challenging for a bar owner to systematize."
+msgstr ""
+"Le réapprovisionnement est essentiel mais difficile à systématiser pour un "
+"bar."
+
+#. module: industry_restaurant
+#: model:product.template,name:industry_restaurant.product_product_58_product_template
+msgid "Sanitizer 250ml"
+msgstr "Désinfectant 250 ml"
+
+#. module: industry_restaurant
+#: model:planning.role,name:industry_restaurant.planning_role_1
+msgid "Service"
+msgstr "Service"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Setting different starts for the same service allows you to give your "
+"customer the possibility to book every 15 minutes in this setup."
+msgstr ""
+"Si vous définissez différents commencements pour le même service, vous "
+"offrez à votre client la possibilité de réserver toutes les 15 minutes."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Share a direct link with external services using the \"Share\" option."
+msgstr ""
+"Partagez un lien direct avec des services externes en utilisant l'option "
+"\"Partager\"."
+
+#. module: industry_restaurant
+#: model:pos.payment.method,name:industry_restaurant.pos_payment_method_1
+msgid "Sodexo Card Payment"
+msgstr "Paiement par carte Sodexo"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Start receiving orders directly in Odoo or go live with your <font "
+"class=\"text-o-color-1\"><strong>E-shop</strong></font> in a few minutes."
+msgstr ""
+"Commencez à recevoir des commandes directement dans Odoo ou lancez votre "
+"<font class=\"text-o-color-1\"><strong>E-shop</strong></font> en quelques "
+"minutes."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Starter"
+msgstr "Entrée"
+
+#. module: industry_restaurant
+#: model:project.project,name:industry_restaurant.project_project_1
+msgid "Suppliers Orders"
+msgstr "Commandes fournisseur"
+
+#. module: industry_restaurant
+#: model:project.project,label_tasks:industry_restaurant.project_project_1
+#: model:project.project,label_tasks:industry_restaurant.project_project_2
+msgid "Tasks"
+msgstr "Tâches"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"The <font class=\"text-o-color-1\"><strong>Kitchen Display</strong></font> "
+"will ensure a great follow-up of every order in your bar and kitchen."
+msgstr ""
+"L'<font class=\"text-o-color-1\"><strong>Écran de cuisine</strong></font> "
+"assure un bon suivi des commandes dans votre bar et cuisine."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"The stock is only updated when you close your register. Let's do it before "
+"continuing to the next step."
+msgstr ""
+"L'inventaire est mis à jour lorsque vous clôturez votre caisse. C'est ce que"
+" nous allons faire avant de passer à l'étape suivante."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"These all go free in your current subscription; feel free to explore! 🙃"
+msgstr ""
+"Tous ces services sont compris dans votre abonnement actuel ; n'hésitez pas "
+"à les découvrir ! 🙃"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"This setup is made to provide availability from Monday to Friday, with 2 "
+"services a day (12:00 AM to 15:00 PM and 18:00 PM to 23:00 PM)."
+msgstr ""
+"Cette configuration est conçue pour offrir une disponibilité du lundi au "
+"vendredi, avec 2 services par jour (de 12h00 à 15h00 et de 18h00 à 23h00)."
+
+#. module: industry_restaurant
+#: model:project.task.type,name:industry_restaurant.project_task_type_1
+msgid "To Do"
+msgstr "À faire"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Use case:"
+msgstr "Cas d'utilisation :"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Use the <font class=\"text-o-color-1\"><strong>Inventory App</strong></font>"
+" to manage your stock and receive products."
+msgstr ""
+"Utilisez l'application <font class=\"text-o-"
+"color-1\"><strong>Inventaire</strong></font> pour gérer votre stock et "
+"recevoir des produits."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Use the <font class=\"text-o-color-1\"><strong>Planning App</strong></font> "
+"to schedule and share your shifts with your employees."
+msgstr ""
+"Utilisez l'application <font class=\"text-o-"
+"color-1\"><strong>Planification</strong></font> pour planifier et partager "
+"vos horaires avec vos employés."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Use the <font class=\"text-o-color-1\"><strong>Point of Sale</strong></font>"
+" at the desk for your sales. You can also download the Odoo Mobile App on "
+"any phone to take orders."
+msgstr ""
+"Utilisez l'application <font class=\"text-o-color-1\"><strong>Point de "
+"Vente</strong></font> pour vos ventes au comptoir. Vous pouvez également "
+"télécharger l'application Odoo Mobile sur n'importe quel téléphone pour "
+"prendre des commandes."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Use the <font class=\"text-o-color-1\"><strong>Project App</strong></font> "
+"to never miss a reordering or a cleaning task."
+msgstr ""
+"Utilisez l'application <font class=\"text-o-"
+"color-1\"><strong>Projet</strong></font> pour ne jamais manquer un "
+"réapprovisionnement ou une tâche de nettoyage."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Use the <font class=\"text-o-color-1\"><strong>Purchase App</strong></font> "
+"to reorder your products."
+msgstr ""
+"Utilisez l'application <font class=\"text-o-"
+"color-1\"><strong>Achats</strong></font> pour renouveler vos produits."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.website_page_menu
+msgid "Vegetable Salad, Beef Burger and Mango Ice Cream"
+msgstr "Salade de légumes, burger de bœuf et glace à la manque"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr ""
+"Vous souhaitez discuter avec nous de l'installation d'Odoo ou approfondir la"
+" question ?"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You can access every installed App in your Odoo database on your main "
+"dashboard."
+msgstr ""
+"Vous pouvez accéder à toutes les applications installées dans votre base de "
+"données Odoo depuis votre tableau de bord principal."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You can discover a pre-configured Appointment Type named \"Book a table\". "
+"Use it to schedule services, the duration of each booking, and every "
+"communication you want to send to your customers when they place a booking."
+msgstr ""
+"Il existe un type de rendez-vous préconfiguré appelé \"Réserver une table\"."
+" Utilisez-le pour programmer des services, la durée de chaque réservation et"
+" toutes les communications que vous souhaitez envoyer à vos clients "
+"lorsqu'ils effectuent une réservation."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You can easily edit the floor map by clicking \"Edit plan\" in the top-right"
+" menu when on the table selection step of your Point of Sale."
+msgstr ""
+"Modifiez facilement le plan en cliquant sur \" Modifier le plan \" dans le "
+"menu en haut à droite lorsque vous vous trouvez sur la sélection de tables "
+"de votre Point de Vente."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You can now email your Request for Proposal to your vendor or confirm it "
+"manually."
+msgstr ""
+"Vous pouvez désormais envoyer votre demande de proposition par e-mail à "
+"votre fournisseur ou la confirmer manuellement."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You can see that there is a reordering rule configured for this product if "
+"you go to Inventory &gt; Products &gt; Blond Beer"
+msgstr ""
+"Vous pouvez voir qu'une règle de réapprovisionnement est configurée pour ce "
+"produit si vous allez dans Inventaire > Produits > Bière blonde"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You completed that demo use case! There are millions of other ways to adapt "
+"your Odoo setup to fit your business needs."
+msgstr ""
+"Vous avez terminé la démonstration de ce cas d'utilisation ! Il existe des "
+"millions d'autres façons d'adapter votre configuration Odoo aux besoins de "
+"votre entreprise."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You currently have two steps in your Kitchen Display: one for the "
+"kitchen/bar and one for the service. You can configure steps in the kitchen "
+"display configuration menu."
+msgstr ""
+"Vous disposez actuellement de deux étapes dans votre écran de cuisine : une "
+"pour la cuisine/le bar et une pour le service. Vous pouvez configurer les "
+"étapes dans le menu de configuration de l'écran de cuisine."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You didn't import demo data? You can still do it. Go to Apps &gt; Industries"
+" &gt; Upgrade your Fine Dining Restaurant package and check the related box."
+msgstr ""
+"Vous n'avez pas importé de données de démonstration ? Vous pouvez encore le "
+"faire. Allez dans Applications > Industries > Mettre à jour votre pack "
+"Restaurant gastronomique et cochez la case correspondante."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You have two main possibilities in Odoo to ease your replenishment process."
+msgstr ""
+"Vous avez deux possibilités principales dans Odoo pour faciliter votre "
+"processus de réapprovisionnement."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You just installed the Odoo for Fine Dining Restaurant package. By doing so,"
+" we have installed many necessary apps to run your restaurant efficiently."
+msgstr ""
+"Vous venez d'installer le pack Odoo pour Restaurant gastronomique. Nous "
+"avons ainsi installé un ensemble d'applications nécessaires pour gérer "
+"efficacement votre restaurant."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"You should be able to execute the following flows to have an overview of "
+"various flows you can quickly execute with this package using Odoo."
+msgstr ""
+"Exécutez les flux suivants et découvrez les différents flux que vous pouvez "
+"rapidement mettre en œuvre avec ce pack dans Odoo."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.industry_restaurant_appointment_confirmed
+msgid "Your table has successfully been booked!"
+msgstr "Votre réservation a été réalisée avec succès !"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid ""
+"Your website management has never been so easy. Go to the \"Website App\" to"
+" discover a sample website and explore millions of possibilities by clicking"
+" on the \"Edit\" button."
+msgstr ""
+"La gestion de votre site web n'a jamais été aussi simple. Rendez-vous sur la"
+" page de l'application \" Site Web \" pour découvrir un exemple de site web "
+"et explorer des milliers de possibilités en cliquant sur le bouton \" "
+"Modifier \"."
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "academy"
+msgstr "academy"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "and"
+msgstr "et"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "documentation"
+msgstr "documentation"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "if you need help! <br/>"
+msgstr "si vous avez besoin d'aide ! <br/>"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "request a demo"
+msgstr "demander une démonstration"
+
+#. module: industry_restaurant
+#: model_terms:ir.ui.view,arch_db:industry_restaurant.welcome_article_body
+msgid "🎓 Website"
+msgstr "🎓 Site web"

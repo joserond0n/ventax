@@ -1,0 +1,1790 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * concert_halls
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+# "Kwanghee Park (kwpa)" <kwpa@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-28 06:45+0000\n"
+"PO-Revision-Date: 2025-10-03 03:00+0000\n"
+"Last-Translator: \"Kwanghee Park (kwpa)\" <kwpa@odoo.com>\n"
+"Language-Team: Korean <https://translate.odoo.com/projects/odoo-19/"
+"concert_halls/ko/>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "&amp;nbsp;Discover&amp;nbsp;"
+msgstr "&amp;nbsp;확인하기&amp;nbsp;"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "+1 555-555-5556"
+msgstr "+1 555-555-5556"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid ""
+"250 Executive Park Blvd, Suite 3400 • San Francisco CA 94134 • United States"
+msgstr ""
+"250 Executive Park Blvd, Suite 3400 • San Francisco CA 94134 • United States"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<br/>Music is a journey of expression, where every note and lyric tells a "
+"story waiting to be shared.<br/><br/>"
+msgstr ""
+"<br/>음악은 표현을 해 나가기 위한 여정입니다. 모든 음과 가사 하나하나에는 "
+"나누고자 하는 이야기가 담겨 있습니다.<br/><br/>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3981
+msgid ""
+"<em>\n"
+"                    <strong>The energy was insane—every song hit like a thunderbolt. Easily one of the best nights of my life.</strong>\n"
+"                  </em>\n"
+"                  <br/>"
+msgstr ""
+"<em>\n"
+"                    <strong>에너지가 넘쳐 흘렀어요. 모든 곡이 강렬하게 "
+"모두에게 각인되었죠. 제 인생 최고의 밤인 것 같아요.</strong>\n"
+"                  </em>\n"
+"                  <br/>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid ""
+"<em>All tickets are final sale. No name changes, no refunds – only rock. "
+"Detailed event info and pickup instructions will be sent via email before "
+"the show. ID required for package pickup.</em>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid ""
+"<em>All tickets are non-refundable and non-transferable. You’ll receive "
+"pickup instructions the week of the show. Bring your photo ID, your dancing "
+"shoes, and your towel – things might get sweaty.</em>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "<em>All you need is love… and a ticket.</em>"
+msgstr "<em>필요한 건 깊은 사랑과 한 장의 티켓 뿐입니다.</em>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "<em>Minimalist stage. Maximalist joy.</em>"
+msgstr "<em>미니멀한 무대. 맥시멈의 즐거움.</em>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+"                                          <span>info@yourcompany.example.com</span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+"                                          "
+"<span>info@yourcompany.example.com</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                                          <span class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+msgstr ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                                          <span class=\"o_force_ltr\">3575 "
+"Fake Buena Vista Avenue</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+"                                          <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+msgstr ""
+"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+"                                          <span class=\"o_force_ltr\">+1 "
+"555-555-5556</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Info\">💡 </i>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">✅</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Success\">✅</i>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Warning\">⚠️ </i>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3974
+msgid ""
+"<i class=\"oi oi-chevron-left\"/>\n"
+"              <span>All Events</span>"
+msgstr ""
+"<i class=\"oi oi-chevron-left\"/>\n"
+"              <span>모든 행사</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "<span class=\"h1-fs\">Basics</span>"
+msgstr "<span class=\"h1-fs\">기초</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<span class=\"h5-fs\">Analyze attendance and sales data post-event to "
+"improve your next one.</span><strong><span class=\"h2-fs\"/></strong><br/>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<span class=\"s_product_catalog_dish_name\">Bob Dylan</span>\n"
+"                          <span class=\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class=\"s_product_catalog_dish_price ms-auto ps-3\">02.08.2025</span>"
+msgstr ""
+"<span class=\"s_product_catalog_dish_name\">밥 딜런</span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_price ms-auto ps-3\">2025.08.02.</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<span class=\"s_product_catalog_dish_name\">Edith Piaf</span>\n"
+"                          <span class=\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class=\"s_product_catalog_dish_price ms-auto ps-3\">12.12.2025</span>"
+msgstr ""
+"<span class=\"s_product_catalog_dish_name\">에디트 피아프</span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_price ms-auto ps-3\">2025.12.12.</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<span class=\"s_product_catalog_dish_name\">Odoo Band</span>\n"
+"                          <span class=\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class=\"s_product_catalog_dish_price ms-auto ps-3\">03.01.2026</span>"
+msgstr ""
+"<span class=\"s_product_catalog_dish_name\">Odoo 밴드</span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_price ms-auto ps-3\">2026.01.03.</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<span class=\"s_product_catalog_dish_name\">Rolling Stones</span>\n"
+"                          <span class=\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class=\"s_product_catalog_dish_price ms-auto ps-3\">12.11.2025</span>"
+msgstr ""
+"<span class=\"s_product_catalog_dish_name\">롤링 스톤즈</span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_price ms-auto ps-3\">2025.11.12.</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<span class=\"s_product_catalog_dish_name\">The Beatles</span>\n"
+"                          <span class=\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class=\"s_product_catalog_dish_price ms-auto ps-3\">02.08.2025</span>"
+msgstr ""
+"<span class=\"s_product_catalog_dish_name\">비틀즈</span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_price ms-auto ps-3\">2025.08.02.</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"<span class=\"s_product_catalog_dish_name\">Vulfpeck</span>\n"
+"                          <span class=\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class=\"s_product_catalog_dish_price ms-auto ps-3\">09.09.2025</span>"
+msgstr ""
+"<span class=\"s_product_catalog_dish_name\">불프펙</span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_dot_leaders flex-grow-1 ms-2 border-top\">\n"
+"                            <br/>\n"
+"                          </span>\n"
+"                          <span class="
+"\"s_product_catalog_dish_price ms-auto ps-3\">2025.09.09.</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr "<span class=\"s_website_form_label_content\">회사명</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "<span class=\"s_website_form_label_content\">Email To</span>"
+msgstr "<span class=\"s_website_form_label_content\">이메일 수신처:</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                          <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">이메일</span>\n"
+"                                                          <span class="
+"\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Interested in</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">관심 분야</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                          <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">이름</span>\n"
+"                                                          <span class="
+"\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">전화번호</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Phone Number</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">전화번호</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Question</span>\n"
+"                                                          <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">문의 사항</span>\n"
+"                                                          <span class="
+"\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                          <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">제목</span>\n"
+"                                                          <span class="
+"\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">제목</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Company</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">회사명</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">이메일</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">이름</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Question</span>\n"
+"                                <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">문의 사항</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>\n"
+"                        <span class=\"h2-fs\">\n"
+"                            Tips for Success<br/>\n"
+"                            <br/>\n"
+"                        </span>\n"
+"                    </strong>"
+msgstr ""
+"<strong>\n"
+"                        <span class=\"h2-fs\">\n"
+"                            성공 팁<br/>\n"
+"                            <br/>\n"
+"                        </span>\n"
+"                    </strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong><span class=\"h2-fs\"/></strong><span class=\"h5-fs\">Create your "
+"events in advance and use early-bird tickets to generate interest.</span>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Accounting</strong>: Keep track of income from sales, donations, and"
+" sponsors."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "<strong>Apps &amp; What They Do:</strong>"
+msgstr "<strong>다양한 앱과 그 기능:</strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Attendance</strong>: Monitor registrations and scan tickets at the "
+"entrance."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>CRM</strong>: Track leads and partnerships with sponsors, agencies, "
+"and groups."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Dashboards</strong>: Visualize performance with real-time KPIs."
+msgstr "<strong>현황판</strong>: 실시간 KPI로 성과를 시각화하세요."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Email Marketing</strong>: Send newsletters and pre-sales to loyal "
+"fans."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Events</strong>: Create event details, schedule, tickets, pricing, "
+"and reminders."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Events</strong>: Plan, publish, and manage concerts with "
+"registrations and attendance tracking."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Get an instant overview </strong>: need to understand what needs to "
+"be done? The Project Stages and Status icons give you an instant overview of"
+" where things are at, and what needs to be prioritized."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "<strong>Inventory</strong>: Stay on top of merch and bar stock levels."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "<strong>Link Tracker</strong>: Measure performance of your campaigns."
+msgstr "<strong>링크 빌더</strong>: 캠페인 성과를 측정하세요."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Planning</strong>: Coordinate volunteers, bar staff, and sound "
+"engineers."
+msgstr "<strong>일정 수립</strong>: 자원봉사자, 바 스태프, 음향 엔지니어 인력에 대한 "
+"코디네이션."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Point of Sale</strong>: Sell tickets and refreshments on-site with "
+"real-time sync."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Project and Task Templates: </strong>Recurring tasks &amp; Projects "
+"can be managed easily through the templates feature."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Projects</strong>: Coordinate all behind-the-scenes tasks for smooth"
+" show execution."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Projects</strong>: Plan and assign tasks for transportation, "
+"accommodation, tech setup, and more."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Purchase</strong>: Reorder supplies, drinks, and gear ahead of "
+"events."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Sell drinks &amp; Snacks: </strong>Sell drinks &amp; snacks before "
+"the concerts"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Sell entrances </strong>: See available tickets for each of the "
+"concerts"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Sign</strong>: Send and sign artist contracts or venue agreements "
+"digitally."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Social Marketing</strong>: Boost event visibility through scheduled "
+"social media campaigns."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Social Marketing</strong>: Plan and post across Instagram, Facebook,"
+" and more."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "<strong>THE FAB FOUR: A NIGHT WITH THE BEATLES</strong>"
+msgstr "<strong>전설의 4인조: 비틀즈와 함께하는 밤</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "<strong>THE ROLLING STONES – STILL ROLLIN’ TOUR 2025</strong>"
+msgstr "<strong>롤링 스톤즈 – 스틸 롤린 투어 2025</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "<strong>The Beatles Collector Package includes:</strong>"
+msgstr "<strong>비틀즈 컬렉터 패키지 구성:</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "<strong>The Beatles Ultimate Fan Package includes:</strong>"
+msgstr "<strong>비틀즈 얼티밋 팬 패키지 구성품:</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "<strong>Ticket Options</strong>"
+msgstr "<strong>티켓 종류</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "<strong>VULFPECK – SCHVITZ TOUR </strong>"
+msgstr "<strong>VULFPECK – SCHVITZ 투어</strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Website</strong>: Create a public page with all event info and "
+"enable online bookings."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"<strong>Website</strong>: Design a beautiful event page for online bookings."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "<strong>eCommerce</strong>: Sell merchandise online to your audience."
+msgstr "<strong>이커머스</strong>: 고객에게 온라인으로 굿즈를 판매하세요."
+
+#. module: concert_halls
+#: model_terms:product.template,description:concert_halls.product_product_22_product_template
+msgid ""
+"A crisp and refreshing blonde craft beer from a local microbrewery. Served "
+"cold."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"A portion of proceeds from every ticket will support global music education "
+"initiatives through the <strong>Imagine Foundation</strong> – because music "
+"should be for everyone."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3978
+msgid "About us"
+msgstr "회사 소개"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Access to exclusive Beatles photo exhibition and memorabilia wall"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Access to the full Vulfpeck live experience (dancing encouraged)"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "All"
+msgstr "전체"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3974
+msgid "All Concerts"
+msgstr "모든 콘서트"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3974
+msgid "All Events"
+msgstr "모든 행사"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"All packages are NON-REFUNDABLE and NON-TRANSFERABLE. Valid photo ID "
+"required for package pickup. Questions? Reach out to"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Are you ready to hear the greatest rock band of all time… live?"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Automate reminders and email confirmations to reduce no-shows."
+msgstr "자동 알림 및 이메일 확인으로 노쇼 발생을 줄입니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3974
+msgid "Back to All Events"
+msgstr "모든 행사로 돌아가기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3974
+msgid "Back to {{0}}"
+msgstr "{{0}} 뒤로"
+
+#. module: concert_halls
+#: model:project.project,name:concert_halls.project_project_4
+msgid "Beatles Concert"
+msgstr "비틀즈 콘서트"
+
+#. module: concert_halls
+#: model:crm.tag,name:concert_halls.crm_tag_1
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Become a Partner"
+msgstr "파트너 등록"
+
+#. module: concert_halls
+#: model:website.menu,name:concert_halls.website_menu_13
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Business"
+msgstr "비즈니스"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "CONCERT SCHEDULE"
+msgstr "콘서트 스케줄"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "CRM Documentation"
+msgstr "CRM 문서"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "CRM 🌟"
+msgstr ""
+
+#. module: concert_halls
+#: model:project.task.type,name:concert_halls.project_task_type_16
+msgid "Cancelled"
+msgstr "취소됨"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Centralize all discussion relating to the opportunity, and obtain detailed "
+"reporting"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Check our Help Center"
+msgstr "도움말 센터 확인하기"
+
+#. module: concert_halls
+#: model:product.template,description_sale:concert_halls.product_product_24_product_template
+msgid "Chilled cola soft drink, 33cl."
+msgstr "시원한 콜라 음료, 33cl."
+
+#. module: concert_halls
+#: model_terms:product.template,description:concert_halls.product_product_24_product_template
+msgid "Classic cola beverage, served chilled in a 33cl bottle."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "Close"
+msgstr "닫기"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_26_product_template
+msgid "Cocktail - Classic Mojito"
+msgstr "칵테일 - 클래식 모히토"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Come for the funk. Stay for the vibes."
+msgstr "펑크 무대로 초대합니다. 분위기에 흠뻑 빠져보세요."
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Commemorative <em>Still Rollin’</em> tour laminate and lanyard"
+msgstr "<em>Still Rollin’</em> 투어 기념 코팅 자료 및 목걸이"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Commemorative laminate"
+msgstr "기념용 라미네이트"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Commemorative ticket and VIP laminate"
+msgstr "기념 티켓 및 VIP 코팅"
+
+#. module: concert_halls
+#: model:project.project,name:concert_halls.project_project_2
+msgid "Concert & Artist Management"
+msgstr "콘서트 및 아티스트 매니지먼트"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Concert Hall Productions"
+msgstr "콘서트홀 프로덕션"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Concert Hall of Excellence"
+msgstr "최고의 콘서트 홀"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "Concerts"
+msgstr "콘서트"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Contact us"
+msgstr "문의하기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3972
+msgid "Cover"
+msgstr "표지"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Create quotes on the go, and generate invoices when needed"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:product.template,description:concert_halls.product_product_25_product_template
+msgid "Crispy nachos topped with melted cheese and jalapeños. Served hot."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Curious about what else Odoo can do for your tour business? Let’s explore it"
+" together."
+msgstr "Odoo를 어떻게 투어 비즈니스에 활용할 수 있는지 궁금하세요? 함께 살펴보시죠."
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Digital download of the full Brussels live set"
+msgstr "브뤼셀 라이브 전체 세트 디지털 다운로드"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Discover new artists<br/>and unforgettable performances!"
+msgstr "새로운 아티스트와<br/>잊을 수 없는 공연을 만나보세요!"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Do You Want to Go Further?"
+msgstr "더 자세히 알고 싶으신가요?"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Don't forget to check out our email marketing tool for newsletter "
+"management."
+msgstr ""
+
+#. module: concert_halls
+#: model:project.task.type,name:concert_halls.project_task_type_15
+msgid "Done"
+msgstr "완료"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"Don’t miss your chance to witness the musical revolution live – in the city "
+"where love and music go hand in hand."
+msgstr ""
+
+#. module: concert_halls
+#: model:pos.category,name:concert_halls.pos_category_2
+msgid "Drinks"
+msgstr "음료"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Early entry to the venue"
+msgstr "공연장 조기 입장"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Early entry with VIP check-in"
+msgstr "VIP 체크인 조기 입장"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Early venue access + exclusive soundcheck hang"
+msgstr "공연장 사전 입장 + 사운드체크 특별 참여"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"Enhance your experience with the captivating energy of live music.<br/><br/>"
+msgstr ""
+
+#. module: concert_halls
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_3
+#: model:product.template,name:concert_halls.product_product_11_product_template
+msgid "Entrance"
+msgstr "입장"
+
+#. module: concert_halls
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_3
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_6
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_8
+msgid "Entrance to the concert"
+msgstr "콘서트 입장권"
+
+#. module: concert_halls
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_2
+msgid "Entrance, tote bag, merchandise & commemorative laminate"
+msgstr "입장권, 토트백, 굿즈 및 기념 라미네이트"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Event Management 🎟️"
+msgstr "행사 관리 🎟️"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Events Documentation"
+msgstr "행사 자료"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Exclusive tour merchandise item"
+msgstr "특별 투어 상품"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid ""
+"Expect a night of thumping basslines from Joe Dart, groove sermons from Theo"
+" Katzman, musical wizardry from Jack Stratton, Cory Wong's surgical rhythm, "
+"and surprise guests guaranteed to blow the roof off. Brussels will schvitz."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Explore our services"
+msgstr "서비스 살펴보기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3981
+msgid "Fan after The Rolling Stones Live in Brussels 2023"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Fast lane merch booth access"
+msgstr "패스트 레인 굿즈 부스 이용"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Fill out the form below and we’ll get back to you as soon as possible."
+msgstr "아래 양식을 작성해 주시면 최대한 빨리 답변 드리겠습니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "Filter by category"
+msgstr "카테고리별 필터"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "Filters"
+msgstr "필터"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "Follow us"
+msgstr "팔로우하기"
+
+#. module: concert_halls
+#: model_terms:product.template,description:concert_halls.product_product_26_product_template
+msgid ""
+"Fresh mint, lime, and white rum make this cocktail a perfect refreshment."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"From artist logistics to stage setup, use projects and tasks to coordinate "
+"all activities across departments."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"From organizing concerts to managing ticket sales and backstage logistics, "
+"Odoo offers an all-in-one solution tailored for live event venues."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"From the anthemic “<strong>Hey Jude</strong>” to the psychedelic swirl of "
+"“<strong>Lucy in the Sky with Diamonds</strong>”, and the raw emotion of "
+"“<strong>Let It Be</strong>”, this concert is a journey through the "
+"soundtrack of generations. With dazzling visuals, vintage flair, and state-"
+"of-the-art sound, the band will revisit their most beloved albums – from "
+"<em>Rubber Soul</em> to <em>Abbey Road</em> – and remind us all why they "
+"changed the world, one chord at a time."
+msgstr ""
+"명곡 중의 명곡 “<strong>Hey Jude</strong>” 부터 사이키델릭한 노래의 대명사 “"
+"<strong>Lucy in the Sky with Diamonds</strong>” 까지, 그리고 생생한 라이브의 "
+"감정이 그대로 전달되는 “<strong>Let It Be</strong>” 에 이르기까지, 이 "
+"콘서트는 세대를 아우르는 사운드트랙을 따라가는 여정을 선사합니다. 눈부신 "
+"비주얼과 빈티지한 감각, 최첨단 사운드를 자랑하는 밴드가 선사하는 명곡들은 "
+"<em>Rubber Soul</em> to <em>Abbey Road</em> 까지 전체를 아우르며, 한 곡 한 "
+"곡 세상을 바꾸었던 노래들과 그 파워를 우리 모두에게 알려줍니다."
+
+#. module: concert_halls
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_5
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_7
+msgid ""
+"Front Seat, early access, limited poster, tote bag, digital concert, and "
+"merchandise"
+msgstr ""
+
+#. module: concert_halls
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_6
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_7
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_8
+msgid "General Admission"
+msgstr "일반 입장권"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Get in Touch"
+msgstr "문의하기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Get in touch"
+msgstr "문의하기"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"Get ready, Brussels – the legends are back! This 2025, the most iconic band "
+"in music history returns to the stage for a once-in-a-lifetime celebration "
+"of their legacy. <em>THE FAB FOUR: A NIGHT WITH THE BEATLES</em> brings the "
+"timeless magic of John, Paul, George, and Ringo to life in a spectacular "
+"live show, with all the energy, harmonies, and charisma that turned the "
+"world upside down."
+msgstr ""
+"브뤼셀의 모든 분들께 뉴스를 알려드려요! 전설이 돌아왔습니다! 2025년, "
+"음악계의 가장 위대한 밴드의 역사를 기리는 일생일대의 축제를 위해 무대로 다시 "
+"돌아옵니다. <em>THE FAB FOUR: A NIGHT WITH THE BEATLES</em>는 존, 폴, 조지, "
+"링고만의 시대를 초월하는 마법을 생생하게 재현하는 화려한 라이브 공연으로, "
+"세상을 놀라게 했던 에너지와 하모니, 그리고 카리스마를 그대로 느낄 수 "
+"있습니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Have a question? You might find the answer right away:"
+msgstr ""
+
+#. module: concert_halls
+#: model:product.template,description_sale:concert_halls.product_product_23_product_template
+msgid "House red wine, served by the glass (15cl)."
+msgstr "하우스 레드 와인, 잔 단위 제공 (15cl)."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"If you want to easily discover every feature of this package, try "
+"downloading the Demo Data."
+msgstr ""
+
+#. module: concert_halls
+#: model:project.task.type,name:concert_halls.project_task_type_14
+msgid "In Progress"
+msgstr "진행 중"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Incredible shared experiences in our beautiful concert hall.&amp;nbsp;"
+msgstr "아름다운 콘서트홀에서 나누는 놀라운 경험.&amp;nbsp;"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "It's all about the experience"
+msgstr "풍부한 경험이 가장 중요합니다"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"It's also possible to automatically create a project when a sale is "
+"concluded for maximum automation."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"It's easy to add new categories, for merchandise for example, to the Point "
+"of Sale. If it's a separate point of sale, creating a new one and "
+"restricting its categories to the desired category can be done in the "
+"settings app."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Join the crowd, feel the earth shake, and be part of the legend"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Just be careful, once demo data are uploaded, it cannot be easily deleted. "
+"But you can restart a fresh database on"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Keep your fans updated with promotional posts. Schedule social media "
+"campaigns to boost event awareness."
+msgstr "프로모션 게시물로 팬들에게 최신 소식을 전하세요. 소셜 미디어 캠페인을 "
+"계획하여 행사 인지도를 높이세요."
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid ""
+"Known for their explosive energy, crowd-fueled improvisation, and deadpan "
+"humor, Vulfpeck has built a global cult following without the help of labels"
+" or industry hype. Now, they’re hitting the road to celebrate their latest "
+"album <em>Schvitz</em> – a record that blends vintage soul, minimalist funk,"
+" and the unmistakable Vulf charm that’s made them one of the most original "
+"acts of the decade."
+msgstr ""
+"폭발적인 에너지, 관객을 사로잡는 애드립 무대, 그리고 무표정 속의 유머로 "
+"유명한 울프펙은 소속 레이블의 도움이나 업계에서의 칭송어린 광고 없이도 "
+"세계적인 열성 팬층을 구축했습니다. 이제 드디어 최신 앨범 <em>Schvitz</em> "
+"발매를 기념하며 투어에 나섭니다. 이 앨범은 빈티지 소울, 미니멀리즘 펑크, "
+"그리고 그들을 10년 동안 가장 독창적인 아티스트 중 하나로 우뚝 서게 만든 울프 "
+"특유의 매력이 어우러진 앨범입니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Let us know here"
+msgstr "여기에서 알려주세요"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Limited edition Beatles-themed tote bag"
+msgstr "비틀즈 테마 한정판 토트백"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Limited edition Rolling Stones collector’s lithograph"
+msgstr "한정판 롤링 스톤즈 수집용 판화 작품"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Limited edition Vulfpeck screen-printed poster"
+msgstr "Vulfpeck 한정판 스크린 프린트 포스터"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "Limited edition art print signed by the show’s creative director"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Link your POS with inventory to never run out of popular items at the bar."
+msgstr "POS를 재고 관리에 연결하여 바에서 제일 인기 있는 제품들이 품절되지 않게 "
+"조치해 두세요."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Live Music New York"
+msgstr "뉴욕 라이브 뮤직"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_22_product_template
+msgid "Local Craft Beer - Blonde"
+msgstr "로컬 크래프트 맥주 - 블론드"
+
+#. module: concert_halls
+#: model:product.template,description_sale:concert_halls.product_product_22_product_template
+msgid "Locally brewed blonde craft beer, 33cl bottle."
+msgstr "현지에서 양조한 블론드 수제 맥주, 33cl 병."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "Logo of MyCompany"
+msgstr "MyCompany 로고"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid ""
+"Looking to host an unforgettable event in the heart of Brussels? At "
+"MyConcertHall, we open our iconic venue to businesses, organizations, and "
+"professionals seeking a unique setting for conferences, product launches, "
+"staff parties, or client receptions. With top-tier facilities, experienced "
+"staff, and a vibrant cultural backdrop, we turn your ideas into memorable "
+"experiences."
+msgstr ""
+"영원히 기억할 만한 행사를 브뤼셀 중심부에서 개최하고 싶으신가요? "
+"MyConcertHall은 컨퍼런스, 제품 론칭 행사, 직원 파티, 고객 리셉션을 위한 "
+"특별한 공간을 찾고 있는기업, 단체, 전문가들에게 완벽한 장소를 개방합니다. "
+"최고급 시설과 전문 직원, 그리고 활기찬 문화적 배경을 바탕으로 고객의 "
+"아이디어를 잊지 못할 추억으로 만들어 드립니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Manage your B2B and internal relationships. Use CRM to track incoming leads "
+"(e.g. companies, sponsors, artists, indie bookings, etc)."
+msgstr ""
+
+#. module: concert_halls
+#: model:product.template,description_sale:concert_halls.product_product_26_product_template
+msgid "Mojito cocktail with fresh lime and mint."
+msgstr "신선한 라임과 민트를 넣은 모히토 칵테일."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Monday to Friday — 10:00 a.m. to 6:00 p.m."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Musical Moments"
+msgstr "뮤지컬 모먼트"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "MyCompany"
+msgstr "내 회사"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "MyConcertHall profile"
+msgstr "MyConcertHall 소개"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "MyConcerthall"
+msgstr "MyConcerthall"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_25_product_template
+msgid "Nachos with Cheese"
+msgstr "치즈 나초"
+
+#. module: concert_halls
+#: model:project.task.type,name:concert_halls.project_task_type_12
+msgid "New"
+msgstr "신규"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Odoo empowers concert halls with a suite of integrated tools that simplify "
+"event planning, streamline operations, and enhance the audience experience."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Odoo for Concert Halls"
+msgstr "Odoo 콘서트 홀"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Odoo.com/trial"
+msgstr "Odoo.com/trial"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Official Schvitz Tour tote bag"
+msgstr "공식 슈비츠 투어 토트백"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "On-site VIP concierge"
+msgstr "현장 VIP 컨시어지"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Once your core operations are running smoothly, consider expanding your "
+"toolset:"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "One general admission ticket"
+msgstr "일반 입장권 1매"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "One premium front-section ticket"
+msgstr "프리미엄 프론트 섹션 티켓 1매"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "One premium reserved seat near the stage"
+msgstr "무대 근처 프리미엄 지정석 1석"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "One premium ticket in the exclusive Gold Circle front-of-stage area"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "One standard entry ticket"
+msgstr "스탠다드 입장권 1매"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Opening Hours"
+msgstr "영업 시간"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Organize events, publish online, sell tickets, and manage attendees all from"
+" one place."
+msgstr ""
+
+#. module: concert_halls
+#: model:crm.tag,name:concert_halls.crm_tag_4
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Other"
+msgstr "기타"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Plan your concert from A to Z: define times, artists, ticket tiers, and "
+"automate follow-ups. Publish event details on your website and track every "
+"registration up to the entrance scan."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Point of Sale Documentation"
+msgstr "POS 문서"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Point of Sale 🏧"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "Pre-show lounge access with complimentary drinks and snacks"
+msgstr "공연 전 라운지에서 무료 음료와 간식 제공"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_10_product_template
+msgid "Premium Package"
+msgstr "프리미엄 패키지"
+
+#. module: concert_halls
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_5
+msgid "Premium Schvitz Experience"
+msgstr "프리미엄 슈비츠 체험"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_30_product_template
+msgid "Premium Whiskey Shot"
+msgstr "프리미엄 위스키 샷"
+
+#. module: concert_halls
+#: model:product.template,description_sale:concert_halls.product_product_30_product_template
+msgid "Premium aged whiskey, 4cl."
+msgstr "프리미엄 숙성 위스키, 4cl"
+
+#. module: concert_halls
+#: model:event.event.ticket,description:concert_halls.event_event_ticket_1
+msgid ""
+"Premium seat, early entry, commemorative laminate, limited edition print, "
+"exclusive exhibition access"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "Priority merch access"
+msgstr "우선 구매권"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Project Documentation"
+msgstr "프로젝트 문서"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Project Management 🌄"
+msgstr "프로젝트 관리 🌄"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Reach us"
+msgstr "연락하기"
+
+#. module: concert_halls
+#: model:crm.tag,name:concert_halls.crm_tag_3
+msgid "Recording & Streaming"
+msgstr "레코딩 및 스트리밍"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Recording &amp;amp; Streaming"
+msgstr "레코딩 및 스트리밍"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_23_product_template
+msgid "Red Wine - House Selection"
+msgstr "레드 와인 - 하우스 셀렉션"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3974
+msgid "Registration"
+msgstr "등록"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Rhythmic Harmony"
+msgstr "리드미컬한 하모니"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "Search an event.."
+msgstr "행사 검색"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "See All"
+msgstr "전체 보기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
+msgstr "모두 보기<span class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Sell tickets or refreshments directly from your bar or ticket desk. Easy to "
+"use, fast, and integrated."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:product.template,description:concert_halls.product_product_30_product_template
+msgid "Single shot of aged premium whiskey. Served neat."
+msgstr "숙성 프리미엄 위스키 싱글 샷. 스트레이트로 제공."
+
+#. module: concert_halls
+#: model_terms:product.template,description:concert_halls.product_product_23_product_template
+msgid ""
+"Smooth and medium-bodied red wine, carefully selected as our house wine."
+msgstr ""
+
+#. module: concert_halls
+#: model:pos.category,name:concert_halls.pos_category_3
+msgid "Snacks"
+msgstr "스낵"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Social Marketing Documentation"
+msgstr "소셜 마케팅 문서"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Social Marketing 📣"
+msgstr "소셜 마케팅 📣"
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_24_product_template
+msgid "Soft Drink - Cola"
+msgstr "소프트 드링크 - 콜라"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"Special guest <strong>Yusuf / Cat Stevens</strong> will open the evening "
+"with an acoustic set of his greatest hits – a perfect prelude to a night of "
+"nostalgia, rebellion, and harmony."
+msgstr ""
+
+#. module: concert_halls
+#: model:product.template,description_sale:concert_halls.product_product_25_product_template
+msgid "Spicy nachos with melted cheese and jalapeños."
+msgstr "녹인 치즈와 할라피뇨를 곁들인 매콤한 나초."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Still need help?"
+msgstr "추가로 지원이 필요하신가요?"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "Submit"
+msgstr "제출하기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Summer Music Festival"
+msgstr "서머 뮤직 페스티벌"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "TICKETS NOW AVAILABLE"
+msgstr "티켓 판매 중"
+
+#. module: concert_halls
+#: model:project.project,label_tasks:concert_halls.project_project_2
+#: model:project.project,label_tasks:concert_halls.project_project_4
+#: model:project.project,label_tasks:concert_halls.project_project_5
+#: model:project.project,label_tasks:concert_halls.project_project_6
+msgid "Tasks"
+msgstr "작업"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "The Apollo Theater"
+msgstr "아폴로 극장"
+
+#. module: concert_halls
+#: model:event.event,name:concert_halls.event_event_2
+msgid "The Beatles"
+msgstr "비틀즈"
+
+#. module: concert_halls
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_2
+msgid "The Beatles Collector Package"
+msgstr "비틀즈 컬렉터 패키지"
+
+#. module: concert_halls
+#: model:event.event.ticket,name:concert_halls.event_event_ticket_1
+msgid "The Beatles Ultimate Fan Package"
+msgstr "비틀즈 얼티밋 팬 패키지"
+
+#. module: concert_halls
+#: model:event.event,name:concert_halls.event_event_4
+msgid "The Rolling Stones"
+msgstr "롤링 스톤즈"
+
+#. module: concert_halls
+#: model:project.project,name:concert_halls.project_project_6
+msgid "The Rolling Stones Concert"
+msgstr "롤링 스톤즈 콘서트"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid ""
+"The funk is coming home. After years of redefining groove with their DIY "
+"spirit, retro vibes, and irresistibly tight musicianship, "
+"<strong>Vulfpeck</strong> is finally bringing their full-force live show to "
+"Brussels on the <strong>Schvitz Tour</strong> – and you don’t want to miss "
+"it."
+msgstr ""
+"펑크가 다시 돌아옵니다. 수년간 DIY 정신, 레트로 감성, 그리고 거부할 수 없눈 "
+"탄탄한 음악성으로 그루브를 새롭게 정의해 온 <strong>Vulfpeck</strong>이 "
+"마침내 <strong>Schvitz Tour</strong>를 통해 브뤼셀에서 강렬한 라이브 공연을 "
+"선보입니다. 이 기회를 놓치지 마세요."
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid ""
+"They’ve been rocking the world for over six decades, and they’re not done "
+"yet. This year, the <strong>Rolling Stones</strong> are back on the road "
+"with their explosive <strong>Still Rollin’ Tour 2025</strong>, hitting "
+"Brussels for one night only in what promises to be a thunderous, "
+"unforgettable celebration of rock ‘n’ roll history."
+msgstr ""
+"롤링 스톤즈는 60년 넘게 전 세계를 열광시켜왔습니다. 나아가 그들의 열정은 "
+"아직 끝나지 않았습니다. 올해 폭발적인 <strong>스틸 롤린 투어 2025</strong>와 "
+"함께 <strong>롤링 스톤즈</strong>가 브뤼셀에서 펼치는 단 하루 동안의 펼치는 "
+"공연은 로큰롤 역사를 기념하는 잊지 못할 추억을 선사할 것입니다."
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "This is more than a concert – it’s a living legacy."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "Tip: on a product, define the \"create on order\" settings."
+msgstr ""
+
+#. module: concert_halls
+#: model:project.task.type,name:concert_halls.project_task_type_13
+msgid "To-Do"
+msgstr "할 일"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Track potential bookings, partner discussions, and promotional inquiries"
+msgstr "향후 발생할 예약, 파트너 상담, 프로모션 문의 추적"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid "Unforgettable experiences"
+msgstr "잊지 못할 경험"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3471
+msgid "Upcoming Concerts"
+msgstr "예정된 콘서트"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Use the chatter feature in CRM and Projects to centralize communication."
+msgstr ""
+
+#. module: concert_halls
+#: model:product.template,name:concert_halls.product_product_9_product_template
+msgid "VIP Package"
+msgstr "VIP 패키지"
+
+#. module: concert_halls
+#: model:crm.tag,name:concert_halls.crm_tag_2
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Venue Booking"
+msgstr "장소 예약"
+
+#. module: concert_halls
+#: model:event.event,name:concert_halls.event_event_3
+msgid "Vulfpeck"
+msgstr "울프펙"
+
+#. module: concert_halls
+#: model:project.project,name:concert_halls.project_project_5
+msgid "Vulfpeck Concert"
+msgstr "울프펙 콘서트"
+
+#. module: concert_halls
+#: model:crm.tag,name:concert_halls.crm_tag_5
+#: model_terms:ir.ui.view,arch_db:concert_halls.business_view
+msgid "Want to Talk"
+msgstr "상담하기"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3978
+msgid ""
+"We bring world-class artists to life on stage—loud, raw, and unforgettable. "
+"Every show, a moment."
+msgstr "세계적인 아티스트들을 무대 위 그대로, 생생하게, 잊을 수 없는 순간으로 "
+"구현합니다. 모든 공연이 소중한 순간이 됩니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"With Odoo Studio, you can also directly link tags to the radio button menu "
+"on the website contact form."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid ""
+"With a setlist packed with anthems like <em>Paint It Black</em>, <em>Start "
+"Me Up</em>, <em>Gimme Shelter</em>, and <em>Sympathy for the Devil</em>, "
+"Mick, Keith, Ronnie, and the band will bring that signature Stones swagger, "
+"raw power, and ageless energy that only they can deliver. No gimmicks. No "
+"filler. Just timeless riffs, pounding drums, and the kind of stage presence "
+"that makes history every single night."
+msgstr ""
+"<em>Paint It Black</em>, <em>Start Me Up</em>, <em>Gimme Shelter</em>, "
+"<em>Sympathy for the Devil</em> 과 같은 명곡으로 가득한 플레이리스트만으로도 "
+"믹, 키스, 로니, 그리고 밴드는 롤링스톤즈 특유의 스웨그와 원초적인 파워, "
+"그리고 특유의 시대를 초월하는 에너지를 선보일 예정입니다. 눈속임 같은 건 "
+"아예 없습니다. 시간만 때우는 노래 같은 것도 없습니다. 대신 시대를 초월하는 "
+"기타 리프, 강렬한 드럼, 그리고 매일 밤 새로운 역사를 창조할 무대 매너를 "
+"선보입니다."
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid ""
+"Would you like to discuss your Odoo setup with us or explore more features?"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.welcome_article_body
+msgid "You can still do it by upgrading your package in Apps."
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provide both a filter and a template to use.<br/>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "caseyadmin@example.com"
+msgstr "caseyadmin@example.com"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.ir_ui_view_3983
+msgid "events"
+msgstr "행사"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid "info@onemoretimevip.com"
+msgstr "info@onemoretimevip.com"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.customfooter_view
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"♿ <strong>Need assistance or a seat?</strong> We’re here to help — just ask"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "⚡ <em>Legends don’t retire. They just keep rollin’.</em>"
+msgstr "⚡ <em>전설은 은퇴하지 않는다. 그저 롤링하며 전진할 뿐입이다.</em>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"❓<strong>General info</strong> about seats, mobility, accessibility, and "
+"tickets —"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "🎒 <strong>Lost something?</strong>"
+msgstr "🎒 <strong>분실물 찾기</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "🎟️ <strong>General Admission</strong>"
+msgstr "🎟️ <strong>일반 입장권</strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "🎟️ <strong>Lost your ticket?</strong> Retrieve it via your"
+msgstr "🎟️ <strong>티켓을 분실하셨나요?</strong> 계정을 통해 재발급 받으세요"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "🎟️ <strong>VulfVIP Schvitz Experience</strong>"
+msgstr "🎟️ <strong>VulfVIP 슈비츠 체험</strong>"
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_2
+msgid ""
+"🎸 <em>Let it be known – The Beatles are back. Are you ready to twist and "
+"shout?</em>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "🎸 <strong>General Admission</strong>"
+msgstr "🎸 <strong>일반 입장권</strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid "🏢 <strong>Business inquiries?</strong>"
+msgstr "🏢 <strong>비즈니스 문의?</strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"📅 <em>Summer Closure:</em> Closed from July 1 to September 1<br/>\n"
+"                                      <br/>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"📞 <strong>Phone:</strong> +32 81 81 37 00<br/>\n"
+"                                      📧 <strong>Email:</strong>"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_4
+msgid "🔥 <strong>Stones Gold Circle Package</strong>"
+msgstr "🔥 <strong>스톤즈 골드 서클 패키지</strong>"
+
+#. module: concert_halls
+#: model_terms:ir.ui.view,arch_db:concert_halls.contactus
+msgid ""
+"🕘 <strong>Concert timings?</strong> Visit the concert page on the day of the"
+" event"
+msgstr ""
+
+#. module: concert_halls
+#: model_terms:event.event,description:concert_halls.event_event_3
+msgid "🕺 <em>Groove is in session. Are you schvitzing yet?</em>"
+msgstr ""

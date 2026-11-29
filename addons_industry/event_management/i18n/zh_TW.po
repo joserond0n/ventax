@@ -1,0 +1,2813 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * event_management
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-23 17:53+0000\n"
+"PO-Revision-Date: 2025-09-17 03:02+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
+"projects/odoo-19/event_management/zh_Hant/>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"&amp;nbsp;We are a passionate team of event architects, dedicated to "
+"designing, organizing, and managing exceptional experiences for businesses "
+"and individuals. From corporate galas to immersive team-building retreats, "
+"we transform ideas into seamless, stress-free events that inspire and "
+"connect."
+msgstr ""
+"我們的活動策劃團隊充滿熱情，致力為不同企業及個人，設計、舉辦及管理非凡體驗。"
+"不論是盛大的企業慶祝活動，還是沉浸式的團隊關係增進活動，我們都能夠將構想轉化"
+"為流暢、無壓力的活動，為參加者激發靈感，增進彼此聯繫。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "+1 (650) 555-0187"
+msgstr "+1 (650) 555-0187"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ", and feel free to"
+msgstr "，亦歡迎隨時"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"--&gt; Once the event feasibility is confirmed, create a detailed "
+"<strong>Quotation</strong>."
+msgstr "--&gt; 確認活動可行性後，便要建立詳細<strong>報價單</strong>。"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "1 Onsite Interview"
+msgstr "1 現場面試"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "1 Phone Call"
+msgstr "1 電話"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "1 free drink token"
+msgstr "1 個免費飲品代幣"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "1 free meal from the food truck"
+msgstr "1 份免費美食車餐點"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_30_product_template
+msgid "1 professional with digital delivery"
+msgstr "1 名專業人員，負責數碼交付"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_5_product_template
+msgid "100m² Tent"
+msgstr "100 平方米帳篷"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "12 days / year, including <br>6 of your choice."
+msgstr "每年 12 天，包括 <br>6 天由你選擇。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "2 days"
+msgstr "2 天"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "2 open days"
+msgstr "2 個開放日"
+
+#. module: event_management
+#: model_terms:sale.order.template,note:event_management.sale_order_template_3
+msgid "30% deposit upon signature."
+msgstr "簽約時繳付 30% 訂金。"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "4 Days after Interview"
+msgstr "面試後 4 天"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_29_product_template
+msgid "4-hour set with sound included"
+msgstr "4 小時佈景連音響"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid ""
+"<a href=\"/\" class=\"btn btn-primary o_translate_inline\" "
+"target=\"_blank\"><small><b>READ</b></small></a>"
+msgstr ""
+"<a href=\"/\" class=\"btn btn-primary o_translate_inline\" target=\"_blank\""
+"><small><b>閱讀</b></small></a>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<a href=\"/contactus\" class=\"o_translate_inline btn btn-primary btn-"
+"lg\">Get a quote</a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"o_translate_inline btn btn-primary btn-lg\""
+">獲取報價</a>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">🎬</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"橫幅資訊\">🎬</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"橫幅資訊\">💡</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"橫幅警告\">⚠️</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">💡</i>"
+msgstr ""
+"<i data-oe-aria-label=\"橫幅資訊\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">🚀</i>"
+msgstr ""
+"<i data-oe-aria-label=\"橫幅資訊\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Success\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">🎉</i>"
+msgstr ""
+"<i data-oe-aria-label=\"橫幅成功\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+msgstr ""
+"<i data-oe-aria-label=\"橫幅警告\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                  <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                  <span class=\"visually-hidden\">下一個</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                  <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                  <span class=\"visually-hidden\">上一個</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"            <strong>\n"
+"                <font class=\"text-800\"><span class=\"h1-fs\">Use Case</span></font>\n"
+"            </strong>\n"
+"        </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"            <strong>\n"
+"                <font class=\"text-800\"><span class=\"h1-fs\""
+">使用例子</span></font>\n"
+"            </strong>\n"
+"        </span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "<span class=\"h1-fs\"><strong>Basics</strong></span>"
+msgstr "<span class=\"h1-fs\"><strong>基礎知識</strong></span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "<span class=\"h1-fs\"><strong>Do you want to go further?</strong></span>"
+msgstr "<span class=\"h1-fs\"><strong>想再探索更多？</strong></span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"h4-fs\">\" Launching our new skincare line had to feel high-"
+"end and intimate. The team transformed a rooftop into a luxe garden lounge "
+"with live music, media coverage, and personalized gifting. It was a night to"
+" remember and the press loved it.&amp;nbsp;\"</span>"
+msgstr ""
+"<span class=\"h4-fs\""
+">「我們推出全新護膚系列的活動，必須營造高貴、親密的氣氛。團隊將天台場地改造成"
+"奢華的休憩花園，又有現場音樂、媒體採訪，以及個人化禮品。活動是令人難忘的晚上"
+"，傳媒朋友都十分喜歡。」</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"h4-fs\">\" Our annual fundraiser needed a refresh and what a "
+"transformation! Elegant venue, seamless donor experience, entertainment, and"
+" a record-breaking silent auction. We raised more than ever "
+"before.\"​</span>"
+msgstr ""
+"<span class=\"h4-fs\""
+">「我們的年度籌款活動，需要換上新形象，而今次活動真的令人感覺煥然一新！場地氣"
+"氛優雅，娛樂表演精彩，捐款善長仁翁有暢快體驗，無聲競投拍賣的成績更破了紀錄！"
+"籌集的捐款是歷年最多。」</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"h4-fs\">\" We needed a retreat to align our growing team. They"
+" delivered an unforgettable three-day mountain getaway; complete with "
+"workshops, activities, and even a surprise bonfire night. Everything ran "
+"like clockwork. Our team came back energized and closer than "
+"ever.&amp;nbsp;\"</span>"
+msgstr ""
+"<span class=\"h4-fs\""
+">「我們的團隊日益壯大，需要一次退修活動增進彼此關係。他們為我們舉辦了難忘的三"
+"天深山度假營，有工作坊、各種活動，甚至有一個驚喜的營火之夜。所有環節都流暢進"
+"行，我們團隊參與活動後充滿活力，關係比以往更緊密。」</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"o_small\">\n"
+"                            <strong>Iris DOE</strong>\n"
+"                            <br/>\n"
+"                            <span class=\"text-muted\">Director at Future Minds Foundation</span>\n"
+"                          </span>"
+msgstr ""
+"<span class=\"o_small\">\n"
+"                            <strong>陳麗玲</strong>\n"
+"                            <br/>\n"
+"                            <span class=\"text-muted\""
+">未來思想基金會總監</span>\n"
+"                          </span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"o_small\">\n"
+"                            <strong>Jane DOE</strong>\n"
+"                            <br/>\n"
+"                            <font color=\"rgba(33, 37, 41, 0.7)\">HR Director at TechCorp</font>\n"
+"                          </span>"
+msgstr ""
+"<span class=\"o_small\">\n"
+"                            <strong>陸小鳳</strong>\n"
+"                            <br/>\n"
+"                            <font color=\"rgba(33, 37, 41, 0.7)\">TechCorp "
+"人力資源總監</font>\n"
+"                          </span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"<span class=\"o_small\">\n"
+"                            <strong>John DOE</strong>\n"
+"                            <br/>\n"
+"                            <span class=\"text-muted\">Brand Manager at Élan Beauty</span>\n"
+"                          </span>"
+msgstr ""
+"<span class=\"o_small\">\n"
+"                            <strong>杜楚恩</strong>\n"
+"                            <br/>\n"
+"                            <span class=\"text-muted\">Élan Beauty "
+"品牌經理</span>\n"
+"                          </span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Budget</span>\n"
+"                                              <span class=\"s_website_form_mark\">       *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">預算</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\">       *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Budget</span>\n"
+"                                              <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">預算</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\"> *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Event Idea </span>\n"
+"                                              <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">活動構想</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\"> *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Event Idea</span>\n"
+"                                              <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">活動構想</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\"> *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "<span class=\"s_website_form_label_content\">Ideal Event  Period</span>"
+msgstr "<span class=\"s_website_form_label_content\">預計舉辦活動的期間</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "<span class=\"s_website_form_label_content\">Ideal Event Duration</span>"
+msgstr "<span class=\"s_website_form_label_content\">預計活動長度</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "<span class=\"s_website_form_label_content\">Ideal Event Period</span>"
+msgstr "<span class=\"s_website_form_label_content\">預計舉辦活動的期間</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "<span class=\"s_website_form_label_content\">Participants</span>"
+msgstr "<span class=\"s_website_form_label_content\">參加者</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">電話號碼</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Company</span>\n"
+"                                              <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">公司 / 組織</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\"> *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                              <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">你的電郵</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\"> *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span>\n"
+"                                              <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">你的姓名</span>\n"
+"                                              <span class="
+"\"s_website_form_mark\"> *（必填）</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "<span class=\"s_website_form_label_content\">Your Question</span>"
+msgstr "<span class=\"s_website_form_label_content\">您的提問</span>"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "<span class=\"text-muted small\">Days to get an Offer</span>"
+msgstr "<span class=\"text-muted small\">天以獲得取錄</span>"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "<span class=\"text-muted small\">Process</span>"
+msgstr "<span class=\"text-muted small\">過程</span>"
+
+#. module: event_management
+#: model_terms:hr.job,job_details:event_management.hr_job_1
+#: model_terms:hr.job,job_details:event_management.hr_job_2
+#: model_terms:hr.job,job_details:event_management.hr_job_3
+#: model_terms:hr.job,job_details:event_management.hr_job_4
+#: model_terms:hr.job,job_details:event_management.hr_job_5
+msgid "<span class=\"text-muted small\">Time to Answer</span>"
+msgstr "<span class=\"text-muted small\">回應時間</span>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<span style=\"font-size: 45px;\"><strong>Odoo for Event "
+"Management</strong></span><br/>"
+msgstr ""
+"<span style=\"font-size: 45px;\"><strong>Odoo 活動管理套裝</strong></span><"
+"br/>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<strong>Final Payment:</strong> After the event is completed, invoice the client for the remaining balance, which can include additional services or time tracked (e.g., extra hours, added logistics, or last-minute\n"
+"                        requests)."
+msgstr ""
+"<strong>最終付款</strong>：活動完結後，向客戶開立剩餘款項的發票。此階段的發票"
+"可以包括提供了的額外服務或記錄到的額外工時（例如：額外加班、臨時新增的物流需"
+"要，或最後一刻才提出的\n"
+"                        臨時要求）。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"<strong>Get&amp;nbsp;a Quote</strong>\n"
+"                  <br/>"
+msgstr ""
+"<strong>獲取報價</strong>\n"
+"                  <br/>"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid ""
+"<strong>Innovation Days 2025</strong> brings together leaders, creators, and"
+" changemakers to explore the future of business, tech, and sustainability. 📈"
+msgstr "<strong>創新日 2025</strong> "
+"匯聚領袖、創作者及變革者，探索商業、科技及可持續發展的未來。 📈"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "<strong>Premium Entry – €15</strong>"
+msgstr "<strong>貴賓入場券：€15</strong>"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "<strong>Standard Entry – €0</strong>"
+msgstr "<strong>標準入場券：€0</strong>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"<strong>Synchronizing external calendars:</strong> If event managers use "
+"tools like Google Calendar or Outlook, follow these steps to sync them with "
+"Odoo:"
+msgstr ""
+"<strong>同步外部日曆資料</strong>：如果活動經理需要使用 Google 日曆或 "
+"Outlook 等工具，請依照下列步驟，將這些日曆的資料同步至 Odoo 系統："
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "<strong>☀️ A rooftop evening to celebrate summer!</strong>"
+msgstr "<strong>☀️ 慶祝盛夏的天台活動之夜！</strong>"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "<strong>✨ What to expect:</strong>"
+msgstr "<strong>✨ 活動內容：</strong>"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "<strong>🎟 Tickets:</strong>"
+msgstr "<strong>🎟 門票：</strong>"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "<strong>🎯 Highlights include:</strong>"
+msgstr "<strong>🎯 活動焦點：</strong>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "<strong>👉 </strong>"
+msgstr "<strong>👉 </strong>"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "<strong>🚀 2 full days of ideas, insights &amp; innovation</strong>"
+msgstr "<strong>🚀 兩整天活動，網羅大量創意、見解及創新思維</strong>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"A <strong>document</strong> folder is also created for the project, allowing"
+" you to store all event-related files, such as a ZIP of event photos for "
+"example."
+msgstr "系統亦為專案建立了一個<strong>文件</strong>資料夾，讓你可儲存與活動相關的所有"
+"文件，例如活動照片的 ZIP 壓縮檔。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "A full-time position <br>Attractive salary package."
+msgstr "全職職位，<br>具吸引力的薪酬待遇。"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_24
+msgid "AV Equipment"
+msgstr "影音設備"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Access to the general area and music"
+msgstr "可進入公共區域，享受音樂"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Achieve monthly sales objectives"
+msgstr "實現每月銷售目標"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Activate the <strong><font class=\"text-o-color-1\">Quality "
+"Check</font></strong> setting in Inventory to easily track and ensure the "
+"quality of your event logistics items."
+msgstr ""
+"啟動庫存中的<strong><font class=\"text-o-color-1\""
+">品質檢查</font></strong>設定，輕鬆追蹤及確保活動物流安排的質素。"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_38_product_template
+msgid "Activity Pack"
+msgstr "活動套餐"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Add a <strong>delivery address</strong> like the event venue if the supplier"
+" ships there."
+msgstr "如果供應商會送貨至活動場地，請將活動場地地址加入為<strong>送貨地址</strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Add all business contacts: food trucks, venues, entertainers, caterers."
+msgstr "加入所有業務聯絡人，例如：美食車檔主、場地負責人、表演藝人、餐飲服務商等。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Add job position under \"Roles\" in the planning part of the \"Work "
+"Information\" tab once hired."
+msgstr "決定聘用後，前往「工作資訊」分頁，在工作規劃部份的「角色」下新增工作職位。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Add products and services based on the request (e.g., venue rental, "
+"photographer service, catering,...)."
+msgstr "根據客戶要求，加入不同產品及服務，例如：場地租用、攝影師服務、餐飲等。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Add specific tags like <strong>“Catering Free: YES”</strong> if the venue "
+"allows you to choose your own catering service, or <strong>“NO”</strong> if "
+"you must use the venue’s catering."
+msgstr ""
+"如果場地允許你選用自己的餐飲服務，可加入特定的標籤，例如「<strong>自選餐飲："
+"是</strong>」。若必須使用場地的餐飲服務，則選擇「<strong>否</strong>」。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Add the required items from your inventory (e.g., 100 folding chairs, 2 "
+"large tents, 10 round tables)."
+msgstr "從你的庫存中，加入所需的物資，例如：100 張摺椅、2 個大帳篷、10 張圓桌等。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Additional languages"
+msgstr "其他語言"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Administrative Work"
+msgstr "行政工作"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_34_product_template
+msgid "Adventure Activity Pack"
+msgstr "探險活動套餐"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_16_product_template
+msgid "After-Movie"
+msgstr "活動後電影放映"
+
+#. module: event_management
+#: model:planning.role,name:event_management.planning_role_4
+msgid "Animator"
+msgstr "動畫製作員"
+
+#. module: event_management
+#: model:hr.job,name:event_management.hr_job_5
+msgid "Animator – Outdoor Activities"
+msgstr "動畫製作員 – 戶外活動"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid ""
+"As an employee of our company, you will <b>collaborate with each department\n"
+"                        to create and deploy disruptive products.</b> Come work at a growing company\n"
+"                        that offers great benefits with opportunities to moving forward and learn\n"
+"                        alongside accomplished leaders. We're seeking an experienced and outstanding\n"
+"                        member of staff.\n"
+"                        <br><br>\n"
+"                        This position is both <b>creative and rigorous</b> by nature you need to think\n"
+"                        outside the box. We expect the candidate to be proactive and have a \"get it done\"\n"
+"                        spirit. To be successful, you will have solid solving problem skills."
+msgstr ""
+"作為我們公司的員工，你將會<b>與每個部門合作\n"
+"                        創造及推出顛覆性產品</b>。歡迎在這家成長型公司工作，"
+"\n"
+"                        公司提供優厚福利，以及與傑出領導者\n"
+"                        一起前進和學習的機會。我們正在尋找一位經驗豐富\n"
+"                        而且出色的員工。\n"
+"                        <br><br>\n"
+"                        這個職位本質上<b>既需要創意，又要嚴謹</b>，你需要\n"
+"                        "
+"跳出固有框框思考。我們期望申請人積極主動，並有「完成任務」\n"
+"                        的精神。要取得成功，你需要具備紮實的解決問題能力。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Ask your contacts that could fit the needs of your opportunity to make sure "
+"that logistics could be available for the time request, the place and the "
+"food."
+msgstr "揀選能夠滿足客戶需求的聯絡人，要求他們確保能夠為指定的時間、地點及食物要求，"
+"提供物流安排。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Assign a priority level to your opportunity and responsible employee."
+msgstr "為潛在客戶及負責員工，編配優先級別。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Assign employees manually or use \"Auto-Assign\" button to assign them "
+"automatically based on their roles and their availability."
+msgstr "你可手動分配員工，或按一下「自動分配」按鈕，讓系統根據員工的角色及空閒時間，"
+"自動分配員工工作。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Assign it to your technician, explain the problem, set the deadline, and "
+"track the status until the item is marked as ready."
+msgstr "將它分配給技術人員，向他們解釋問題所在，設定截止期限，並持續追蹤狀態，直至該"
+"項目被標記為「準備就緒」為止。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Assign the rental to the corresponding event/project to keep things "
+"traceable."
+msgstr "將租賃分配至相應的活動/專案，讓所有資訊可容易追溯。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Attach this information directly to the relevant contact’s notes and "
+"complete all essential information to have a comprehensive overview of each "
+"venue when planning events."
+msgstr "將此資訊直接附加在相關聯絡人的備註，並填寫所有必要資訊，以便在規劃活動時全面"
+"了解每個場地。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Autonomy"
+msgstr "自主"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Bachelor Degree or Higher"
+msgstr "本科及以上學歷"
+
+#. module: event_management
+#: model_terms:sale.order.template,note:event_management.sale_order_template_3
+msgid "Balance to be paid 7 days before the event."
+msgstr "餘款須於活動 7 天前繳付。"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_39_product_template
+msgid "Bar"
+msgstr "條"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Before confirming an order, check the <strong>Rental app schedule</strong>."
+msgstr "確認訂單前，請檢查一下<strong>租賃應用程式的時間表</strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Before the event, inspect rented items:"
+msgstr "活動開始前，檢查一下租用的物品："
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_26_product_template
+msgid "Belgian waffles or seasonal sweets"
+msgstr "比利時窩夫或時令甜點"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_25_product_template
+msgid "Beverage Package"
+msgstr "飲品套餐"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_37_product_template
+msgid "Bus service for participants"
+msgstr "參加者巴士服務"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "Business"
+msgstr "商業"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"By uploading this module's demo data, your database has been filled with a "
+"few contacts."
+msgstr "上載此模組的模擬數據後，資料庫現已載入幾名聯絡人的資料。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"By using this solution, you’ll gain access to essential tools like CRM, Sales, Projects, Rentals, Planning, and more. These apps work seamlessly together to streamline your operations, save time, and improve coordination across your\n"
+"        entire team."
+msgstr ""
+"使用此解決方案後，你將可存取一系列必要工具，包括客戶關係、銷售、專案管理、租"
+"賃、工作規劃等。這些應用程式能夠流暢無縫協作，為你簡化營運，節省時間，\n"
+"        並改善整個團隊的協調。"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_16
+msgid "Camille Rose"
+msgstr "盧金梅"
+
+#. module: event_management
+#: model_terms:sale.order.template,note:event_management.sale_order_template_3
+msgid ""
+"Cancellation policy: Free until 30 days before. 50% refundable up to 15 days"
+" prior."
+msgstr "取消政策：活動前 30 天或更早，可免費取消；活動前 15 天取消，可退還 50% 款項。"
+
+#. module: event_management
+#: model:project.task.type,name:event_management.project_task_type_18
+msgid "Cancelled"
+msgstr "已取消"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Capture leads directly from your <strong>website</strong> and track them in "
+"<strong>CRM</strong>, where you can follow up, plan meetings, and qualify "
+"opportunities."
+msgstr ""
+"直接從你的<strong>網站</strong>捕捉潛在客戶資訊，並在<strong>客戶關係應用程式"
+"</strong>中追蹤他們。在客戶關係應用程式，你可處理跟進事項、規劃會議，及評定銷"
+"售機會的資格。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Carousel indicator"
+msgstr "循環播放指示器"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_9
+msgid "Casey Admin"
+msgstr "Casey Admin"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_24_product_template
+msgid "Catered Buffet"
+msgstr "提供自助餐"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_41
+msgid "Catering & Bar"
+msgstr "餐飲及酒吧"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_20
+msgid "Catering Free: NO"
+msgstr "自選餐飲：否"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_14
+msgid "Catering Free: YES"
+msgstr "自選餐飲：是"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Check team members’ availability by selecting their calendars to coordinate "
+"meetings efficiently."
+msgstr "你可選取同事的日曆，以查看團隊成員的空閒時段，更有效率地協調會議時間。"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_22_product_template
+msgid "Christmas Decor Package"
+msgstr "聖誕裝飾套餐"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_18
+msgid "Clara De Wilde"
+msgstr "Clara De Wilde"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_31_product_template
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_23
+msgid "Clean-Up & Sustainability"
+msgstr "清理及可持續發展"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_20_product_template
+msgid "Coat Check & Reception"
+msgstr "衣帽寄存及接待"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_23_product_template
+msgid "Cocktail tables, lounge seating"
+msgstr "雞尾酒桌、休閒座椅"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Collect applications and manage hiring process."
+msgstr "收集各項申請，管理招聘流程。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Collect digital signatures on quotes or agreements with "
+"<strong>Sign</strong> for faster client approval."
+msgstr "使用<strong>電子簽名</strong>，收集報價單或服務協議的數碼簽名，更快獲取客戶批"
+"准及完成交易。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Comprehensive Event Management"
+msgstr "全面活動管理"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Confirm the RFQ to make a <strong>Purchase Order (PO)</strong> you can track"
+" and invoice."
+msgstr "確認報價請求（RFQ）後，系統會產生一張<strong>採購訂單（PO）</strong>，你可追"
+"蹤採購單進度，及根據採購單開立發票。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Confirm the quotation to generate an invoice automatically."
+msgstr "確認報價單，以自動產生發票。"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid ""
+"Connect with professionals from across industries, discover new solutions, "
+"and leave with practical insights to take back to your teams. The event "
+"wraps up with a networking session and innovation showcase. 🤝"
+msgstr "與各行各業的專業人士交流，探索新穎的解決方案，聆聽不同實用見解，稍後回公司與"
+"你的團隊分享。活動以自由社交環節及展示創新科技作結。 🤝"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "Contact us"
+msgstr "聯絡我們"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Convert incoming requests into event opportunities."
+msgstr "將收到的請求轉換為活動機會。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Coordinate stock, rentals, repairs, and availability for your event "
+"inventory"
+msgstr "協調活動庫存的存貨水平、租賃、維修及可用性"
+
+#. module: event_management
+#: model:crm.tag,name:event_management.crm_tag_4
+msgid "Corporate"
+msgstr "企業"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Create a <strong>Request for Quotation (RFQ)</strong> and add alternative "
+"products or vendors to compare prices and options."
+msgstr "建立<strong>報價請求（RFQ）</strong>，加入替代產品或供應商，以比較價格及服務"
+"選項。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Create a centralized, searchable database of your vendors, venues, and event"
+" partners."
+msgstr "建立一個集中、可搜尋的資料庫，記錄你的所有供應商、場地聯絡人，以及活動合作夥"
+"伴。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Create a form on your <strong>Website</strong> allowing clients to request a"
+" quotation for their event (e.g., activity type, participants, ideal period "
+"and duration, budget,...)."
+msgstr ""
+"在你的<strong>網站</strong>設立表單，讓客戶可自行輸入活動詳情（例如：活動類型"
+"、參加人數、預計舉辦活動的期間、預計活動長度、預算等），以索取報價。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Create a new rental order."
+msgstr "建立新的租賃訂單。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Create and send invoices quickly from <strong>Invoicing.</strong>"
+msgstr "運用<strong>發票</strong>功能，快速建立及傳送發票。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Create content that will help our users on a daily basis"
+msgstr "建立每天可以幫助我們的用戶的內容"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Create job offers for interim positions (e.g., Host, Cloakroom manager, "
+"Activity Instructor)."
+msgstr "為臨時職位創造工作機會（例如：活動主持、衣帽間主管、活動指導員等）。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Create quotations"
+msgstr "建立報價單"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Create shifts by event."
+msgstr "按活動建立輪班。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Creating unforgettable moments, One event at a time"
+msgstr "為每個活動，創造難忘時刻"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Creative Event Solutions"
+msgstr "創意活動解決方案"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Customer Relationship"
+msgstr "客戶關係"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Customize project and tasks stages to align with your team’s workflow and "
+"processes."
+msgstr "為專案及任務自訂不同階段，以配合你團隊的工作流程及習慣。"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_29_product_template
+msgid "DJ or Live Band"
+msgstr "DJ 或現場樂隊"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_35
+msgid "Days"
+msgstr "天內"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_44
+msgid "Decoration & Entertainment"
+msgstr "裝飾及娛樂"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_5
+msgid "Decoration & Material"
+msgstr "裝飾及物料"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Define the <strong>Rental Period</strong> by setting the "
+"<strong>pickup/delivery date</strong> and the <strong>return date</strong>."
+msgstr ""
+"設定<strong>取貨/送貨日期</strong>及<strong>交還日期</strong>，以定義<strong>"
+"租賃期</strong>。"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_26_product_template
+msgid "Dessert Truck"
+msgstr "甜品車"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr "發掘更多有關 Odoo 的資訊，深入了解我們的"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"Discover our latest offerings: unique, innovative events that blend modern "
+"flair with timeless elegance."
+msgstr "探索我們的最新服務：獨特、創新的活動，融合現代風格及歷久不衰的典雅氣氛。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Discover our products."
+msgstr "了解我們的產品。"
+
+#. module: event_management
+#: model:project.task.type,name:event_management.project_task_type_22
+msgid "Done"
+msgstr "完成"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Don’t miss out! 🎉"
+msgstr "萬勿錯過！ 🎉"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid ""
+"Each employee has a chance to see the impact of his work.\n"
+"                    You can make a real contribution to the success of the company.\n"
+"                    <br>\n"
+"                    Several activities are often organized all over the year, such as weekly\n"
+"                    sports sessions, team building events, monthly drink, and much more"
+msgstr ""
+"每個員工都有機會看到他工作的影響。\n"
+"                    你可以為公司的成功，作出真正貢獻。\n"
+"                    <br>\n"
+"                    全年內，經常舉辦各項活動，例如\n"
+"                    每星期運動時段、團隊建立活動、每月飲酒等等"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Eat &amp; Drink"
+msgstr "員工餐食"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_32_product_template
+msgid "Eco bins &amp; end-of-night sorting"
+msgstr "環保回收桶及活動後垃圾分類"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Eco-Friendly Event Practices"
+msgstr "以環保方式舉辦活動"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"Embrace sustainable event practices with solutions that minimize "
+"environmental impact."
+msgstr "擁抱可持續的活動舉辦模式，採取將環境影響減至最低的方案。"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_8
+msgid "Employees"
+msgstr "員工"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "End-of-day networking session"
+msgstr "一天活動結束後的自由社交時段"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Enhance on-site communication with vendors by making calls and sending SMS "
+"or WhatsApp messages directly through Odoo, using our integrated "
+"<strong><font style=\"color: rgb(113, 75, 103);\">VoIP and "
+"WhatsApp</font></strong> modules."
+msgstr ""
+"增強與供應商的現場溝通：利用已整合至 Odoo 系統的 <strong><font style="
+"\"color: rgb(113, 75, 103);\">VoIP 及 WhatsApp</font></strong> 模組，"
+"可直接透過 Odoo 平台撥打電話、發送 SMS 短訊或 WhatsApp 訊息。"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid ""
+"Enjoy <strong>sunset views from the rooftop</strong>, refreshing cocktails, "
+"food trucks, and a live DJ set that'll keep the good vibes going all "
+"evening. Whether you're here to network, relax, or just dance a little — "
+"everyone’s welcome! 🥂"
+msgstr ""
+"<strong>欣賞天台日落美景</strong>，享用清爽雞尾酒、美食車小吃，並有現場 DJ "
+"打碟，讓整晚都氣氛高漲。無論你想社交、放鬆身心，或只想輕鬆跳一跳舞，我們都歡"
+"迎你盡情享受！ 🥂"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Ensure all event equipment stays in top condition by scheduling repairs and "
+"maintenance using the <strong>Maintenance app</strong>."
+msgstr "使用<strong>保養維護應用程式</strong>預定保養及維修時間，確保舉辦活動要用到的"
+"所有設備，保持最佳狀態。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Ensure every billable item is invoiced and nothing gets missed."
+msgstr "確保所有收費項目都已開立發票，無一遺漏。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Enter generic info: emails, phone number, specific point of contact for each"
+" business, address..."
+msgstr "輸入一般資料：電郵地址、電話號碼、每間企業的特定聯絡人、地址等"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_18
+msgid "Entertainment"
+msgstr "娛樂"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Entry + 3 drink tokens"
+msgstr "入場券 + 3 個飲品代幣"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Entry to the event"
+msgstr "活動入場券"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_37
+msgid "Even Coordination"
+msgstr "活動協調"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_42
+msgid "Event"
+msgstr "活動"
+
+#. module: event_management
+#: model:planning.role,name:event_management.planning_role_3
+msgid "Event Logistics Specialist"
+msgstr "活動物流專員"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_27_product_template
+msgid "Event Management"
+msgstr "活動管理"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_20
+#: model:project.project,name:event_management.project_project_3
+msgid "Event Management Template"
+msgstr "活動管理範本"
+
+#. module: event_management
+#: model:hr.job,name:event_management.hr_job_3
+#: model:planning.role,name:event_management.planning_role_2
+msgid "Event Manager"
+msgstr "活動經理"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_30_product_template
+msgid "Event Photographer"
+msgstr "活動攝影師"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Expand your knowledge of various business industries"
+msgstr "擴展您對各種商業行業的了解"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Experience in writing online content"
+msgstr "編寫線上內容的經驗"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"Experience seamless event execution with meticulous planning, budgeting, and"
+" oversight from concept to completion."
+msgstr "從構思到活動圓滿完成，體驗流暢無縫的活動執行，享用細緻的工作規劃、財政預算及"
+"監督。"
+
+#. module: event_management
+#: model:event.tag,name:event_management.event_tag_2
+msgid "External"
+msgstr "外部"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_40_product_template
+msgid "Floral Design Package"
+msgstr "花藝設計套餐"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Focus on delivering unforgettable events while Odoo takes care of the "
+"behind-the-scenes tasks.🎤"
+msgstr "Odoo 會為你處理幕後工作，你只需專注舉辦令人難忘的精彩活動！ 🎤"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "Follow us"
+msgstr "追蹤我們"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_21
+msgid "Food"
+msgstr "食品"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_11
+msgid "Food & Beverages"
+msgstr "食物及飲品"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_28
+msgid "Food & Setup"
+msgstr "食物及佈置"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Food trucks on-site"
+msgstr "多輛駐場美食車"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "From the CRM opportunity, generate a <strong>Sales</strong> quotation."
+msgstr "從客戶關係應用程式的銷售機會，產生一張<strong>銷售</strong>報價單。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Fruit, coffee and <br>snacks provided."
+msgstr "水果、咖啡和<br>提供小吃。"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_36
+msgid "Full event coordination before & during wedding"
+msgstr "婚禮前及婚禮期間協調整個活動"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_6_product_template
+msgid "Furniture (Tables, Chairs,...)"
+msgstr "家具（桌子、椅子等）"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_23_product_template
+msgid "Furniture Rental"
+msgstr "家具租用"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Go to the <strong>Inventory</strong> app."
+msgstr "前往<strong>庫存</strong>應用程式。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Google Adwords experience"
+msgstr "Google Adwords 經驗"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Google Calendar Integration"
+msgstr "Google 日曆整合"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Great team of smart people, in a friendly and open culture"
+msgstr "優秀的聰明人團隊，在友好和開放的文化中"
+
+#. module: event_management
+#: model_terms:hr.job,description:event_management.hr_job_4
+msgid ""
+"Greet guests, manage check-ins, and provide first-line support during the "
+"event."
+msgstr "迎接及招待來賓，管理登記入場，在活動期間提供一線支援。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Highly creative and autonomous"
+msgstr "高度創造性和自主性"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Hire event staff and assign them to shifts seamlessly"
+msgstr "聘用活動工作人員，流暢編配工作及輪班"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_34
+msgid "Hours"
+msgstr "小時"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "How many attendees are you expecting?"
+msgstr "預計有多少人參加？"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid ""
+"Ideal if you plan to stay longer and want a few extras to fully enjoy the "
+"evening."
+msgstr "若想留多一會，享用一些額外服務以充份享受整個夜晚，便是理想選擇。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"If any equipment requires attention (e.g., a torn tent or broken table), "
+"create a <strong>Maintenance Order</strong> via the "
+"<strong>Maintenance</strong> app."
+msgstr ""
+"若有任何設備需要特別注意（例如：帳篷破損、桌子損壞等），請在<strong>保養維護<"
+"/strong>應用程式，建立<strong>維護訂單</strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"If you offer logistics rental services, create a \"new rental quotation\", "
+"instead of a \"new quotation\", from the CRM opportunity and specify the "
+"rental period."
+msgstr "若你提供物流租賃服務，請從客戶關係的銷售機會中，建立「新租賃報價單」，而非「"
+"新報價單」，並指定租賃期。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"If you want to evaluate whether it's time to invest in an additional tent, "
+"go to the <strong>Reporting tab</strong> if the <strong>Rental app</strong>."
+msgstr "如果你想評估是不是時候投資購置額外帳篷，可前往<strong>租賃應用程式</strong>的"
+"<strong>報告</strong>分頁。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"If you want to track project profitability, use the same filter button as "
+"above to display a dashboard on your Project page. This gives you a clear "
+"view of costs and revenues to see how profitable each event is."
+msgstr ""
+"若想追蹤專案項目的盈利能力，請使用與上述相同的篩選按鈕，在「專案」"
+"頁面顯示一個 "
+"Dashboard，讓你清晰概覽成本及收入，從而了解每個專案項目的盈利情況。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "In <strong>CRM</strong>:"
+msgstr "在<strong>客戶關係</strong>應用程式："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "In <strong>Employee</strong>:"
+msgstr "在<strong>員工</strong>應用程式："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "In <strong>Planning</strong>:"
+msgstr "在<strong>工作規劃</strong>應用程式："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "In <strong>Recruitment</strong>:"
+msgstr "在<strong>招聘</strong>應用程式："
+
+#. module: event_management
+#: model:project.task.type,name:event_management.project_task_type_21
+msgid "In Progress"
+msgstr "進行中"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Includes:"
+msgstr "包括："
+
+#. module: event_management
+#: model:event.event.ticket,name:event_management.event_event_ticket_3
+msgid "Innovation Days 2025"
+msgstr "創新日 2025"
+
+#. module: event_management
+#: model:event.event,name:event_management.event_event_2
+msgid "Innovation Days 2025 – Hosted by INNOX"
+msgstr "創新日 2025 – 由 INNOX 主辦"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Innovative event planning <br/>and sustainable solutions"
+msgstr "創新活動策劃及<br/>可持續發展的解決方案"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_35_product_template
+msgid "Instructor Team"
+msgstr "導師團隊"
+
+#. module: event_management
+#: model_terms:sale.order.template,note:event_management.sale_order_template_3
+msgid "Insurance and liability coverage is included."
+msgstr "已包括保險及意外責任保障。"
+
+#. module: event_management
+#: model:event.tag,name:event_management.event_tag_1
+msgid "Internal"
+msgstr "內部"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Invoice clients"
+msgstr "向客戶開立發票"
+
+#. module: event_management
+#: model:website.menu,name:event_management.website_menu_9
+msgid "Jobs"
+msgstr "職位空缺"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Keep your team aligned with shared calendars using "
+"<strong>Calendar</strong>."
+msgstr "使用<strong>日曆</strong>應用程式的共享日曆功能，讓團隊保持行動一致。"
+
+#. module: event_management
+#: model_terms:hr.job,description:event_management.hr_job_5
+msgid ""
+"Lead and supervise groups through forest-based activities like zipline, "
+"archery, and eco-games."
+msgstr "帶領及監督團隊在森林場地進行不同活動，例如高空吊索滑行、射箭、生態遊戲等。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Lead the entire sales cycle"
+msgstr "帶領整個銷售循環"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "Let’s shape the future together! 🌍"
+msgstr "讓我們攜手共創未來！ 🌍"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_22_product_template
+msgid "Lights, tree, centerpieces"
+msgstr "燈光、樹藝、宴會桌面裝飾"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Link <strong>Knowledge</strong> articles or notes with practical info (e.g.,"
+" parking capacity)."
+msgstr "建立連結，快速存取載有實用資訊（例如：泊車位數量）的<strong>知識庫</strong>文"
+"章或備註。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Link each user’s external calendar to the Odoo Calendar app."
+msgstr "將每個使用者的外部日曆，連結至 Odoo 日曆應用程式。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_24
+msgid "Location & Activity"
+msgstr "地點及活動"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Log internal reviews or feedback for future events to help evaluate vendor "
+"or venue performance, in the chatter of the corresponding contact via the "
+"\"Log notes\" button."
+msgstr "使用「記錄備註」按鈕，在聯絡人的聊天中記錄內部評價或意見，幫助評估供應商或場"
+"地的表現，供未來舉辦活動時參考。"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_18
+msgid "Logistic"
+msgstr "物流"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_32
+msgid "Logistics & Management"
+msgstr "物流及管理"
+
+#. module: event_management
+#: model:hr.job,name:event_management.hr_job_2
+msgid "Logistics Coordinator"
+msgstr "物流協調員"
+
+#. module: event_management
+#: model:crm.stage,name:event_management.crm_stage_5
+msgid "Lost"
+msgstr "丟失"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_19
+msgid "Lucas Vermeer"
+msgstr "Lucas Vermeer"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_36_product_template
+msgid "Lunch with local, seasonal and vegetarian ingredients"
+msgstr "午餐，採用當地時令食材，並有素食材料"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Manage deadlines, assignees, notes, subtasks, and more for each task."
+msgstr "管理每項任務的截止日期、負責人、備註、子任務等。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Manage logistics &amp; rentals"
+msgstr "管理物流及租賃"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Manage logistics and equipment rentals smoothly with <strong>Rental</strong>"
+" and <strong>Inventory</strong>, ensuring item availability."
+msgstr "運用<strong>租賃</strong>及<strong>庫存</strong>應用程式，流暢管理物流及設備"
+"租賃，確保各項物品的可用性。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Manage purchases and supplier orders"
+msgstr "管理採購及供應商訂單"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Manage recruitment and employee planning"
+msgstr "管理招聘及員工規劃"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Manage your accounting easier than ever with a completely integrated environment thanks to our\n"
+"            <strong>\n"
+"                <font style=\"color: rgb(113, 75, 103);\">Accounting App</font><font class=\"text-o-color-2\"><span style=\"font-weight: normal;\">.</span></font>\n"
+"            </strong>"
+msgstr ""
+"享用完全整合的軟件環境，會計管理變得前所未有的輕鬆：使用\n"
+"            <strong>\n"
+"                <font style=\"color: rgb(113, 75, 103);\">會計應用程式</"
+"font><font class=\"text-o-color-2\"><span style=\"font-weight: normal;\""
+">。</span></font>\n"
+"            </strong>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Manage your agenda with the calendar app"
+msgstr "使用日曆應用程式，管理工作日程表"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Manage your business opportunities"
+msgstr "管理你的生意機會"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Master demos of our software"
+msgstr "我們軟體的主演示"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_17
+msgid "Mehdi Choukri"
+msgstr "Mehdi Choukri"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_19
+msgid "Music"
+msgstr "音樂"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Music &amp; DJ sets"
+msgstr "音樂及 DJ 打碟"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Must Have"
+msgstr "建議學/經歷"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_33_product_template
+msgid "Nature Park / Forest Site"
+msgstr "自然公園 / 森林場地"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Navigate to <strong>Settings &gt; Calendar &gt; Sync External "
+"Calendar</strong>."
+msgstr "前往<strong>設定 &gt; 日曆 &gt; 同步外部日曆</strong>。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Negotiate and contract"
+msgstr "談判和簽約"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Next"
+msgstr "下一頁"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Nice to have"
+msgstr "擇優條件"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "No dumb managers, no stupid tools to use, no rigid working hours"
+msgstr "沒有愚蠢的管理者，沒有愚蠢的工具，沒有嚴格的工作時間"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid ""
+"No waste of time in enterprise processes, real responsibilities and autonomy"
+msgstr "無謂在企業流程上浪費時間，肩負真正責任及自主權"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Odoo is entirely integrated into an App. Download it to turn your phone to "
+"manage your entire business in it."
+msgstr "Odoo "
+"系統已完全整合至這個應用程式中。下載使用，可將你的手機變成管理整個業務的工具"
+"。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Of course, this is just an overview of the features included in this "
+"package. Feel free to add new apps, delete/modify demo data, and test "
+"everything around!"
+msgstr "當然，這只是此軟體套裝所涵蓋功能的概述。你可隨意加入新的應用程式、刪除或修改"
+"模擬資料，並在不同介面盡情測試！"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Once the quotation is confirmed, a templated project with predefined tasks "
+"for that event will be automatically created."
+msgstr "報價獲確認時，系統會根據範本，自動建立一個專案項目，專案內已有為該活動預先定"
+"義的任務。"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_25_product_template
+msgid "Open bar (wine, beer, soft drinks)"
+msgstr "免費酒吧（葡萄酒、啤酒、汽水）"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Open the <strong>Calendar app</strong>."
+msgstr "開啟<strong>日曆應用程式</strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Open the <strong>Contact</strong> app:"
+msgstr "開啟<strong>聯絡人</strong>應用程式："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Open the <strong>Pivot view</strong> and <strong>group by Product</strong>."
+msgstr "開啟<strong>樞紐分析表檢視畫面</strong>，然後<strong>按產品分組</strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Open the <strong>Project </strong>via the button at the top of the "
+"quotation:"
+msgstr "利用報價單頂部的按鈕，開啟<strong>專案</strong>："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Organize event management into projects"
+msgstr "將活動管理工作整理成不同專案"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Organize your contacts database"
+msgstr "整理你的聯絡人資料庫"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Organize your network of venues, suppliers, and partners with detailed "
+"profiles in <strong>Contacts</strong>."
+msgstr "在<strong>聯絡人</strong>應用程式，利用記載各項詳細資料的個人檔案，整理你的場"
+"地負責人、服務供應商、合作夥伴等網絡。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Our Product"
+msgstr "我們的產品/服務"
+
+#. module: event_management
+#: model:crm.tag,name:event_management.crm_tag_5
+msgid "Outdoor"
+msgstr "戶外"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Outlook Integration"
+msgstr "Outlook 整合"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "Particular"
+msgstr "詳情"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Passion for software products"
+msgstr "對軟體產品的熱情"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid ""
+"Perfect for those who just want to drop by, enjoy the vibe, and grab a "
+"drink."
+msgstr "適合只想順道一來，享受氣氛和喝一杯的人。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Perfect written English"
+msgstr "英語書寫能力流暢"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Perks"
+msgstr "薪酬津貼"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_33_product_template
+msgid "Permit &amp; base setup"
+msgstr "許可證及基地設置"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_40
+msgid "Person"
+msgstr "人"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Personal Evolution"
+msgstr "個人發展"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_17
+msgid "Photographer"
+msgstr "攝影師"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_47
+msgid "Photography & Media"
+msgstr "攝影及媒體"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Plan activities like a discovery call, task to check venue availability, or "
+"meeting."
+msgstr "規劃各種工作活動，例如服務介紹通話、會議、檢查場地空檔的任務等。"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_27_product_template
+msgid "Planning, coordination, on-site lead"
+msgstr "規劃、協調、現場主導"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Play any sport with colleagues, <br>the bill is covered."
+msgstr "和同事一起進行任何運動，<br>由公司埋單。"
+
+#. module: event_management
+#: model_terms:event.event,ticket_instructions:event_management.event_event_1
+msgid ""
+"Please present your digital ticket at the welcome desk to receive your "
+"access items."
+msgstr "請在接待處出示電子入場券，以領取入場物品。"
+
+#. module: event_management
+#: model:event.event.ticket,name:event_management.event_event_ticket_2
+msgid "Premium Entry"
+msgstr "貴賓入場券"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Previous"
+msgstr "上一頁"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_18_product_template
+#: model_terms:product.template,description:event_management.product_product_19_product_template
+msgid "Private indoor venue with festive decor"
+msgstr "私人室內場地，裝飾充滿節日氣氛"
+
+#. module: event_management
+#: model:crm.tag,name:event_management.crm_tag_6
+msgid "Public"
+msgstr "公開"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Publish them on the website."
+msgstr "將它們發佈至網站上。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Qualify the customer needs"
+msgstr "聆聽並確定客戶需求"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid ""
+"Ready to unwind after work? Join us for a special <strong>summer afterwork "
+"event</strong> in the heart of the city! This is your chance to connect with"
+" professionals, creatives, and friends in a chill and festive atmosphere. 🎶"
+msgstr ""
+"下班後想放鬆一下？參加我們在市中心特別舉辦的<strong>夏日休閒活動</strong>吧！"
+"在輕鬆愉快的氛圍中，與專業人士、創作人及朋友交流，是擴闊社交圈子的絕佳機會。 "
+"🎶"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Real responsibilities and challenges in a fast evolving company"
+msgstr "在一家快速發展的公司中的真正責任和挑戰"
+
+#. module: event_management
+#: model:hr.job,name:event_management.hr_job_4
+msgid "Reception Manager"
+msgstr "接待經理"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Refer to the following guides for detailed steps:"
+msgstr "詳細步驟請參考以下指引："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Remove the <strong>\"Confirmed Orders\"</strong> filter to see <strong>all "
+"pending and confirmed bookings</strong>."
+msgstr "移除「<strong>已確認訂單</strong>」篩選器，以查看<strong>所有待處理及已確認的"
+"預訂</strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Request quotes, compare prices, and manage supplier orders efficiently."
+msgstr "索取報價、比較價錢，高效率管理供應商訂單。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Responsibilities"
+msgstr "工作內容"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Review stock levels and locations (e.g., “Room 2 – Shelf 3”) to know where "
+"items are stored."
+msgstr "查看庫存水平及所在位置（例如：2 號房、3 號貨架等），以了解物品存放的位置。"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_1
+msgid "Rooftop bar and chill zones"
+msgstr "天台酒吧及休閒區"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_44
+msgid "Round"
+msgstr "圓"
+
+#. module: event_management
+#: model:documents.document,name:event_management.documents_document_22
+#: model:project.project,name:event_management.project_project_5
+msgid "S00001 - Event Management Template"
+msgstr "S00001 - 活動管理範本"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_35_product_template
+msgid "Safety guides and coordination"
+msgstr "安全指導及協調"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Save a list of practical info, such as parking details, seating capacity, or"
+" available outdoor space, in the Knowledge app’s clipboard."
+msgstr "在知識庫應用程式的剪貼簿中，儲存一份實用資訊列表，例如泊車詳情、座位數量、可"
+"用的室外空間等。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Schedule a demo"
+msgstr "預約示範"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Schedule client meetings, vendor calls, deadlines, or event reminders by clicking on an empty time slot.<br/>\n"
+"                Example: “Set up tent for TechCorp team building in Namur.”"
+msgstr ""
+"按一下空白的時段，即可安排客戶會議、供應商通話，或設定工作期限、活動提醒等。<"
+"br/>\n"
+"                例如：「在長洲為 TechCorp 團隊建設活動搭建帳篷」。"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_20_product_template
+msgid "Seasonal check-in, greeting staff"
+msgstr "經驗豐富的接待及登記入場職員"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_22
+msgid "Security"
+msgstr "安全"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Send attractive proposals and service offers using <strong>Sales</strong>."
+msgstr "使用<strong>銷售應用程式</strong>，發送美觀吸引的提案及服務優惠。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Send clear, detailed offers that reflect agreed services, supplier "
+"availability, and timing."
+msgstr "發送清晰、詳盡的報價資料，交代已同意提供的服務、供應商可用性及時間表。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Send the invoice directly to the client from Odoo."
+msgstr "在 Odoo 直接將發票傳送給客戶。"
+
+#. module: event_management
+#: model:hr.job,name:event_management.hr_job_1
+#: model:planning.role,name:event_management.planning_role_1
+msgid "Senior Event Manager"
+msgstr "資深活動經理"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_28_product_template
+msgid "Servers, setup crew"
+msgstr "服務員、設置人員"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_38
+msgid "Service"
+msgstr "服務"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_12_product_template
+msgid "Service Staff"
+msgstr "服務人員"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_39
+msgid "Set"
+msgstr "設定"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Set up and manage event registrations, tickets, and attendee lists using the"
+" <strong>Events</strong> app"
+msgstr "使用<strong>活動應用程式</strong>，設置及管理活動報名、門票及參加者名單"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_21_product_template
+msgid "Shuttle from Event to Employee's home"
+msgstr "活動場地至員工住所接駁車"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Sport Activity"
+msgstr "公司活動"
+
+#. module: event_management
+#: model:uom.uom,name:event_management.uom_uom_41
+msgid "Staff"
+msgstr "職員"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_14
+msgid "Staff & Management"
+msgstr "員工及管理"
+
+#. module: event_management
+#: model:event.event.ticket,name:event_management.event_event_ticket_1
+msgid "Standard Entry"
+msgstr "標準入場券"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Stay organized by tracking all meetings, deadlines, reminders, and internal "
+"tasks using the Calendar app."
+msgstr "使用日曆應用程式，追蹤所有會議、截止期限、提醒、內部任務等，保持工作井井有條"
+"。"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Strong analytical skills"
+msgstr "高分析能力"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Structure each event with tasks, stages, deadlines, files, and "
+"responsibilities after a quotation is confirmed."
+msgstr "報價獲確認後，為每項活動建立任務、階段、截止期限、檔案及文件、員工職責等。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "Submit"
+msgstr "提交"
+
+#. module: event_management
+#: model:event.event,name:event_management.event_event_1
+msgid "Summer Afterwork"
+msgstr "夏日休閒"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_28_product_template
+msgid "Support Staff"
+msgstr "支援人員"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "Swag bag &amp; lunch (with Full Experience ticket)"
+msgstr "禮品福袋及午餐（連「完全體驗」門票）"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Take detailed notes on each contact, including their price ranges and any "
+"other important info to remember."
+msgstr "為每位聯絡人作詳細記錄，包括他們可接受的價格範圍，以及任何其他需要記下的重要"
+"資料。"
+
+#. module: event_management
+#: model:event.tag.category,name:event_management.event_tag_category_1
+msgid "Target"
+msgstr "目標"
+
+#. module: event_management
+#: model:project.project,label_tasks:event_management.project_project_3
+#: model:project.project,label_tasks:event_management.project_project_5
+msgid "Tasks"
+msgstr "任務"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_21_product_template
+msgid "Taxi Service"
+msgstr "計程車服務"
+
+#. module: event_management
+#: model:crm.tag,name:event_management.crm_tag_3
+msgid "Team Building"
+msgstr "團隊建設"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Technical Expertise"
+msgstr "技術專長"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_15
+msgid "Technical Free: NO"
+msgstr "免費技術支援：無"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_16
+msgid "Technical Free: YES"
+msgstr "免費技術支援：有"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_25
+msgid "Technical Rental"
+msgstr "技術租賃"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"Tell us about your vision and get a personalized quote tailored to your "
+"needs.&amp;nbsp;"
+msgstr "告訴我們你的構想，獲取根據你的需要而度身設計的個人化報價。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid ""
+"Tell us about your vision and get a personalized quote tailored to your "
+"needs.&amp;nbsp;<br/><br/>"
+msgstr "告訴我們你的構想，獲取根據你的需要而度身設計的個人化報價。<br/><br/>"
+
+#. module: event_management
+#: model:project.project.stage,name:event_management.project_project_stage_5
+msgid "Template"
+msgstr "範本文字"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "Themed workshops (choose your track!)"
+msgstr "各式主題工作坊（你可隨意選擇活動）"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"This ensures that appointments made outside of Odoo automatically appear in "
+"the Odoo calendar."
+msgstr "這可確保在 Odoo 以外進行的預約，會自動在 Odoo 日曆中出現。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"This helps you assess if the tent has already paid for itself and whether "
+"it’s worth purchasing another one."
+msgstr "這可幫助你評估帳篷是否已經收回成本，以及是否值得再購買多一個。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"This helps you spot <strong>conflicts</strong> if multiple clients request "
+"the same item for overlapping times."
+msgstr "若有多名客戶在重疊的時間要求同一項服務或物品，這可幫助你發現潛在<strong>衝突<"
+"/strong>。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"This suite of applications is designed specifically for businesses in the events industry; whether you're organizing corporate retreats, outdoor team-buildings, workshops &amp; seminars or sports challenges. Odoo brings together everything\n"
+"        you need to manage your business in one place: from receiving client requests and sending attractive quotations, to scheduling staff, handling logistics, and invoicing clients."
+msgstr ""
+"這套應用程式專為活動籌辦行業的公司設計，無論你需要舉辦企業休閒活動、戶外的團"
+"隊建立活動、工作坊及研討會，或是體能挑戰，都能夠輕鬆處理。Odoo "
+"將你管理業務所需的一切功能，\n"
+"        "
+"整合及集中在同一平台：從接收客戶請求、發送吸引人的報價單，以至安排員工的工作"
+"時間表、處理物流、向客戶開立發票等，全部都可處理。"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid "Thought-provoking talks &amp; panels"
+msgstr "激發新意念的演講及小組討論"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "Thursdays, in Summer"
+msgstr "夏季，星期四舉行"
+
+#. module: event_management
+#: model:project.task.type,name:event_management.project_task_type_20
+msgid "To Do"
+msgstr "待辦事項"
+
+#. module: event_management
+#: model:website.menu,name:event_management.website_menu_4
+msgid "Top Menu for Website 1"
+msgstr "網站頂層選單 1"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Trainings"
+msgstr "培訓"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid ""
+"Transform your vision into unforgettable experiences with expertly crafted "
+"event management services tailored to your unique needs and preferences."
+msgstr "享用我們的專業活動管理服務，根據你的獨特需要及喜好而度身設計，協助你實現構想"
+"，創造難忘體驗。"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_37_product_template
+msgid "Transport"
+msgstr "物流"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Turn confirmed bookings into structured event plans with "
+"<strong>Project.</strong>"
+msgstr "使用<strong>專案管理</strong>應用程式，將確認的預訂轉化為結構清晰的活動計劃。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "Unveil Our Unique Event Concepts"
+msgstr "發現我們的獨特活動理念"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use <strong>Planning</strong> to assign staff for each event and publish new"
+" job offers through <strong>Recruitment</strong>."
+msgstr ""
+"使用<strong>工作規劃</strong>應用程式，為每項活動分配適當的工作人員，並利用<s"
+"trong>招聘</strong>應用程式，發佈新的工作機會。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use <strong>Purchase Agreements</strong> to set fixed prices and terms with "
+"suppliers for regular items like chairs or lighting kits. This makes "
+"ordering faster and easier."
+msgstr ""
+"使用<strong>採購協議</strong>，為椅子及照明套件等經常使用的物品，與供應商制定"
+"固定的價格及條款。這樣可使訂購工作更快速、更輕鬆。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Use <strong>Rental</strong> to:"
+msgstr "使用<strong>租賃</strong>應用程式："
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use <strong>sub-locations</strong> like Room 1/ Shelf A to show exactly "
+"where items are stored in the warehouse."
+msgstr "你可使用「1 號房/貨架 "
+"A」之類的<strong>子位置</strong>，準確顯示物品在倉庫中的存放位置。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use <strong>tags</strong> to organize your contact database efficiently "
+"(e.g., Catering, Venue, Photographer)."
+msgstr "你可使用<strong>標籤</strong>（例如：餐飲、場地、攝影師等），高效率整理聯絡人"
+"資料庫。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use a <strong>Quotation Template</strong> (e.g., \"Outdoor Team Building\") "
+"to save time."
+msgstr "使用<strong>報價範本</strong>（例如：戶外團隊建立），以節省時間。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use the <strong><font style=\"color: rgb(113, 75, 103);\">Social Media "
+"app</font></strong> to manage and schedule social media posts related to "
+"your events if it's requested by the clients."
+msgstr ""
+"如果客戶要求，可使用<strong><font style=\"color: rgb(113, 75, 103);\""
+">社交媒體應用程式</font></strong>，管理及排定與活動相關的社交媒體帖文。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Use the chatter to communicate and keep track of updates."
+msgstr "使用聊天視窗與客戶交流，並追蹤各項資料更新。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Use the search bar or filters to check availability of items like tents, "
+"chairs, tables, lighting, and decorations."
+msgstr "使用搜尋列或篩選器，檢查帳篷、椅子、桌子、燈光照明、裝飾品等物品的可用性。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Using down payments for Event Booking:"
+msgstr "以訂金預訂活動："
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "Valid work permit for Belgium"
+msgstr "比利時的有效工作簽證"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Validate the rental to lock in the reservation and prevent double-booking."
+msgstr "驗證租賃，以鎖定此項預訂，並防止重複預訂。"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_24_product_template
+msgid "Vegetarian &amp; local festive menu"
+msgstr "素食及當地節慶菜式"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_36_product_template
+msgid "Veggie Food Truck"
+msgstr "素食美食車"
+
+#. module: event_management
+#: model:res.partner.category,name:event_management.res_partner_category_13
+msgid "Venue"
+msgstr "場地地點"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_1
+msgid "Venue & Logistics"
+msgstr "場地及物流"
+
+#. module: event_management
+#: model:sale.order.template.line,name:event_management.sale_order_template_line_38
+msgid "Venue & Setup"
+msgstr "場地及佈置"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_19_product_template
+msgid "Venue Rental"
+msgstr "場地租用"
+
+#. module: event_management
+#: model:product.template,description_picking:event_management.product_product_5_product_template
+msgid "WH/Room 1/Shelf A"
+msgstr "倉庫/1 號房/貨架 A"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Want to create an attractive quotation? Watch the “Outstanding Quotations” "
+"to help you building nice quotation to make your offer even more "
+"attractive<br/>"
+msgstr "想建立一份有吸引力的報價單？看看「出色報價單」，幫助你製作精美、優質的報價單"
+"，讓你的報價更具吸引力。<br/>"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"Want to handle ticket sales at the entrance? Install the <strong><font "
+"class=\"text-o-color-1\">Point of Sale</font></strong> app, add your tickets"
+" to it, and you're ready to go\""
+msgstr ""
+"想在入口處銷售門票？只需安裝 <strong><font class=\"text-o-color-1\">POS "
+"銷售點管理</font></strong>應用程式，加入門票資料，隨即可以開始售票！"
+
+#. module: event_management
+#: model:product.template,name:event_management.product_product_32_product_template
+msgid "Waste Management"
+msgstr "垃圾及廢棄物管理"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid ""
+"We are a team of passionate people whose goal is to improve everyone's life through disruptive products.\n"
+"                                We build great products to solve your business problems."
+msgstr ""
+"我們是一群充滿激情的人，他們的目標是通過顛覆性的產品改善每個人的生活。\n"
+"                                我們打造出色的產品來解決您的業務問題。"
+
+#. module: event_management
+#: model:planning.role,name:event_management.planning_role_5
+msgid "Welcome Team"
+msgstr "歡迎團隊"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Welcome to the <strong>Odoo Event Management</strong> package!"
+msgstr "歡迎使用 <strong>Odoo 活動管理</strong>套裝！"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "What We Offer"
+msgstr "福利制度"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "What is your estimated budget?"
+msgstr "預算是多少？"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.contactus
+msgid "What kind of event are you planning?"
+msgstr "想舉辦甚麼類型的活動？"
+
+#. module: event_management
+#: model_terms:hr.job,website_description:event_management.hr_job_1
+#: model_terms:hr.job,website_description:event_management.hr_job_2
+#: model_terms:hr.job,website_description:event_management.hr_job_3
+#: model_terms:hr.job,website_description:event_management.hr_job_4
+#: model_terms:hr.job,website_description:event_management.hr_job_5
+msgid "What's great in the job?"
+msgstr "這份工作的優點?"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"When generating an invoice from the quotation, you can request a "
+"<strong>down payment</strong>, either as a fixed amount or a percentage of "
+"the total (e.g., €1000 upfront to secure the venue and catering services)."
+msgstr ""
+"根據報價單產生發票時，你可要求支付<strong>首期付款</strong>或訂金，可以是固定"
+"金額，也可以是總額的某個百分比。例如：要求預先支付 "
+"€1,000，以確認預訂場地及餐飲服務。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"When submitted, the form generates a new opportunity in the "
+"<strong>CRM</strong> module."
+msgstr "提交後，表單會在<strong>客戶關係</strong>模組中，產生一個新的銷售機會。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"When you choose the best quote, Odoo cancels the other quotes automatically."
+msgstr "你選擇了最佳報價後，Odoo 會自動取消其他報價。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr "想與我們討論如何設定你的 Odoo 配置，甚至想探索更多？"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You can access every installed App in your Odoo database on your main "
+"dashboard."
+msgstr "你可在主要 Dashboard 上，存取 Odoo 資料庫內所有已安裝的應用程式。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You can add a <strong>warnings</strong> for your vendors to remind your team"
+" of important constraints. For example, “Vendor requires 2 weeks’ notice for"
+" large orders” helps ensure timely planning and smooth deliveries."
+msgstr ""
+"你可為供應商加入<strong>警告</strong>，提醒你的團隊須要注意的重要限制。例如："
+"「供應商接受大額訂單，需要最少兩星期通知」，這有助確保規劃工作及時，以及順利"
+"交付。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You can also include <strong>Terms and Conditions</strong> on your quotation"
+" based on your company’s policies to clearly communicate rules and protect "
+"your business."
+msgstr "你還可根據公司的政策，在報價單加入<strong>條款及條件細則</strong>，以清楚交代"
+"服務規則，保護你的業務。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You can easily access these documents through a button that can be added "
+"directly to your project interface."
+msgstr "你可透過一個能夠直接加入至專案介面的按鈕，輕鬆存取這些文件。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You can use <strong>Security Time</strong> to add extra hours before or "
+"after a rental. For example, if you need time to clean a tent before renting"
+" it again. Just set it in the <strong>\"Rental\"</strong> tab for each "
+"product."
+msgstr ""
+"你可使用「<strong>安全時間</strong>」，在租賃前或租賃完成後，加入額外的時間。"
+"使用例子：帳篷再出租之前，需要預留時間清潔。只需在每項產品的「<strong>租賃</s"
+"trong>」分頁中設定即可。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You completed that demo use case! There are millions of other ways to adapt "
+"your Odoo setup to fit your business needs."
+msgstr "你已完成示範例子的導覽！除此之外，還有很多其他方法可以調整 Odoo "
+"的設定，以滿足你業務的特別需要。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You didn't import demo data? You can still do it. Go to Apps &gt; Industries"
+" &gt; Upgrade your Event Management package and check the related box."
+msgstr "還未匯入模擬數據？現在仍可執行此操作。請前往應用程式 &gt; 行業 &gt; "
+"升級你的「活動管理」套裝，然後勾選相關方格。"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You should be able to execute the following flows to have an overview of "
+"various flows you can quickly execute with this package using Odoo."
+msgstr "你應該能夠執行以下流程，概覽你在 Odoo 內可使用此套裝去快速執行的各種流程。"
+
+#. module: event_management
+#: model_terms:event.event,description:event_management.event_event_2
+msgid ""
+"You'll experience inspiring <strong>keynotes</strong>, choose from hands-on "
+"<strong>workshops</strong>, and attend interactive <strong>panel "
+"discussions</strong> on cutting-edge topics — from AI and circular economy "
+"to digital transformation and product design. 💡"
+msgstr ""
+"你將可聆聽鼓舞人心的<strong>主題演講</strong>，選擇不同的<strong>實踐工作坊</"
+"strong>參加，以及參與互動式<strong>小組討論</strong>，主題環繞尖端科技，包括 "
+"AI 人工智能、循環經濟，以至數碼轉型、產品設計等。 💡"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid ""
+"You’ll see how often each tent has been rented, the total revenue generated "
+"(based on the sales price), and compare it with the product’s cost."
+msgstr "你將可看到每個帳篷的租出頻率、已產生的總收入（基於銷售價格計算），並可與產品"
+"成本比較。"
+
+#. module: event_management
+#: model_terms:product.template,description:event_management.product_product_34_product_template
+msgid "Zip-line, obstacle course, orientation"
+msgstr "吊索滑行、障礙賽、野外定向"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "academy"
+msgstr "學院"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "and"
+msgstr "及"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "documentation"
+msgstr "系統使用說明"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "https://www.youtube.com/watch?v=N4zw-2t6spk"
+msgstr "https://www.youtube.com/watch?v=N4zw-2t6spk"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "if you need help!"
+msgstr "以尋求協助！"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.ir_ui_view_3936
+msgid "people laughing and talking outside during daytime"
+msgstr "白天，人們在戶外談笑"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.homepage
+msgid "person performing heart hand gesture"
+msgstr "做出愛心手勢的人"
+
+#. module: event_management
+#: model_terms:ir.ui.view,arch_db:event_management.welcome_article_body
+msgid "request a demo"
+msgstr "預約功能演示"
+
+#. module: event_management
+#: model:crm.tag,name:event_management.crm_tag_2
+msgid "summer"
+msgstr "夏季"
+
+#. module: event_management
+#: model:crm.tag,name:event_management.crm_tag_1
+msgid "wedding"
+msgstr "婚禮"

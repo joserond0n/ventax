@@ -1,0 +1,1880 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * coworking
+#
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-08 12:46+0000\n"
+"PO-Revision-Date: 2025-09-17 03:01+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-19/coworking/"
+"ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "&amp;nbsp;<br/>"
+msgstr "&amp;nbsp;<br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"&amp;nbsp;Are you interested by becoming a Coworking member or having you "
+"business address here?"
+msgstr ""
+"&amp;nbsp;هل أنت مهتم بالانضمام إلى عضوية \"Coworking\" أو الحصول على عنوان "
+"عمل هنا؟"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"&amp;nbsp;Reserve a shared desk for the entire day at 45 EUR and enjoy a "
+"productive workspace tailored to your needs. Whether you’re diving into deep"
+" work or connecting with fellow professionals, our vibrant community have "
+"you covered."
+msgstr ""
+"احجز مكتبًا مشتركًا ليوم كامل مقابل 45 يورو واستمتع بمساحة عمل منتجة مصممة خصيصً"
+"ا لتلبية احتياجاتك. سواء كنت منغمسًا في العمل أو تتواصل مع زملائك المهنيين، "
+"فإن مجتمعنا النابض بالحياة يوفر لك كل ما تحتاجه."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3303
+msgid "+1 555-555-5556"
+msgstr "+1 555-555-5556"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ", and feel free to"
+msgstr "، ويمكنك"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "1. In Website → Pages, edit the page."
+msgstr "1. في الموقع الإلكتروني ← الصفحات، قم بتحرير الصفحة."
+
+#. module: coworking
+#: model:product.template,name:coworking.product_product_10_product_template
+msgid "10 Day Pass Card"
+msgstr "تذكرة دخول لمدة 10 أيام"
+
+#. module: coworking
+#: model:loyalty.program,name:coworking.loyalty_program_2
+msgid "10 Days Pass"
+msgstr "تذكرة دخول لمدة 10 أيام"
+
+#. module: coworking
+#: model_terms:product.template,description:coworking.product_product_10_product_template
+#: model_terms:product.template,description:coworking.product_product_13_product_template
+msgid "10 separate days at the Coworking to be used within the started year."
+msgstr "10 أيام منفصلة في مساحة العمل المشتركة لاستخدامها خلال السنة الجارية."
+
+#. module: coworking
+#: model:loyalty.reward,description:coworking.loyalty_reward_2
+#: model:product.template,name:coworking.product_product_8_product_template
+msgid "100% on One Day Pass"
+msgstr "خصم 100٪ على تذكرة اليوم الواحد"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"2. Under <strong>Visibility</strong>, set “Visible for” to a specific group "
+"(e.g., Members)."
+msgstr ""
+"2. تحت قسم <strong>الظهور</strong>، قم بتعيين ”الظهور لـ“ إلى مجموعة محددة ("
+"على سبيل المثال، الأعضاء)."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3303
+msgid ""
+"250 Executive Park Blvd, Suite 3400 • San Francisco CA 94134 • United States"
+msgstr ""
+"250 Executive Park Blvd, Suite 3400 • سان فرانسيسكو CA 94134 • الولايات "
+"المتحدة الأمريكية"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"<a class=\"btn btn-primary btn-lg o_translate_inline\" href=\"/contactus\">\n"
+"                          <strong>Contact Us</strong>\n"
+"                        </a>"
+msgstr ""
+"<a class=\"btn btn-primary btn-lg o_translate_inline\" href=\"/contactus\">\n"
+"                          <strong>تواصل معنا</strong>\n"
+"                        </a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<a class=\"o_translate_inline btn btn-primary\" t-att-href=\"request.env.ref('coworking.product_product_11').website_url\">\n"
+"                        <span style=\"font-family: Verdana, sans-serif;\">\n"
+"                          <strong>BUY</strong>\n"
+"                        </span>\n"
+"                      </a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-primary\" t-att-href="
+"\"request.env.ref('coworking.product_product_11').website_url\">\n"
+"                        <span style=\"font-family: Verdana, sans-serif;\">\n"
+"                          <strong>شراء</strong>\n"
+"                        </span>\n"
+"                      </a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "<a href=\"#\" class=\"btn btn-secondary o_translate_inline\">Discover more</a>"
+msgstr ""
+"<a href=\"#\" class=\"btn btn-secondary o_translate_inline\">اكتشف المزيد</a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<a href=\"/become-a-member\" class=\"o_translate_inline btn btn-primary\">\n"
+"                        <span style=\"font-family: Verdana, sans-serif;\">\n"
+"                          <strong>CONTACT US</strong>\n"
+"                        </span>\n"
+"                      </a>"
+msgstr ""
+"<a href=\"/become-a-member\" class=\"o_translate_inline btn btn-primary\">\n"
+"                        <span style=\"font-family: Verdana, sans-serif;\">\n"
+"                          <strong>تواصل معنا</strong>\n"
+"                        </span>\n"
+"                      </a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<a href=\"/become-a-member\" class=\"o_translate_inline btn btn-"
+"primary\"><span style=\"font-family: Verdana, sans-serif;\"><strong>CONTACT "
+"US</strong></span></a>&amp;nbsp;"
+msgstr ""
+"<a href=\"/become-a-member\" class=\"o_translate_inline btn btn-primary\""
+"><span style=\"font-family: Verdana, sans-serif;\"><strong>تواصل "
+"معنا</strong></span></a>&amp;nbsp;"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"<a href=\"/contactus\" class=\"btn btn-primary o_translate_inline\">\n"
+"                            <strong>Contact us</strong>\n"
+"                          </a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"btn btn-primary o_translate_inline\">\n"
+"                            <strong>تواصل معنا</strong>\n"
+"                          </a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"<a t-att-href=\"'/appointment/%s' % request.env.ref('coworking.appointment_type_1').id\" class=\"o_translate_inline btn btn-primary\">\n"
+"                            <strong>Book</strong>\n"
+"                          </a>"
+msgstr ""
+"<a t-att-href="
+"\"'/appointment/%s' % request.env.ref('coworking.appointment_type_1').id\" "
+"class=\"o_translate_inline btn btn-primary\">\n"
+"                            <strong>حجز</strong>\n"
+"                          </a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"<a t-att-href=\"'/appointment/%s' % "
+"request.env.ref('coworking.appointment_type_1').id\" "
+"class=\"o_translate_inline btn btn-secondary\">Book</a>"
+msgstr ""
+"<a t-att-href="
+"\"'/appointment/%s' % request.env.ref('coworking.appointment_type_1').id\" "
+"class=\"o_translate_inline btn btn-secondary\">احجز</a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<a t-att-href=\"'/appointment/%s' % "
+"request.env.ref('coworking.appointment_type_2').id\" "
+"class=\"o_translate_inline btn btn-secondary\">Book a free tour</a>"
+msgstr ""
+"<a t-att-href="
+"\"'/appointment/%s' % request.env.ref('coworking.appointment_type_2').id\" "
+"class=\"o_translate_inline btn btn-secondary\">قم بحجز جولة سياحية مجانية</a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<a t-att-href=\"request.env.ref('coworking.product_product_10').website_url\" class=\"o_translate_inline btn btn-primary\">\n"
+"                        <span style=\"font-family: Verdana, sans-serif;\">\n"
+"                          <strong>BUY</strong>\n"
+"                        </span>\n"
+"                      </a>"
+msgstr ""
+"<a t-att-href=\"request.env.ref('coworking.product_product_10').website_url\""
+" class=\"o_translate_inline btn btn-primary\">\n"
+"                        <span style=\"font-family: Verdana, sans-serif;\">\n"
+"                          <strong>شراء</strong>\n"
+"                        </span>\n"
+"                      </a>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+"                        <span>info@yourcompany.example.com</span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+"                        <span>info@yourcompany.example.com</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>\n"
+"                          <span style=\"font-family: Verdana, sans-serif;\">&amp;nbsp; Meeting rooms&amp;nbsp;</span>"
+msgstr ""
+"<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>\n"
+"                          <span style=\"font-family: Verdana, sans-serif;\""
+">&amp;nbsp; غرف الاجتماعات&amp;nbsp;</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>\n"
+"                          <span style=\"font-family: Verdana, sans-serif;\">&amp;nbsp; Quiet working spaces</span>"
+msgstr ""
+"<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>\n"
+"                          <span style=\"font-family: Verdana, sans-serif;\""
+">&amp;nbsp; مساحات عمل هادئة</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>\n"
+"                          <span style=\"font-family: Verdana, sans-serif;\">&amp;nbsp; Wifi &amp;amp; quick support</span>"
+msgstr ""
+"<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>\n"
+"                          <span style=\"font-family: Verdana, sans-serif;\""
+">&amp;nbsp; الدعم السريع&amp;amp; فيما يخص الـ Wifi</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+msgstr ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+"Avenue</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+msgstr ""
+"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Info\">💡</i>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">🚀</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Info\">🚀</i>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">🎉</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Success\">🎉</i>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Warning\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<select class=\"form-select s_website_form_input\" name=\"Which offer are you interested in?\" id=\"o5f78thi851m\" required=\"\">\n"
+"                                    <option id=\"o5f78thi851m0\" value=\"\" selected=\"selected\"/>\n"
+"                                    <option id=\"o5f78thi851m1\" value=\"o5f78thi851m0\">Members</option>\n"
+"                                    <option id=\"o5f78thi851m2\" value=\"o5f78thi851m1\">Business Address</option>\n"
+"                                  </select>"
+msgstr ""
+"<select class=\"form-select s_website_form_input\" name="
+"\"Which offer are you interested in?\" id=\"o5f78thi851m\" required=\"\">\n"
+"                                    <option id=\"o5f78thi851m0\" value=\""
+"\" selected=\"selected\"/>\n"
+"                                    <option id=\"o5f78thi851m1\" value="
+"\"o5f78thi851m0\">عضو/أعضاء</option>\n"
+"                                    <option id=\"o5f78thi851m2\" value="
+"\"o5f78thi851m1\">العنوان</option>\n"
+"                                  </select>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"display-3-fs text-o-color-1\">1</span>"
+msgstr "<span class=\"display-3-fs text-o-color-1\">1</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"display-3-fs text-o-color-1\">2</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"display-3-fs text-o-color-1\">3</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"display-3-fs text-o-color-1\">4</span>"
+msgstr "<span class=\"display-3-fs text-o-color-1\">4</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                        <font class=\"text-o-color-1\">Coworking spaces to rent</font>\n"
+"                      </span>\n"
+"                      <br/>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                        <font class=\"text-o-color-1\">مساحات عمل مشتركة "
+"للإيجار</font>\n"
+"                      </span>\n"
+"                      <br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"display-4-fs\">what we offer</span>"
+msgstr "<span class=\"display-4-fs\">ما نقدمه</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"h3-fs\">10 days pass card</span>"
+msgstr "<span class=\"h3-fs\">بطاقة دخول لمدة 10 أيام</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"h3-fs\">Business address</span>"
+msgstr "<span class=\"h3-fs\">عنوان العمل</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span class=\"h3-fs\">ONE DAY pasS</span>"
+msgstr "<span class=\"h3-fs\">تذكرة دخول ليوم واحد</span>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span class=\"h3-fs\">Unlimited&amp;nbsp;</span>\n"
+"                      <br/>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<span class=\"s_website_form_label_content\">Which offer are you interested in?</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Company</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Question</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span style=\"font-family: Verdana, sans-"
+"serif;\">400€&amp;nbsp;to&amp;nbsp;<span style=\"font-family: Verdana, sans-"
+"serif;\">be&amp;nbsp;productive +</span></span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span style=\"font-family: Verdana, sans-serif;\">45€&amp;nbsp;to be "
+"productive</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span style=\"font-family: Verdana, sans-serif;\">500 €<span style=\"font-"
+"family: Verdana, sans-serif;\">/month</span> to&amp;nbsp;<span style=\"font-"
+"family: Verdana, sans-serif;\">be productive ++</span></span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span style=\"font-family: Verdana, sans-serif;\">80€&amp;nbsp;per "
+"month&amp;nbsp;</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"<span style=\"font-family: Verdana, sans-serif;\">Become productive today. "
+"Join us in a place where working becomes a pleasure</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "<span style=\"font-family: Verdana, sans-serif;\">More info</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"<span style=\"font-size: 50px;\">Let&amp;nbsp;yourself&amp;nbsp;be "
+"inspired<br/><br/></span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "<span style=\"font-size: 70px;\">Community</span>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>10-Day Pass</strong> → product linked to a loyalty card (prepaid "
+"pack of 10 days)."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Appointment</font></strong>: Allow "
+"prospects to book a free tour, shared desk, or meeting room online."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">CRM &amp; Membership</font>: "
+"</strong>Track and manage coworking opportunities, follow-up, and convert "
+"them into active members."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Email Marketing</font></strong>: "
+"Share news, updates, and promotions with your members."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Events</font>: </strong>Organize "
+"networking sessions, workshops, and community-building activities."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Helpdesk</font>: </strong>Handle "
+"member requests and issues efficiently."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Planning</font>: </strong>Schedule "
+"reception desk coverage and other staff shifts."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Sales</font>: </strong>Generate and "
+"manage quotations for memberships, room bookings, and services."
+msgstr ""
+"<strong><font class=\"text-o-color-1\">المبيعات</font>: </strong>قم بإنشاء "
+"وإدارة عروض الأسعار للعضويات وحجوزات الغرف والخدمات."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Subscription</font>: "
+"</strong>Automate recurring memberships such as Business Address or "
+"Unlimited Monthly Access."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong><font class=\"text-o-color-1\">Website</font>: </strong>Promote "
+"coworking offers, showcase events, and provide member-exclusive tools and "
+"support forms."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Appointment Booking:</strong>"
+msgstr "<strong>حجز المواعيد:</strong>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Automate Quotations &amp; Invoicing</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Basics</strong><br/>"
+msgstr "<strong>الأساسيات</strong><br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "<strong>Book</strong>"
+msgstr "<strong>حجز</strong>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>Business Address</strong> → subscription product for a registered "
+"business address."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>Convert to Member:</strong> Once confirmed, create a quotation or "
+"start a subscription plan."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Create and Sell Your Coworking Offers</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid "<strong>Date:</strong> Friday, September 11th"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid "<strong>Date:</strong> Tuesday, September 22th"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid "<strong>Date:</strong> Wednesday, September 3th"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Do You Want to Go Further?</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>Event Creation:</strong> Organize networking nights, workshops, or "
+"skill-sharing sessions; publish them on your website and allow online "
+"registration."
+msgstr ""
+"<strong>إنشاء الفعاليات:</strong> قم بتنظيم أمسيات للتواصل، وورش عمل، أو "
+"جلسات لتبادل المهارات؛ وانشرها على موقعك الإلكتروني وأتح إمكانية التسجيل عبر "
+"الإنترنت."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>Follow-Up:</strong> Track the opportunity in the CRM pipeline, add "
+"notes, schedule calls or meetings."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Keep Your Website Engaging &amp; Member-Friendly</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid "<strong>Location:</strong> Kitchen &amp; Common Area"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid "<strong>Location:</strong> Lounge Area"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid "<strong>Location:</strong> Meeting Room B"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Manage and Track Membership Opportunities</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>Monthly Unlimited Membership</strong> → subscription-based product for unlimited monthly access.<br/>\n"
+"                        <br/>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Odoo for Coworking</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>One-Day Pass</strong> → simple service product for single-day "
+"coworking access."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Schedule Your Reception &amp; Support Staff</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Stay Connected with Your Community</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid "<strong>Time:</strong> 3:00 PM – 5:00 PM"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid "<strong>Time:</strong> 5:00 PM – 8:00 PM"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid "<strong>Time:</strong> 8:00 AM – 9:30 AM"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Use Case</strong>"
+msgstr "<strong>حالة استخدام</strong>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "<strong>Website Form:</strong>"
+msgstr "<strong>استمارة الموقع الإلكتروني:</strong>"
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+#: model_terms:event.event,description:coworking.event_event_2
+#: model_terms:event.event,description:coworking.event_event_3
+msgid "<strong>What to expect:</strong>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+#: model_terms:event.event,description:coworking.event_event_2
+#: model_terms:event.event,description:coworking.event_event_3
+msgid "<strong>Why join?</strong>"
+msgstr "<strong>لمَ عليك الانضمام؟</strong>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<strong>You didn't import demo data?</strong> You can still do it. Go to "
+"<strong>Apps &gt; Industries &gt; Upgrade your Coworking Package "
+"</strong>and check the related box."
+msgstr ""
+"<strong>لم تقم باستيراد بيانات العرض التوضيحي؟</strong> لا يزال بإمكانك "
+"القيام بذلك. انتقل إلى <strong>التطبيقات > قطاعات الأعمال > ترقية باقة العمل "
+"المشترك </strong>وحدد المربع ذي الصلة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"<u/>Set Pricelists: Create a pricelist for unlimited members, for example: <strong>100% discount on coworking days</strong>, <strong>20% off meeting rooms</strong>, and <strong>10% off event space rentals</strong>.<br/>\n"
+"                <br/>"
+msgstr ""
+"<u/>عيّن قوائم الأسعار: قم بإنشاء قائمة أسعار لعدد غير محدود من الأعضاء، على "
+"سبيل المثال: <strong>خصم 100٪ على أيام العمل المشترك</strong>، <strong>خصم "
+"20٪ على قاعات الاجتماعات</strong>، و<strong>خصم 10٪ على استئجار مساحات "
+"الفعاليات</strong>.<br/>\n"
+"                <br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "A dining room with a table and chairs and a large window"
+msgstr "غرفة طعام بها طاولة وكراسي ونافذة كبيرة"
+
+#. module: coworking
+#: model:event.event,name:coworking.event_event_1
+msgid "Afterwork September"
+msgstr "سبتمبر بعد العمل"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Alex, with his extensive background in coworking, helps us cultivate a "
+"thriving community. He is passionate about enhancing member experiences and "
+"driving innovation within our spaces."
+msgstr ""
+"أليكس، بخبرته الواسعة في مجال العمل الجماعي، يساعدنا على بناء مجتمع مزدهر. "
+"وهو شغوف بتحسين تجارب الأعضاء ودفع عجلة الابتكار داخل مساحاتنا."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Aline Turner"
+msgstr "Aline Turner"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Aline is passionate about fostering connections. She supports over 100 "
+"members and cultivates a vibrant community of entrepreneurs and freelancers."
+msgstr ""
+"ألين شغوفة بتعزيز العلاقات. وهي تدعم أكثر من 100 عضو وترعى مجتمعًا نابضًا "
+"بالحياة من رواد الأعمال وأصحاب الأعمال الحرة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Allow prospects to schedule a free tour or trial desk online."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Assign Membership Levels Automatically"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Automate Renewals: For recurring plans like <strong>Business Address</strong> or <strong>Monthly Unlimited Memberships</strong>, activate automatic renewal using the <strong>Subscriptions</strong> module.<br/>\n"
+"                <br/>"
+msgstr ""
+"فعّل خاصية التجديد التلقائي: بالنسبة للخطط المتكررة مثل <strong>عنوان العمل</"
+"strong> أو <strong>العضويات الشهرية غير المحدودة</strong>، قم بتفغيل خاصية "
+"التجديد التلقائي باستخدام تطبيق <strong>الاشتراكات</strong>.<br/>\n"
+"                <br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "BOOK A SHARED desk"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid "Become a member"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid ""
+"Begin your morning in a welcoming and energetic environment. Share your "
+"latest projects, challenges, and wins over a delicious breakfast. This event"
+" is perfect for making new connections, sparking fresh ideas, and giving "
+"your day a positive boost — all before 9:30 AM!"
+msgstr ""
+"ابدأ صباحك في بيئة ترحيبية وحيوية. شارك أحدث مشاريعك وتحدياتك وإنجازاتك "
+"أثناء تناول وجبة فطور لذيذة. هذا الحدث مثالي لتكوين علاقات جديدة وإثارة "
+"أفكار مبتكرة وإضفاء طاقة إيجابية على يومك — كل ذلك قبل الساعة 9:30 صباحًا!"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Book a Shared Desk&amp;nbsp;"
+msgstr ""
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_15
+msgid "Book a free tour"
+msgstr ""
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_7
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "Book a meeting room"
+msgstr ""
+
+#. module: coworking
+#: model:event.event,name:coworking.event_event_2
+msgid "Breakfast & Bagels"
+msgstr ""
+
+#. module: coworking
+#: model:product.template,name:coworking.product_product_2_product_template
+msgid "Business Address"
+msgstr "عنوان العمل"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"By uploading this module's demo data, your database has been filled with a "
+"few contacts."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Chief Community Officer"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Chief Executive Officer"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Chief Operations Officer"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Choose event visibility: make it public or accessible only to members via a "
+"shared link."
+msgstr ""
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_9
+msgid "Community"
+msgstr "المجتمع"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Configure it so each submission creates an <strong>opportunity</strong> in "
+"<strong>CRM</strong>."
+msgstr ""
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_6
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_13
+msgid "Coworking Events"
+msgstr "فعاليات العمل الجماعي"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Create Your Products: Set up flexible coworking options for your clients:"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Create a new mailing."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Create a product “10-Day Coworking Card”."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Create a “Contact Us for Membership” form on your website."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Create and assign roles such as “Front Desk,” “Cleaning,” or “Event "
+"Support.” to employees in their records."
+msgstr ""
+"قم بإنشاء وتعيين أدوار مثل ”مكتب الاستقبال“ أو ’التنظيف‘ أو ”دعم الفعاليات“ "
+"للموظفين في سجلاتهم."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Create events for members or the public."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Create public pages for coworking offers and event highlights."
+msgstr ""
+
+#. module: coworking
+#: model:event.event,name:coworking.event_event_3
+msgid "Creative Workshop – Boost Your Productivity"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid ""
+"Curious to see how our coworking space can elevate your workday? Book a tour"
+" with us and experience firsthand the vibrant community, inspiring "
+"environment, and top-notch amenities designed to help you thrive. Whether "
+"you need a quiet nook for focused work or a collaborative space to "
+"brainstorm, we’ve got you covered."
+msgstr ""
+"هل أنت مهتم بمعرفة كيف يمكن لمساحة العمل المشتركة لدينا أن ترتقي بيومك في "
+"العمل؟ احجز جولة معنا واختبر بنفسك المجتمع النابض بالحياة والبيئة الملهمة "
+"والمرافق المتميزة المصممة لمساعدتك على الازدهار. سواء كنت بحاجة إلى زاوية "
+"هادئة للعمل بتركيز أو مساحة تعاونية لتبادل الأفكار، فنحن نوفر لك ما تحتاجه."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Customize the event page on your website with all the details (location, "
+"agenda, facilities)."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Dedicated professionals fueling our growth"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Define <strong>Operating Hours</strong> (e.g., 8am–8pm, Monday–Friday)."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Design your message with the drag-and-drop editor."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "Discover what’s happening this month at our coworking hub!"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "EVENTS OF THIS MONTH"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Each booking automatically generates an opportunity in CRM."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"Easily reserve one of our fully equipped meeting rooms to host your team "
+"discussions, client presentations, or brainstorming sessions. "
+"Our&amp;nbsp;professional spaces are designed to help you collaborate "
+"effectively."
+msgstr ""
+"يمكنك بسهولة حجز إحدى قاعات الاجتماعات المجهزة بالكامل لاستضافة مناقشات "
+"فريقك أو عروض العملاء أو جلسات العصف الذهني. تم تصميم مساحاتنا الاحترافية "
+"لمساعدتك على التعاون بفعالية."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Enable online <strong>payment methods</strong> (credit card, bank transfer) "
+"for convenience."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid ""
+"End your workweek on a high note! Our September Afterwork Mixer is the "
+"perfect way to unwind, meet new people, and build meaningful professional "
+"connections. Whether you’re seeking new opportunities, collaborations, or "
+"just great company, this evening is all about mixing business with pleasure."
+msgstr ""
+"اختتم أسبوع عملك على نحو رائع! حفل Afterwork Mixer لشهر سبتمبر هو الطريقة "
+"المثالية للاسترخاء والتعرف على أشخاص جدد وبناء علاقات مهنية مفيدة. سواء كنت "
+"تبحث عن فرص جديدة أو تعاونات أو مجرد رفقة رائعة، فإن هذا المساء هو مزيج من "
+"العمل والمتعة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Explore&amp;nbsp; our spaces"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3303
+msgid "Facebook"
+msgstr "فيسبوك"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Focus on growing your coworking community, while Odoo takes care of the "
+"logistics. 💼"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3303
+msgid "Follow us"
+msgstr "تابعنا"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"For subscriptions (monthly/yearly), invoices are generated and sent "
+"<strong>automatically</strong>."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Founder and chief innovator, Tony is the heart of our coworking vision. He "
+"actively engages in developing our community, marketing strategies, and "
+"enhancing member experiences."
+msgstr ""
+"توني هو المؤسس والمبتكر الرئيسي، وهو جوهر رؤيتنا للعمل الجماعي. يشارك بنشاط "
+"في تطوير مجتمعنا واستراتيجيات التسويق وتحسين تجارب الأعضاء."
+
+#. module: coworking
+#: model:product.template,name:coworking.product_product_9_product_template
+msgid "Free shipping"
+msgstr "شحن مجاني"
+
+#. module: coworking
+#: model:appointment.type,name:coworking.appointment_type_2
+msgid "Free tour"
+msgstr "جولة سياحية مجانية"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "From first contact to confirmed member:"
+msgstr ""
+
+#. module: coworking
+#: model:hr.job,name:coworking.hr_job_2
+msgid "Front Desk & Community Manager"
+msgstr ""
+
+#. module: coworking
+#: model:hr.job,name:coworking.hr_job_3
+msgid "Front Desk & Sales Manager"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid "Get in touch with us, we'll contact you soon!"
+msgstr ""
+
+#. module: coworking
+#: model:product.template,name:coworking.product_product_7_product_template
+msgid "Gift Card"
+msgstr "بطاقة الهدايا"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Go to <strong>Discount &amp; Loyalty</strong> and create a new "
+"<strong>Loyalty Card</strong>."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Hide booking options (e.g., meeting rooms) from non-members."
+msgstr ""
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_5
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"If you encounter any problems or notice something that needs fixing, please "
+"don’t hesitate to report it. We’re committed to maintaining a smooth and "
+"comfortable environment, and your feedback helps us keep everything running "
+"perfectly.&amp;nbsp;"
+msgstr ""
+"إذا واجهت أي مشكلة أو لاحظت شيئًا يحتاج إلى إصلاح، فلا تتردد في الإبلاغ عنه. "
+"نحن ملتزمون بالحفاظ على بيئة سلسة ومريحة، وتساعدنا ملاحظاتك في الحفاظ على "
+"سير كل شيء بشكل مثالي.&amp;nbsp;"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Iris Joe"
+msgstr "Iris Joe"
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_12
+msgid "Issue at the Coworking?"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "It's all about collaboration"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Keep your front desk running smoothly with the planning app."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Keep your members informed and connected with emails and events."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid ""
+"Led by an experienced professional coach, this workshop blends creativity "
+"and productivity in a way that’s both practical and inspiring. You’ll "
+"explore techniques for managing your time, staying focused, and breaking "
+"through creative blocks — all while networking with like-minded "
+"professionals. Leave with actionable takeaways and renewed motivation."
+msgstr ""
+"بقيادة مدرب محترف وخبير، تجمع هذه الورشة بين الإبداع والإنتاجية بطريقة عملية "
+"وملهمة. ستستكشف تقنيات لإدارة وقتك، والحفاظ على تركيزك، وتجاوز العقبات "
+"الإبداعية — كل ذلك أثناء التواصل مع محترفين يشاركونك نفس الأفكار. ستخرج من "
+"الورشة بمعلومات عملية ودوافع متجددة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Let members report issues (e.g., coffee machine broken, Wi-Fi down) via a "
+"website form and manage all requests in the <strong>Helpdesk app</strong>."
+msgstr ""
+"اسمح للأعضاء بالإبلاغ عن المشكلات (مثل تعطل آلة صنع القهوة أو انقطاع خدمة Wi-"
+"Fi) عن طريق استمارة التواصل الموجودة على الموقع الإلكتروني وإدارة جميع "
+"الطلبات في <strong>تطبيق مكتب المساعدة</strong>."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Link each product to its corresponding <strong>Membership Level</strong>."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Link the Membership Level to a specific <strong>Pricelist</strong> (e.g., €0 for coworking days if included in Unlimited).<br/>\n"
+"                        → When a client buys the subscription, they are automatically assigned the level and related pricelist. On their portal, they’ll see eligible coworking access at the correct price (such as €0/day with Unlimited).<br/>\n"
+"                        <br/>"
+msgstr ""
+"اربط مستوى العضوية بـ <strong>قائمة أسعار</strong> محددة (على سبيل المثال، 0 "
+"يورو لأيام العمل المشترك إذا كانت مشمولة في الباقة غير المحدودة).<br/>\n"
+"                        → عندما يشتري العميل الاشتراك، يتم تلقائيًا تعيين "
+"المستوى وقائمة الأسعار ذات الصلة له. سيظهر على بوابته الإلكترونية حق الوصول "
+"إلى العمل المشترك بالسعر الصحيح (مثل 0 يورو/يوم مع الباقة غير المحدودة).<br/>"
+"\n"
+"                        <br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3303
+msgid "LinkedIn"
+msgstr "لينكد إن"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Make <strong>member-only pages</strong> for internal events, resources, or "
+"booking links."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Make last-minute updates via drag-and-drop."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Manage Cancellations: Set an end date for the subscription to close automatically, or allow clients to cancel anytime via their Odoo portal.<br/>\n"
+"                <br/>"
+msgstr ""
+"إدارة الإلغاءات: حدد تاريخ انتهاء الاشتراك ليتم إغلاقه تلقائيًا، أو اسمح "
+"للعملاء بالإلغاء في أي وقت عبر بوابة أودو الخاصة بهم.<br/>\n"
+"                <br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Manage all finances in one place with automatic entries from sales and "
+"subscriptions using <strong>Accounting</strong>."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Manage walk-in visitors, check-ins, and instant bookings for desks or rooms "
+"using <strong>Front Desk</strong>."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Meet our community"
+msgstr ""
+
+#. module: coworking
+#: model:appointment.type,name:coworking.appointment_type_3
+msgid "Meeting Room"
+msgstr "غرفة اجتماعات"
+
+#. module: coworking
+#: model:product.pricelist,name:coworking.product_pricelist_2
+#: model:res.partner.grade,name:coworking.res_partner_grade_4
+msgid "Members"
+msgstr "الأعضاء"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Mich Stark"
+msgstr "Mich Stark"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Mich thrives on creating collaborative environments. With years of "
+"experience in community building, Mich has been instrumental in shaping our "
+"coworking culture. Mich is a visionary leader."
+msgstr ""
+"يتمتع ميتش بخبرة واسعة في خلق بيئات تعاونية. بفضل سنوات خبرته في بناء "
+"المجتمعات، لعب ميتش دوراً أساسياً في تشكيل ثقافة العمل الجماعي لدينا. إنه قائد "
+"ذو رؤية ثاقبة."
+
+#. module: coworking
+#: model:uom.uom,name:coworking.uom_uom_29
+msgid "Month"
+msgstr "الشهر"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid "My Company"
+msgstr "شركتي"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "My Cowork"
+msgstr "زملائي في العمل"
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_16
+#: model:website.menu,name:coworking.website_menu_19
+msgid "My Coworking"
+msgstr "My Coworking"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Odoo is entirely integrated into an App. Download it to turn your phone into"
+" a tool to manage your entire workflow."
+msgstr ""
+"إن نظام أودو مدمج بالكامل في تطبيق. قم بتنزيله لتحويل هاتفك إلى أداة تتيح لك "
+"إدارة سير عملك بالكامل."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Odoo offers endless customization possibilities for your Coworking company:"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Of course, this is just an overview of the features included in this "
+"package. Feel free to add new apps, delete/modify demo data, and test "
+"everything around!"
+msgstr ""
+"بالطبع، هذه مجرد لمحة عامة عن الخصائص التي تشملها هذه الباقة. لا تتردد في "
+"إضافة تطبيقات جديدة، وحذف/تعديل البيانات التجريبية، واختبار كل شيء حولك!"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Offer discounts for yearly prepayments by creating a separate subscription "
+"plan."
+msgstr ""
+
+#. module: coworking
+#: model:hr.job,name:coworking.hr_job_1
+msgid "Office Manager"
+msgstr "مدير المكتب"
+
+#. module: coworking
+#: model:product.template,name:coworking.product_product_11_product_template
+msgid "One Day Pass"
+msgstr ""
+
+#. module: coworking
+#: model_terms:product.template,description:coworking.product_product_11_product_template
+msgid "One day pass for the Coworking"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"Our coworking space is designed with your success in mind. We provide "
+"flexible membership plans, high-speed internet, comfortable workstations, "
+"and a vibrant community of entrepreneurs, freelancers, and creatives. Beyond"
+" just a desk, we offer a place to collaborate, innovate, and grow your "
+"business in a supportive environment."
+msgstr ""
+"تم تصميم مساحة العمل المشتركة لدينا مع وضع نجاحك نصب أعيننا. نحن نقدم خطط "
+"اشتراك مرنة، وإنترنت عالي السرعة، ومحطات عمل مريحة، ومجتمع نابض بالحياة من "
+"رواد الأعمال والمستقلين والمبدعين. نحن لا نقدم مجرد مكتب، بل نقدم مكانًا "
+"للتعاون والابتكار وتنمية أعمالك في بيئة داعمة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Our coworking spaces offer flexible solutions tailored to meet the needs of "
+"freelancers, startups, and established businesses. Experience a dynamic "
+"environment designed for productivity and collaboration."
+msgstr ""
+"توفر مساحات العمل المشتركة لدينا حلولاً مرنة مصممة خصيصاً لتلبية احتياجات "
+"العاملين المستقلين والشركات الناشئة والشركات الراسخة. استمتع بتجربة بيئة "
+"ديناميكية مصممة لتحقيق الإنتاجية والتعاون."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "Ourr internal rules"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Personalize content using dynamic fields (e.g., member name, booked room)."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"Please help us maintain a peaceful and inclusive environment by being "
+"mindful of noise, sharing resources, and keeping common areas tidy. "
+"Together, we create a space where everyone can focus, connect, and succeed."
+msgstr ""
+"‬‬يرجى مساعدتنا على المحافظة على البيئة الهادئة والداعمة من خلال الانتباه إلى "
+"الضوضاء ومشاركة الموارد والحفاظ على نظافة المناطق المشتركة. معًا، نخلق مساحة "
+"يمكن للجميع فيها التركيز والتواصل وتحقيق النجاح."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Promote your space, events, and member stories on social media directly from"
+" <strong>Social Marketing</strong>."
+msgstr ""
+
+#. module: coworking
+#: model:planning.role,name:coworking.planning_role_1
+msgid "Reception"
+msgstr "الاستقبال"
+
+#. module: coworking
+#: model:event.event.ticket,name:coworking.event_event_ticket_1
+msgid "Registration for Afterwork September"
+msgstr ""
+
+#. module: coworking
+#: model:event.event.ticket,name:coworking.event_event_ticket_3
+msgid "Registration for Breakfast & Bagels"
+msgstr ""
+
+#. module: coworking
+#: model:event.event.ticket,name:coworking.event_event_ticket_2
+msgid "Registration for Creative Workshop – Boost Your Productivity"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "Report an issue&amp;nbsp;"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Reserve a shared desk for the entire day at 45 EUR and enjoy a productive "
+"workspace tailored to your needs. Whether you’re diving into deep work or "
+"connecting with fellow professionals, our vibrant community and comfortable "
+"environment have you covered."
+msgstr ""
+"احجز طاولة مكتبية مشتركة ليوم كامل مقابل 45 يورو واستمتع بمساحة عمل منتجة "
+"مصممة خصيصًا لتلبية احتياجاتك. سواء كنت منغمسًا في العمل أو تتواصل مع زملائك "
+"المهنيين، فإن مجتمعنا النابض بالحياة وبيئتنا المريحة توفران لك كل ما تحتاجه."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Schedule a demo"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "See All"
+msgstr "إظهار الكل"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Select recipients using filters like Members, Prospects, or Event Attendees."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Send <strong>professional offers</strong> for meeting room packages, private"
+" offices, or custom services."
+msgstr ""
+"أرسل <strong> عروضاً احترافية</strong> لقاعات الاجتماعات أو المكاتب الخاصة أو "
+"الخدمات المخصصة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Send members the new Wi-Fi code, upcoming events, and important updates via "
+"<strong>Email Marketing</strong>."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Send or schedule your email and track opens and clicks."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Send quotes and invoices automatically."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Set a Loyalty Rule to give <strong>10 points</strong> when the product is "
+"purchased."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Set a Reward where <strong>1 point = 100% discount on 1 coworking day</strong>.<br/>\n"
+"                        → As the client books coworking days, they apply their points at checkout. Once all 10 points are used, the standard day price applies for future bookings."
+msgstr ""
+"قم بإعداد مكافأة حيث <strong>1 نقطة = خصم 100٪ على يوم عمل مشترك "
+"واحد</strong>.<br/>\n"
+"                        → عندما يحجز العميل أيام عمل مشتركة، يستخدم نقاطه "
+"عند الدفع. بمجرد استخدام جميع النقاط العشر، يتم تطبيق السعر اليومي القياسي "
+"على الحجوزات المستقبلية."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Set the product type to <strong>Service – Membership / Partnership</strong> "
+"for subscription offers (Business Address and Unlimited monthly access)."
+msgstr ""
+"قم بتعيين نوع المنتج كـ <strong>خدمة – عضوية / شراكة</strong> لعروض الاشتراك "
+"(عنوان العمل والوصول الشهري غير المحدود)."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Set time slots, ticket types, and attendance limits if needed."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Share event links via email or social media so members and guests can sign "
+"up easily."
+msgstr ""
+
+#. module: coworking
+#: model:appointment.type,name:coworking.appointment_type_1
+msgid "Shared desk"
+msgstr "طاولة عمل مشتركة"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Staff can view schedules in their portal or by email."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Start with the community – discover what they need and provide it for them."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4210
+msgid "Submit"
+msgstr "إرسال"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Tag opportunities by interest type (e.g., “Day Pass,” “Private Office”) for "
+"better reporting."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"This suite of applications is designed to meet the needs of coworking spaces; whether you manage a boutique shared office, a multi-location coworking hub, or a community-driven workspace. With Odoo, you can centralize your operations in\n"
+"            one place: from selling memberships and booking meeting rooms to engaging your community and organizing staff schedules."
+msgstr ""
+"مجموعة التطبيقات هذه مصممة لتلبية احتياجات مساحات العمل المشتركة؛ سواء كنت "
+"تدير مكتبًا مشتركًا صغيرًا، أو مركز عمل مشترك متعدد المواقع، أو مساحة عمل "
+"يقودها المجتمع. مع أودو، يمكنك مركزية عملياتك في\n"
+"            مكان واحد: بدءًا من بيع العضويات وحجز غرف الاجتماعات، وصولًا إلى "
+"إشراك مجتمعك وتنظيم جداول عمل الموظفين."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "Tony Fred"
+msgstr "Tony Fred"
+
+#. module: coworking
+#: model:website.menu,name:coworking.website_menu_4
+msgid "Top Menu for Website 1"
+msgstr ""
+
+#. module: coworking
+#: model:crm.stage,name:coworking.crm_stage_5
+msgid "Tour scheduled"
+msgstr "تم تحديد موعد الجولة"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Track and schedule repairs for equipment like printers, or coffee machines "
+"with <strong>Maintenance</strong>."
+msgstr ""
+
+#. module: coworking
+#: model:crm.tag,name:coworking.crm_tag_1
+#: model:product.template,name:coworking.product_product_13_product_template
+msgid "Unlimited Pass"
+msgstr "تصريح دخول غير محدود"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Use <strong>Auto-Plan</strong> to assign shifts based on availability."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Use <strong>Rental</strong> to support a \"Private office\" offer in your "
+"coworking."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Use Loyalty Cards for Day Pass Packs"
+msgstr ""
+
+#. module: coworking
+#: model:loyalty.program,portal_point_name:coworking.loyalty_program_2
+msgid "Valid day pass"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "Want to discover more?"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"Welcome to our coworking community! We invite you to embrace a respectful, "
+"collaborative atmosphere where creativity and productivity "
+"flourish.&amp;nbsp;"
+msgstr ""
+"مرحبًا بكم في مجتمع العمل المشترك لدينا! ندعوكم للاستمتاع بأجواء تتسم "
+"بالاحترام والتعاون، حيث تزدهر الإبداعية والإنتاجية.&amp;nbsp;"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid ""
+"Welcome to our coworking community. We invite you to explore our spaces, "
+"connect with like-minded individuals, and embrace the joy of collaboration "
+"and creativity.<br/><br/>"
+msgstr ""
+"مرحبًا بكم في مجتمع مساحات العمل المشتركة لدينا. ندعوكم لاستكشاف مساحاتنا، "
+"والتواصل مع أشخاص يشاركونكم نفس الأفكار، والاستمتاع بروح التعاون والإبداع.<"
+"br/><br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Welcome to the Odoo Coworking Management package!"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "What you will get"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"Whether it’s a day pass, monthly membership, or virtual office service, Odoo"
+" makes setup and sales easy."
+msgstr ""
+"سواء كانت تذكرة دخول ليوم واحد أو عضوية شهرية أو خدمة مكتب افتراضي، فإن نظام "
+"أودو يسهّل عليك إعدادها وبيعها."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"Whether you need a private office, a dedicated desk, or a hot desk, our "
+"space adapts to your needs. Plus, our on-site events and workshops give you "
+"the chance to expand your network and skills — all while enjoying a "
+"beautiful, inspiring workspace."
+msgstr ""
+"سواء كنت بحاجة إلى مساحة خاصة أو مكتب مخصص أو طاولة عمل مشتركة، فإن مساحتنا "
+"تتكيف مع احتياجاتك. إضافة إلى ذلك، تمنحك الفعاليات والورشات التي ننظمها في "
+"الموقع فرصة لتوسيع شبكة علاقاتك ومهاراتك، كل ذلك بينما تستمتع بمساحة عمل "
+"جميلة وملهمة."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"With fully integrated apps such as CRM, Subscription, Website, Events, "
+"Helpdesk, and Planning, the solution streamlines daily management, enhances "
+"member services, and keeps your workspace running efficiently."
+msgstr ""
+"بفضل التطبيقات المدمجة بالكامل مثل تطبيق إدارة علاقات العملاء (CRM) "
+"والاشتراكات والموقع الإلكتروني والفعاليات ومكتب المساعدة والتخطيط، تعمل هذه "
+"الحلول على تبسيط الإدارة اليومية وتحسين خدمات الأعضاء والحفاظ على كفاءة "
+"تشغيل مساحة العمل الخاصة بك."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"You can access every installed app in your Odoo database from your main "
+"dashboard."
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"You completed that demo use case! There are millions of other ways to adapt "
+"your Odoo setup to fit your business needs."
+msgstr ""
+"لقد أكملت حالة الاستخدام التوضيحية هذه! توجد ملايين الطرق الأخرى لتكييف "
+"إعدادات أودو لتناسب احتياجات عملك."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid ""
+"You should be able to execute the following flows to have an overview of "
+"various processes you can quickly execute with this package using Odoo."
+msgstr ""
+"من المفترض أن تكون قادراً على تنفيذ العمليات التالية حتى تحصل على نظرة عامة "
+"على العمليات المختلفة التي يمكنك تنفيذها بسرعة باستخدام هذه الباقة باستخدام "
+"أودو."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provide both a filter and a template to use.<br/>"
+msgstr ""
+"سوف يتم عرض قصاصتك الحيوية هنا...يتم عرض هذه الرسالة لأنك لم تقم بتحديد "
+"التأثير الفني والقالب حتى يتم استخدامه.<br/>"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "Your website is both your public shop window and private member space."
+msgstr "موقعك الإلكتروني هو واجهتك العامة ومساحة خاصة للأعضاء في الوقت نفسه."
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "a dining room table with a bench underneath it"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+msgid "a large building with a clock on it"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "academy"
+msgstr "أكاديمية"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "and"
+msgstr "و"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "brown leather couch near brown wooden table"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3304
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "brown wooden table with yellow steel frame"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "documentation"
+msgstr "التوثيق"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "if you need help!"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_3303
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.homepage
+msgid "people sitting in front of computer monitors"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.welcome_article_body
+msgid "request a demo"
+msgstr ""
+
+#. module: coworking
+#: model_terms:ir.ui.view,arch_db:coworking.ir_ui_view_4092
+msgid "white and blue paper on pink surface"
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid ""
+"☕ <strong>Quality Coffee &amp; Tea</strong> – Fuel for a productive day "
+"ahead."
+msgstr ""
+"☕ <strong>نقدم لكم القهوة والشاي</strong> لتزويدكم بالطاقة التي تحتاجون "
+"إليها لتحظوا بيوم منتج."
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid ""
+"✍ <strong>Hands-On Exercises</strong> – Apply new methods immediately to "
+"your work."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid ""
+"🍹 <strong>Drinks &amp; Snacks</strong> – A curated selection to keep the "
+"conversation flowing."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid ""
+"👋 <strong>Morning Networking</strong> – Meet fellow members before diving "
+"into work."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid ""
+"💡 <strong>Inspiration</strong> – Exchange ideas in a relaxed, social "
+"setting."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid ""
+"🤝 <strong>Collaborative Atmosphere</strong> – Connect with others who value "
+"creativity and growth."
+msgstr ""
+"🤝 <strong>أجواء تعاونية</strong> – تواصل مع أفراد يقدّرون الإبداع والنمو."
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_1
+msgid ""
+"🤝 <strong>Networking</strong> – Meet entrepreneurs, freelancers, and "
+"creatives."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_2
+msgid ""
+"🥯 <strong>Fresh Bagels</strong> – With a variety of toppings to suit every "
+"taste."
+msgstr ""
+
+#. module: coworking
+#: model_terms:event.event,description:coworking.event_event_3
+msgid ""
+"🧠 <strong>Proven Strategies</strong> – Learn practical tools to stay "
+"productive and inspired."
+msgstr ""
+"🧠 <strong>استراتيجيات مجربة</strong> – تعلم بعض الأدوات العملية التي ستعزز "
+"إنتاجيتك وإلهامك."

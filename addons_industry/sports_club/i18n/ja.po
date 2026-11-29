@@ -1,0 +1,564 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sports_club
+#
+# Translators:
+# Wil Odoo, 2024
+# Junko Augias, 2024
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-07 09:58+0000\n"
+"PO-Revision-Date: 2025-09-15 11:26+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-19/"
+"sports_club/ja/>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "&amp;nbsp;and get to play with our members"
+msgstr "&amp;nbsp;メンバーとプレーしましょう"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "+1 (650) 555-0111"
+msgstr "+1 (650) 555-0111"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<b>Ready to play?</b>"
+msgstr "<b>プレーする準備はできていますか?</b>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<font class=\"text-white\">Book a court</font>"
+msgstr "<font class=\"text-white\">コート予約</font>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<font style=\"font-size: 62px;\">Get your new Gear&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+msgstr ""
+"<font style=\"font-size: 62px;\">新しいギアを手に入れて&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">次</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">次へ</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">前へ</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">前へ</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Coach</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • コーチ</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Member</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • メンバー</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Member since "
+"2017</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>John Doe</b> • メンバー 2017年入会</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">100</span>"
+msgstr "<span class=\"s_number display-4\">100</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">142</span>"
+msgstr "<span class=\"s_number display-4\">142</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">1500+</span>"
+msgstr "<span class=\"s_number display-4\">1500+</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">97%</span>"
+msgstr "<span class=\"s_number display-4\">97%</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "About us"
+msgstr "会社概要"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_5
+msgid "Advanced"
+msgstr "詳細"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Aline Turner, CTO"
+msgstr "Aline Turner, CTO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Aline is one of the iconic people in life who can say they love what they "
+"do. She mentors 100+ in-house developers and looks after the community of "
+"thousands of developers."
+msgstr ""
+"Alineは自分の仕事が大好きだと言える、人生の象徴的な人々の1人です。彼女は100人"
+"以上の社内開発者を指導し、何千人もの開発者のコミュニティーの世話をしています"
+"。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "An address must be specified for a map to be embedded"
+msgstr "マップを埋め込むにはアドレスを特定する必要があります"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_18
+msgid "Aquadrink "
+msgstr "アクアドリンク "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_15
+msgid "Bag of Crisps "
+msgstr "ポテトチップス "
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_1
+msgid "Bags"
+msgstr "バッグ"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_5
+msgid "Bar"
+msgstr "バー"
+
+#. module: sports_club
+#: model:planning.role,name:sports_club.planning_role_1
+msgid "Barman/Maid"
+msgstr "バーマン/メイド"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_14
+msgid "Beer"
+msgstr "ビール"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_3
+msgid "Beginners"
+msgstr "ビギナー"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_12
+#: model_terms:ir.ui.view,arch_db:sports_club.sports_club_custom_cta_btn
+msgid "Book a Court"
+msgstr "コート予約"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_1
+msgid "Cash"
+msgstr "現金"
+
+#. module: sports_club
+#: model:account.journal,name:sports_club.cash
+msgid "Cash (Sports)"
+msgstr "現金(スポーツ)"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_5
+msgid "Chimera"
+msgstr "キメラ"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_10
+msgid "Club Bag "
+msgstr "クラブバッグ "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_9_product_template
+msgid "Club Towel"
+msgstr "クラブタワー"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_17
+msgid "Coffee"
+msgstr "コーヒー"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Connect with us"
+msgstr "お問い合わせはこちら"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Contact us"
+msgstr "お問い合わせ"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_16
+msgid "Croque-Monsieur"
+msgstr "クロックムッシュ"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_2
+msgid "Customer Account"
+msgstr "顧客アカウント"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_1
+msgid "Drinks"
+msgstr "飲み物"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_8
+msgid "Equipment"
+msgstr "設備"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "F.A.Q."
+msgstr "F.A.Q."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Follow us"
+msgstr "フォローする"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_2
+msgid "Food"
+msgstr "食品"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"For all those that are still hesitating, just go ahead and give this sport a"
+" try. It's great fun!"
+msgstr "まだ迷っている方は皆、このスポーツを試してみて下さい。きっとお楽しみ頂けます!"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Founder and chief visionary, Tony is the driving force behind the company. He loves\n"
+"                                                                to keep his hands full by participating in the development of the software,\n"
+"                                                                marketing, and customer experience strategies."
+msgstr ""
+"創業者で最高責任者であるTonyは会社の原動力です。彼は\n"
+"                                                                ソフトウェア、マーケティング、カスタマー・エクスペリエンス戦略の開発\n"
+"                                                                に関わり、忙しく働くことが大好きです。"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_13
+msgid "Friday Free Play"
+msgstr "フライデー無料プレー"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_2
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Friday Night Free Play"
+msgstr "フライデーナイト無料プレー"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_2_product_template
+msgid "Furiosa"
+msgstr "フュリオサ"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Give us a call and we'll be happy to offer you a free introduction with our "
+"dedicated coaches."
+msgstr "お電話下さい。専属コーチを無料でご紹介させて致します。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Home"
+msgstr "ホーム"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Hours of lessons per week"
+msgstr "週のレッスン時間"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_4_product_template
+msgid "Hydra"
+msgstr "ヒドラ"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"I love this club! The courts are great and there's always someone to play "
+"with."
+msgstr "このクラブが大好きです！コートは素晴らしいし、プレーする相手には事欠きません。"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_4
+msgid "Intermediate"
+msgstr "中級"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Iris Joe, CFO"
+msgstr "Iris Joe, CFO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Iris, with her international experience, helps us easily understand the "
+"numbers and improves them. She is determined to drive success and delivers "
+"her professional acumen to bring the company to the next level."
+msgstr ""
+"Irisは国際的な経験を生かして、私たちが数字への理解を深め改善策を立案するのを"
+"サポートしています。成功を確信し、会社を次のレベルに引き上げるべく、プロとし"
+"ての洞察力を発揮しています。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Just register to our"
+msgstr "ご登録下さい。"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_4
+msgid "MISC"
+msgstr "その他"
+
+#. module: sports_club
+#: model_terms:appointment.type,message_intro:sports_club.appointment_type_2
+msgid ""
+"Meet new players!<br>Every Friday evening, come alone or with friends and "
+"get to play with new players."
+msgstr "新しいプレーヤーに出会いましょう!<br>毎週金曜日の夕方、一人で、または友達と一緒に来て、新しいプレーヤーとプレーしましょう。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Members"
+msgstr "メンバー"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Mich Stark, COO"
+msgstr "Mich Stark, COO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Mich loves taking on challenges. With his multi-year experience as "
+"Commercial Director in the software industry, Mich has helped the company to"
+" get where it is today. Mich is among the best minds."
+msgstr ""
+"Michは常にチャレンジし続けています。ソフトウェア業界で、コマーシャルディレク"
+"ターとしての長年の経験があるこそ、会社をここまで成長させました。Michは間違い"
+"なくトップクラスの人材です。"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_6
+msgid "Minotaur"
+msgstr "ミノタウロス"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_6
+msgid "Misc"
+msgstr "その他"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Next"
+msgstr "次へ"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "No worries, just ask for one at the reception desk!"
+msgstr "フロントでお申し付け下さい!"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_7_product_template
+msgid "Pack of 3 balls"
+msgstr "ボール3個パック"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_7
+msgid "Play"
+msgstr "演奏する"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Positive energy, great team spirit, hard workers and awesome people! Gotta "
+"love those players! :-)"
+msgstr "ポジティブなエネルギー、素晴らしいチームスピリット、ハードワーカー、そして素晴らしい人々！そんなプレーヤーたちが大好きです！:-)"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Previous"
+msgstr "前へ"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_7
+msgid "Racket"
+msgstr "ラケット"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_20
+msgid "Racket Rental"
+msgstr "ラケットレンタル"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_2
+msgid "Rackets"
+msgstr "ラケット"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_6
+msgid "Shop"
+msgstr "ショップ"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_3
+msgid "Snacks"
+msgstr "軽食"
+
+#. module: sports_club
+#: model:crm.team,name:sports_club.crm_team_5
+msgid "Sport Club Admins"
+msgstr "スポーツクラブ管理者"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_1
+msgid "Sport Court Booking"
+msgstr "スポーツコート予約"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_11
+msgid "The Club"
+msgstr "クラブ"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Then it is very easy, just"
+msgstr "簡単です。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Time to show who's best! Book a court and get working."
+msgstr "誰が一番かを決める時です！コートを予約して、始めましょう。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Tony Fred, CEO"
+msgstr "Tony Fred, CEO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Trophies Won"
+msgstr "獲得トロフィー"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Useful Links"
+msgstr "お役立ちリンク"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We are a team of passionate people who loves to Play.<br/>"
+msgstr "私たちは、プレーすることを愛するメンバーのチームです。<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We provide courts, greats and courses if needed."
+msgstr "必要に応じてコート、道具、コースを提供します。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provided both a filter and a template to use.<br/>"
+msgstr ""
+"ダイナミックスニペットはここに表示されます...使用するフィルタとテンプレートは提供されないため、このメッセージは表示されました。<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "and get started!&amp;nbsp;"
+msgstr "始めましょう!&amp;nbsp;"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "book a court"
+msgstr "コート予約"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "happy customers"
+msgstr "ハッピーな顧客"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't have anyone to play with..."
+msgstr "🤔 一緒にプレーする相手がいません..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't know how to play..."
+msgstr "🤔 プレーの仕方がわかりません..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 Where can I play...<br/>"
+msgstr "🤔 プレーする場所が知りたい...<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔I don't have a racket<br/>"
+msgstr "🤔ラケットがありません<br/>"

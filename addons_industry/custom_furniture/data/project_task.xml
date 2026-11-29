@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+    <record id="project_task_3" model="project.task">
+        <field name="name">Design Review</field>
+        <field name="project_id" ref="project_project_6"/>
+        <field name="stage_id" ref="project_task_type_18"/>
+        <field name="sequence">1</field>
+    </record>
+    <record id="project_task_4" model="project.task">
+        <field name="name">Project Configuration &amp; measure</field>
+        <field name="project_id" ref="project_project_6"/>
+        <field name="stage_id" ref="project_task_type_18"/>
+        <field name="sequence">2</field>
+    </record>
+    <record id="project_task_10" model="project.task">
+        <field name="name">Bill of Material Configuration</field>
+        <field name="project_id" ref="project_project_6"/>
+        <field name="stage_id" ref="project_task_type_18"/>
+        <field name="sequence">3</field>
+    </record>
+    <record id="project_task_16" model="project.task">
+        <field name="name">Manufacture Order Creation</field>
+        <field name="project_id" ref="project_project_6"/>
+        <field name="stage_id" ref="project_task_type_18"/>
+        <field name="sequence">4</field>
+    </record>
+    <record id="project_task_13" model="project.task">
+        <field name="name">Installation Follow up</field>
+        <field name="project_id" ref="project_project_6"/>
+        <field name="stage_id" ref="project_task_type_18"/>
+        <field name="sequence">5</field>
+    </record>
+    <record id="project_task_6" model="project.task">
+        <field name="name">Final Invoice</field>
+        <field name="project_id" ref="project_project_6"/>
+        <field name="stage_id" ref="project_task_type_18"/>
+        <field name="sequence">6</field>
+    </record>
+</odoo>

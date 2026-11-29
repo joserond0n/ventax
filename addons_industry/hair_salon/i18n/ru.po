@@ -1,0 +1,776 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * hair_salon
+#
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-22 14:07+0000\n"
+"PO-Revision-Date: 2025-09-18 03:01+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Russian <https://translate.odoo.com/projects/odoo-19/"
+"hair_salon/ru/>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: hair_salon
+#: model:loyalty.reward,description:hair_salon.loyalty_reward_4
+msgid "$ 20 on your order"
+msgstr "20 $ на ваш заказ"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"<font class=\"text-o-color-3\">Schedule an\n"
+"                                                                                    appointment\n"
+"                                                                            </font>"
+msgstr ""
+"<font class=\"text-o-color-3\">Онлайн-\n"
+"                                                                                    "
+"запись\n"
+"                                                                            "
+"</font>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">✅</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">✅</i>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "<span class=\"display-2-fs\">Step into our salon</span>"
+msgstr "<span class=\"display-2-fs\">Загляните в наш салон</span>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "<span class=\"display-4-fs\"><strong>Odoo for Hair Salons</strong></span>"
+msgstr ""
+"<span class=\"display-4-fs\"><strong>Odoo для салонов красоты</strong></span>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "<span class=\"h1-fs\">Basics:&amp;nbsp;</span>"
+msgstr "<span class=\"h1-fs\">Основы:&amp;nbsp;</span>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "<span class=\"h1-fs\">Do you want to go further?&amp;nbsp;🚀</span>"
+msgstr "<span class=\"h1-fs\">Хотите пойти дальше?&amp;nbsp;🚀</span>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Allow clients to book appointments online"
+msgstr "Позволить клиентам записываться онлайн"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Appointment Scheduling &amp;amp; calendar 📆&amp;nbsp;"
+msgstr "Запись и календарь 📆"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Basics:&amp;nbsp;"
+msgstr "Основы:&amp;nbsp;"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_6
+msgid "Beard Shaping"
+msgstr "Оформление бороды"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_8
+msgid "Beard Shaping JP"
+msgstr "Оформление бороды JP"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"Because nothing is impossible, and hair transformations are the salon's\n"
+"                                                                            specialty, at Hair Salon Industry, every customer is treated as an\n"
+"                                                                            individual.&amp;nbsp;"
+msgstr ""
+"Потому что нет ничего невозможного, а преображения волос – это\n"
+"                                                                            "
+"специализация салона, каждый клиент рассматривается\n"
+"                                                                            "
+"индивидуально.&amp;nbsp;"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Book your appointment"
+msgstr "Записаться"
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.x_break
+msgid "Break"
+msgstr "Перерыв"
+
+#. module: hair_salon
+#: model:base.automation,name:hair_salon.delete_subpart_calendar_event
+msgid "Break Appointment"
+msgstr "Отменить запись"
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.calendar_x_break_end
+#: model:ir.model.fields,field_description:hair_salon.x_break_end_appointment_model
+msgid "Break End"
+msgstr "Окончание перерыва"
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.calendar_x_break_start
+#: model:ir.model.fields,field_description:hair_salon.x_break_start_appointment_model
+msgid "Break Start"
+msgstr "Начало перерыва"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_3
+#: model:product.template,name:hair_salon.product_product_27_product_template
+msgid "Brushing"
+msgstr "Укладка"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_7
+msgid "Brushing JP"
+msgstr "Укладка JP"
+
+#. module: hair_salon
+#: model:pos.category,name:hair_salon.pos_category_4
+msgid "Cares"
+msgstr "Уход"
+
+#. module: hair_salon
+#: model:product.pricelist,name:hair_salon.product_pricelist_2
+msgid "Color & Haircut & Brushing"
+msgstr "Окрашивание, стрижка и укладка"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_20
+msgid "Conditioner - 500ml"
+msgstr "Кондиционер – 500 мл"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Configure Appointment Types: In the Appointment app, create types that match"
+" your services."
+msgstr ""
+"Настройка типов приемов: в модуле Встречи создайте типы услуг, "
+"соответствующие вашим услугам."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Configure loyalty programs or promotions within your Point of Sale."
+msgstr "Настройте программы лояльности или акции в вашей POS-системе."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Create an attractive website to display your services"
+msgstr "Создайте привлекательный вебсайт для демонстрации ваших услуг"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Create and manage your salon services and products:"
+msgstr "Создавайте и управляйте услугами и товарами вашего салона:"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Create loyalty programs and gift cards."
+msgstr "Создавайте программы лояльности и подарочные сертификаты."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Define pricing for each service and product."
+msgstr "Определите цены для каждой услуги и товара."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Define your stylists' availability"
+msgstr "Определите доступность ваших стилистов"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Design Your Website: Use the Website app to create an attractive online "
+"presence for your salon."
+msgstr ""
+"Создайте дизайн своего вебсайта: используйте модуль Вебсайт для создания "
+"яркого онлайн-образа вашего салона."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Discover more"
+msgstr "Подробнее"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Discover your best look at our innovative hair salon."
+msgstr "Откройте новый стиль в нашем инновационном салоне красоты."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Do you want to go further?&amp;nbsp;🚀"
+msgstr "Хотите пойти дальше?&amp;nbsp;🚀"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Elevate your hair game."
+msgstr "Создайте свой идеальный образ."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Encourage clients to book through your online Appointment page to reduce "
+"your efforts.&amp;nbsp;"
+msgstr ""
+"Поощряйте клиентов записываться онлайн, чтобы упростить работу.&amp;nbsp;"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Engage clients with targeted campaigns using Email Marketing and Social "
+"Marketing."
+msgstr ""
+"Привлекайте клиентов с помощью целевых кампаний, используя модули E-mail "
+"рассылки и SMM."
+
+#. module: hair_salon
+#: model:ir.actions.server,name:hair_salon.break_subpart_calendar_event_server_action
+msgid "Execute Code"
+msgstr "Выполнить код"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"Experience the ultimate transformation at our hair salon, where style meets\n"
+"                                                                            innovation, and every strand tells a story of beauty.\n"
+"                                                                            <br/>"
+msgstr ""
+"Откройте для себя искусство преображения. В нашем салоне каждая прическа –\n"
+"                                                                            "
+"это уникальная история красоты и стиля.\n"
+"                                                                            <"
+"br/>"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Experienced hairstylists"
+msgstr "Опытные парикмахеры-стилисты"
+
+#. module: hair_salon
+#: model:loyalty.program,name:hair_salon.loyalty_program_4
+msgid "Fidelity Cards - 20€ off after 5 visits of 50€"
+msgstr "Карты лояльности – скидка 20 € после 5 посещений от 50 €"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Gather client feedback and preferences using the Survey app."
+msgstr "Собирайте отзывы и предпочтения клиентов с помощью модуля Опросы."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Getting Started"
+msgstr "Начало работы"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_product_26_product_template
+msgid "Gift Card"
+msgstr "Подарочная карта"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_5
+msgid "Hair Coloring"
+msgstr "Окрашивание волос"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_23
+msgid "Hair Dye Kit"
+msgstr "Набор для окрашивания волос"
+
+#. module: hair_salon
+#: model:product.attribute,name:hair_salon.product_attribute_1
+msgid "Hair Length"
+msgstr "Длина волос"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_22
+msgid "Hair Spray - 250ml"
+msgstr "Лак для волос – 250 мл"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_21
+msgid "Hair Styling Gel - 250ml"
+msgstr "Гель для укладки волос – 250 мл"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_1
+msgid "Haircut & Brushing"
+msgstr "Стрижка и укладка"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_2
+msgid "Haircut & Color & Brushing"
+msgstr "Стрижка, окрашивание и укладка"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Handle walk-ins and product sales efficiently:"
+msgstr "Эффективно обслуживайте клиентов без записи и продажи товаров:"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"Here, more than anywhere else, we take the time to listen and advise, in\n"
+"                                                                            order to offer a moment of relaxation and complete satisfaction at the end\n"
+"                                                                            of the service."
+msgstr ""
+"Здесь мы находим время, чтобы выслушать и посоветовать, чтобы\n"
+"                                                                            "
+"после предоставления услуги предложить момент расслабления и\n"
+"                                                                            "
+"полного удовлетворения."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"If you want to completely avoid no-shows, you can set a pre-payment for "
+"online booking, by linking each appointment type with a specific product and"
+" defining a payment method."
+msgstr ""
+"Если вы хотите полностью избежать неявок, вы можете установить предоплату "
+"для онлайн-записи, связав каждый тип приема с конкретным товаром в системе и "
+"определив способ оплаты."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"If you want to optimize your planning, you can also set breaks in "
+"appointment."
+msgstr ""
+"Если вы хотите оптимизировать свое планирование, вы также можете установить "
+"перерывы между приемами."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Implement a loyalty program to reward repeat customers using the eCommerce "
+"features."
+msgstr ""
+"Внедрите программу лояльности для вознаграждения постоянных клиентов, "
+"используя функции модуля eCommerce."
+
+#. module: hair_salon
+#: model:ir.model.fields,help:hair_salon.x_break
+msgid "Insert a free time in your booking."
+msgstr "Вставить свободное время в ваше расписание."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Learn more"
+msgstr "Узнать больше"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Let clients book directly through your booking page"
+msgstr "Позвольте клиентам записывать на процедуры напрямую через ваш сайт"
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.x_parent_id
+msgid "Linked to"
+msgstr "Связано с"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.calendar_event_view_form_gantt_booking_inherit
+msgid "Linked to:"
+msgstr "Связано с:"
+
+#. module: hair_salon
+#: model:product.attribute.value,name:hair_salon.product_attribute_value_1
+msgid "Long hair"
+msgstr "Длинные волосы"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Manage Your Inventory: Input your hair care products and stock levels in the"
+" Inventory app."
+msgstr ""
+"Управляйте вашими запасами: внесите все ваши средства по уходу за волосами в "
+"систему и укажите уровни запасов в модуле Склад."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Manage cash and card payments"
+msgstr "Управление платежами наличными и картой"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Manage inventory for hair care products and replenish with the Purchase App."
+msgstr ""
+"Управляйте запасами средств по уходу за волосами и пополняйте их с помощью "
+"модуля Закупки."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Manage your staff's booking directly the Appointment App."
+msgstr "Управляйте расписанием сотрудников напрямую в модуле Встречи."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Manage your team of stylists efficiently with the Employees and Planning "
+"apps."
+msgstr ""
+"Эффективно управляйте вашей командой стилистов с помощью модулей Сотрудники "
+"и Планирование."
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_4
+#: model:product.template,name:hair_salon.product_product_30_product_template
+msgid "Men's Haircut"
+msgstr "Мужская стрижка"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_5
+msgid "Men's Haircut + Beard Shaping"
+msgstr "Мужская стрижка + коррекция бороды"
+
+#. module: hair_salon
+#: model:appointment.type,name:hair_salon.appointment_type_9
+msgid "Men's Haircut JP"
+msgstr "Мужская стрижка JP"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Monitor your inventory levels closely to ensure you have popular products in"
+" stock."
+msgstr ""
+"Внимательно следите за уровнем запасов, чтобы всегда иметь популярные товары "
+"в наличии."
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_product_7_product_template
+msgid "Mustache and beard shaping"
+msgstr "Коррекция усов и бороды"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Natural products"
+msgstr "Натуральные средства для ухода"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Odoo offers you infinite possibilities to enhance your hair salon business, "
+"such as:"
+msgstr ""
+"Odoo предлагает дополнительные возможности для развития вашего салона "
+"красоты:"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Organize hair styling workshops or product demonstrations with the Events "
+"app."
+msgstr ""
+"Организуйте мастер-классы по укладке волос или демонстрации средств, с "
+"которыми вы работаете, с помощью модуля Мероприятия."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Our Mission"
+msgstr "Наша миссия"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"Our hairstylists are experienced and able to give\n"
+"                                                                                            you the best advices and haircuts."
+msgstr ""
+"Мастера нашего салона – настоящие профессионалы. Они всегда готовы дать вам\n"
+"                                                                                            "
+"ценные советы и сделать идеальную стрижку."
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.x_appointment_part_1
+msgid "Part 1"
+msgstr "Часть 1"
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.x_appointment_part_2
+msgid "Part 2"
+msgstr "Часть 2"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Point of Sale 💳&amp;nbsp;"
+msgstr "POS 💳&amp;nbsp;"
+
+#. module: hair_salon
+#: model:loyalty.program,portal_point_name:hair_salon.loyalty_program_4
+msgid "Points"
+msgstr "Баллы"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Process quick transactions for services and products"
+msgstr "Обрабатывайте быстрые транзакции для услуг и товаров"
+
+#. module: hair_salon
+#: model:pos.category,name:hair_salon.pos_category_3
+msgid "Products"
+msgstr "Товары"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_25
+msgid "Professional Conditionner 2L"
+msgstr "Профессиональный кондиционер 2 л"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_24
+msgid "Professional Shampoo 2L"
+msgstr "Профессиональный шампунь 2 л"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Reach us"
+msgstr "Свяжитесь с нами"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Remember, Odoo is flexible and can adapt to your specific salon needs. Don't"
+" hesitate to explore and customize as your business grows!"
+msgstr ""
+"Odoo – гибкая система, которую можно адаптировать под нужды вашего салона. "
+"Используйте все возможности для настройки и адаптации Odoo по мере роста "
+"вашего салона."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.header_call_to_action
+msgid "Schedule an appointment"
+msgstr "Записаться на просмотр объекта"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Services and Product Management 💇‍♀️&amp;nbsp;"
+msgstr "Управление услугами и товарами 💇‍♀️&amp;nbsp;"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Set Up Your Point of Sale: Configure your POS system for efficient in-salon "
+"transactions."
+msgstr ""
+"Настройте вашу POS-систему: настройте вашу POS-систему для эффективных "
+"транзакций в салоне."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Set Up Your Services: Navigate to Sales &amp;gt; Products and set up your "
+"hair salon services and products."
+msgstr ""
+"Настройте ваши услуги: перейдите в модуль Продажи &amp;gt; Товары и "
+"настройте услуги и товары вашего салона."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Set up Reminders on appointments to reduce no-show rate."
+msgstr "Настройте напоминания о приемах, чтобы уменьшить количество неявок."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Set up appointment types (e.g., \"Women's Haircut\", \"Hair Coloring\")"
+msgstr ""
+"Настройте типы приемов (например, «Женская стрижка», «Окрашивание волос»)"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Set up services like \"Women's Haircut\" or \"Hair Coloring\""
+msgstr "Настройте услуги, такие как «Женская стрижка» или «Окрашивание волос»"
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_6
+msgid "Shampoo - 500ml"
+msgstr "Шампунь – 500 мл"
+
+#. module: hair_salon
+#: model:product.attribute.value,name:hair_salon.product_attribute_value_2
+msgid "Short hair"
+msgstr "Короткие волосы"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Showcase your salon and enable online bookings:"
+msgstr "Продемонстрируйте ваши услуги и включите онлайн-запись:"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Showcase your stylists and their specialties"
+msgstr "Познакомьте клиентов с вашими стилистами и их навыками"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"Start Booking Appointments: Begin using the Appointment app to schedule "
+"client services."
+msgstr ""
+"Запись: начните использовать модуль Встречи для удобной записи клиентов на "
+"услуги."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "The Hair Salon&amp;nbsp;Concept"
+msgstr "Концепция салона красоты"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"These additional features are available in your current subscription; feel "
+"free to explore and expand your salon's capabilities! 🙃"
+msgstr ""
+"Эти дополнительные функции доступны в вашей текущей подписке; не стесняйтесь "
+"исследовать и расширять возможности вашего салона! 🙃"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"This guide will help you navigate the key features and get your salon "
+"business up and running efficiently. From&amp;nbsp;managing appointments, "
+"selling services and products, managing your inventory, to&amp;nbsp;building"
+" your online presence, this package has everything you need to streamline "
+"your operations and delight your clients."
+msgstr ""
+"Это руководство поможет вам разобраться в ключевых функциях и эффективно "
+"запустить ваш бизнес. От управления записями, продажи услуг и товаров, "
+"управления запасами, до создания вашего онлайн-присутствия. В этом решение "
+"есть всё, что вам нужно для оптимизации вашей работы и удовлетворения "
+"потребностей ваших клиентов."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid ""
+"This will split an appointment to free the planning during the break. This "
+"way, you can start a Coloring, take another client, and return&amp;nbsp;to "
+"your first client right after."
+msgstr ""
+"Это позволит разделять запись на прием с учетом перерывов. Так можно начать "
+"окрашивание, принять другого клиента, а затем вернуться к первому клиенту."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Tips for Success"
+msgstr "Советы для успеха"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Track daily sales and reconcile at closing"
+msgstr "Отслеживайте ежедневные продажи и проводите сверку при закрытии"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "Unisex"
+msgstr "Унисекс"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Use the Appointment app to allow clients to book hair services easily:"
+msgstr ""
+"Используйте модуль Встречи, чтобы позволить клиентам легко записываться на "
+"услуги:"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Use the POS system to upsell hair care products during checkout."
+msgstr ""
+"Используйте POS-систему для дополнительных продаж средств по уходу за "
+"волосами во время оформления заказа."
+
+#. module: hair_salon
+#: model:pos.category,name:hair_salon.pos_category_5
+msgid "Various"
+msgstr "Разное"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"We offer services for long and short hair. Everyone\n"
+"                                                                                            is welcome whatever their gender."
+msgstr ""
+"Мы предлагаем услуги для длинных и коротких волос. Приглашаем\n"
+"                                                                                            "
+"всех, независимо от пола."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid ""
+"We work with eco-friendly natural products to\n"
+"                                                                                            protect your hair and the environment."
+msgstr ""
+"Мы работаем с экологически чистыми натуральными средствами для ухода, чтобы\n"
+"                                                                                            "
+"защитить ваши волосы и окружающую среду."
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Website and Online Booking 🌐&amp;nbsp;"
+msgstr "Вебсайт и онлайн-запись 🌐"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Welcome to your new Odoo Hair Salon package!&amp;nbsp;"
+msgstr "Добро пожаловать в решение для салонов красоты от Odoo!&amp;nbsp;"
+
+#. module: hair_salon
+#: model_terms:web_tour.tour,rainbow_man_message:hair_salon.knowledge_tour
+msgid "Welcome! Happy exploring."
+msgstr "Добро пожаловать! Приятного изучения."
+
+#. module: hair_salon
+#: model:product.template,name:hair_salon.product_template_28
+msgid "Women's Haircut"
+msgstr "Женская стрижка"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr "Хотите обсудить настройку Odoo с нами или пойти еще дальше?"
+
+#. module: hair_salon
+#: model:ir.model.fields,field_description:hair_salon.x_visibility
+msgid "invisibility in gantt"
+msgstr ""
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.homepage
+msgid "woman arranging the hair of woman sitting on chair"
+msgstr "женщина, причесывающая женщину, сидящую на стуле"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "🎓 Point of Sale"
+msgstr "🎓 POS"
+
+#. module: hair_salon
+#: model_terms:ir.ui.view,arch_db:hair_salon.welcome_article_body
+msgid "🎓 Website"
+msgstr "🎓 Вебсайт"

@@ -1,0 +1,595 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sports_club
+#
+# Translators:
+# Mikko Salmela <salmemik@gmail.com>, 2024
+# Heikki Katajisto <heikki.katajisto@myyntivoima.fi>, 2024
+# Ossi Mantylahti <ossi.mantylahti@obs-solutions.fi>, 2024
+# Miika Nissi <miika.nissi@tawasta.fi>, 2024
+# Jiri Grönroos <jiri.gronroos@iki.fi>, 2024
+# Jarmo Kortetjärvi <jarmo.kortetjarvi@gmail.com>, 2024
+# Tuomo Aura <tuomo.aura@web-veistamo.fi>, 2024
+# Tuomas Lyyra <tuomas.lyyra@legenda.fi>, 2024
+# Svante Suominen <svante.suominen@web-veistamo.fi>, 2024
+# Martin Trigaux, 2024
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-07 09:58+0000\n"
+"PO-Revision-Date: 2025-09-17 03:01+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Finnish <https://translate.odoo.com/projects/odoo-19/"
+"sports_club/fi/>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "&amp;nbsp;and get to play with our members"
+msgstr "&amp;nbsp;ja pääset mukaan hauskanpitoon jäsentemme kanssa"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "+1 (650) 555-0111"
+msgstr "+1 (650) 555-0111"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<b>Ready to play?</b>"
+msgstr "<b>Oletko valmiina pelaamaan?</b>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<font class=\"text-white\">Book a court</font>"
+msgstr "<font class=\"text-white\">Varaa kenttä</font>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<font style=\"font-size: 62px;\">Get your new Gear&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+msgstr ""
+"<font style=\"font-size: 62px;\">Hanki itsellesi uudet "
+"varusteet&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden "
+"o_default_snippet_text\">Seuraava</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\""
+">Seuraava</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden "
+"o_default_snippet_text\">Edellinen</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\""
+">Edellinen</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Coach</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Valmentaja</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Member</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Jäsen</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Member since "
+"2017</span>"
+msgstr ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Jäsen vuodesta "
+"2017</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">100</span>"
+msgstr "<span class=\"s_number display-4\">100</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">142</span>"
+msgstr "<span class=\"s_number display-4\">142</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">1500+</span>"
+msgstr "<span class=\"s_number display-4\">1500+</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">97%</span>"
+msgstr "<span class=\"s_number display-4\">97%</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "About us"
+msgstr "Tietoa meistä"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_5
+msgid "Advanced"
+msgstr "Edistyneet"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Aline Turner, CTO"
+msgstr "Aline Turner, CTO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Aline is one of the iconic people in life who can say they love what they "
+"do. She mentors 100+ in-house developers and looks after the community of "
+"thousands of developers."
+msgstr ""
+"Alina on yksi ikonisimmista ihmisistä elämässä, joka voi sanoa rakastavansa "
+"sitä, mitä hän tekee. Hän ohjaa yli 100 omaa kehittäjää ja huolehtii "
+"tuhansien kehittäjien yhteisöstä."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "An address must be specified for a map to be embedded"
+msgstr "Osoite on määritettävä, jotta kartta voidaan upottaa"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_18
+msgid "Aquadrink "
+msgstr "Aquadrink "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_15
+msgid "Bag of Crisps "
+msgstr "Sipsipussi "
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_1
+msgid "Bags"
+msgstr "Laukut"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_5
+msgid "Bar"
+msgstr "Palkki"
+
+#. module: sports_club
+#: model:planning.role,name:sports_club.planning_role_1
+msgid "Barman/Maid"
+msgstr "Baarimikko"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_14
+msgid "Beer"
+msgstr "Olut"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_3
+msgid "Beginners"
+msgstr "Aloittelijat"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_12
+#: model_terms:ir.ui.view,arch_db:sports_club.sports_club_custom_cta_btn
+msgid "Book a Court"
+msgstr "Varaa kenttä"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_1
+msgid "Cash"
+msgstr "Käteinen"
+
+#. module: sports_club
+#: model:account.journal,name:sports_club.cash
+msgid "Cash (Sports)"
+msgstr "Käteinen (urheilu)"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_5
+msgid "Chimera"
+msgstr "Chimera"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_10
+msgid "Club Bag "
+msgstr "Seuran kassi "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_9_product_template
+msgid "Club Towel"
+msgstr "Seuran pyyhe"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_17
+msgid "Coffee"
+msgstr "Kahvi"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Connect with us"
+msgstr "Ole meihin yhteydessä"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Contact us"
+msgstr "Ota yhteyttä"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_16
+msgid "Croque-Monsieur"
+msgstr "Croque-Monsieur"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_2
+msgid "Customer Account"
+msgstr "Asiakastili"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_1
+msgid "Drinks"
+msgstr "Juomat"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_8
+msgid "Equipment"
+msgstr "Laite"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "F.A.Q."
+msgstr "UKK"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Follow us"
+msgstr "Seuraa meitä"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_2
+msgid "Food"
+msgstr "Ruoka"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"For all those that are still hesitating, just go ahead and give this sport a"
+" try. It's great fun!"
+msgstr ""
+"Te, jotka vielä epäröitte; kokeilkaa tätä urheilulajia. Se on todella "
+"hauskaa!"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Founder and chief visionary, Tony is the driving force behind the company. He loves\n"
+"                                                                to keep his hands full by participating in the development of the software,\n"
+"                                                                marketing, and customer experience strategies."
+msgstr ""
+"Perustaja ja päävisionääri Tony on yritystä eteenpäin vievä voimavara. Hän "
+"pitää itsensä\n"
+"                                                                mielellään "
+"kiireisenä osallistumalla ohjelmiston kehitykseen,\n"
+"                                                                "
+"markkinointiin ja asiakaskokemuksen kehittämiseen."
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_13
+msgid "Friday Free Play"
+msgstr "Perjantaisin ilmaiset pelivuorot"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_2
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Friday Night Free Play"
+msgstr "Perjantaiöisin ilmaiset pelivuorot"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_2_product_template
+msgid "Furiosa"
+msgstr "Furiosa"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Give us a call and we'll be happy to offer you a free introduction with our "
+"dedicated coaches."
+msgstr ""
+"Soita meille ja tarjoamme mielellämme ilmaisen esittelyn omistautuneiden "
+"valjentajiemme kanssa."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Home"
+msgstr "Aloitussivu"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Hours of lessons per week"
+msgstr "Tuntien määrä viikossa"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_4_product_template
+msgid "Hydra"
+msgstr "Hydra"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"I love this club! The courts are great and there's always someone to play "
+"with."
+msgstr ""
+"Rakastan tätä seuraa! Kentät ovat loistavia ja aina löytyy joku, jonka "
+"kanssa pelata."
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_4
+msgid "Intermediate"
+msgstr "Keskitaso"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Iris Joe, CFO"
+msgstr "Iris Joe, CFO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Iris, with her international experience, helps us easily understand the "
+"numbers and improves them. She is determined to drive success and delivers "
+"her professional acumen to bring the company to the next level."
+msgstr ""
+"Kansainvälisen kokemuksensa ansiosta Iiris auttaa meitä ymmärtämään "
+"numeroita ja kehittämään niitä. Hän pyrkii määrätietoisesti edistämään "
+"menestystä ja tuo ammattitaitonsa avulla yrityksen seuraavalle tasolle."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Just register to our"
+msgstr "Rekisteröidy"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_4
+msgid "MISC"
+msgstr "SEKALAISET"
+
+#. module: sports_club
+#: model_terms:appointment.type,message_intro:sports_club.appointment_type_2
+msgid ""
+"Meet new players!<br>Every Friday evening, come alone or with friends and "
+"get to play with new players."
+msgstr ""
+"Tutustu uusiin pelaajiin!<br>Saavu paikalle yksin tai ystävien kanssa "
+"perjantai-iltaisin ja pelaa uusien pelaajien kanssa."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Members"
+msgstr "Jäsenet"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Mich Stark, COO"
+msgstr "Mich Stark, COO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Mich loves taking on challenges. With his multi-year experience as "
+"Commercial Director in the software industry, Mich has helped the company to"
+" get where it is today. Mich is among the best minds."
+msgstr ""
+"Mikko rakastaa haasteita. Monivuotisen kokemuksensa ansiosta, jonka hän on "
+"saanut kaupallisena johtajana ohjelmistoteollisuudessa, Mikko on auttanut "
+"yritystä pääsemään nykyiseen asemaansa. Mikko kuuluu firman fiksuimpien "
+"joukkoon."
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_6
+msgid "Minotaur"
+msgstr "Minotaur"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_6
+msgid "Misc"
+msgstr "Sekalaiset"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Next"
+msgstr "Seuraava"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "No worries, just ask for one at the reception desk!"
+msgstr "Ei huolta, voit pyytää sitä palvelutiskiltämme!"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_7_product_template
+msgid "Pack of 3 balls"
+msgstr "Kolmen pallon pakkaus"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_7
+msgid "Play"
+msgstr "Toista"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Positive energy, great team spirit, hard workers and awesome people! Gotta "
+"love those players! :-)"
+msgstr ""
+"Positiivinen energia, hyvä ryhmähenki, ahkerat työntekijät ja mahtavat "
+"ihmiset! Ei voi muuta kuin rakastaa näitä pelaajia! :-)"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Previous"
+msgstr "Edellinen"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_7
+msgid "Racket"
+msgstr "Maila"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_20
+msgid "Racket Rental"
+msgstr "Mailan vuokraus"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_2
+msgid "Rackets"
+msgstr "Mailat"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_6
+msgid "Shop"
+msgstr "Kauppa"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_3
+msgid "Snacks"
+msgstr "Purtavaa"
+
+#. module: sports_club
+#: model:crm.team,name:sports_club.crm_team_5
+msgid "Sport Club Admins"
+msgstr "Urheiluseuran ylläpitäjät"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_1
+msgid "Sport Court Booking"
+msgstr "Urheiluseuran varaus"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_11
+msgid "The Club"
+msgstr "Seura"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Then it is very easy, just"
+msgstr "Sitten se on varsin helppoa,"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Time to show who's best! Book a court and get working."
+msgstr "Aika näyttää kaapin paikka! Varaa kenttä ja ala hommiin."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Tony Fred, CEO"
+msgstr "Tony Fred, toimitusjohtaja"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Trophies Won"
+msgstr "Voitetut palkinnot"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Useful Links"
+msgstr "Hyödyllisiä linkkejä"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We are a team of passionate people who loves to Play.<br/>"
+msgstr ""
+"Tiimimme koostuu intohimoisista ihmisistä, joiden sydän sykkii pelaamiselle.<"
+"br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We provide courts, greats and courses if needed."
+msgstr "Tarjoamme kentät, varusteet ja valmennusta tarvittaessa."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provided both a filter and a template to use.<br/>"
+msgstr ""
+"Dynaaminen snippettisi näytetään tässä... Tämä viesti näytetään, koska et "
+"ole antanut suodatinta tai mallipohjaa käytettäväksi.<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "and get started!&amp;nbsp;"
+msgstr "ja aloita!&amp;nbsp;"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "book a court"
+msgstr "veraa kenttä"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "happy customers"
+msgstr "tyytyväiset asiakkaat"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't have anyone to play with..."
+msgstr "🤔 Minulla ei ole pelikaveria..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't know how to play..."
+msgstr "🤔 En osaa pelata..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 Where can I play...<br/>"
+msgstr "🤔 Missä voin pelata...<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔I don't have a racket<br/>"
+msgstr "🤔Minulla ei ole mailaa<br/>"

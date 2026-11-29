@@ -1,0 +1,560 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sports_club
+#
+# Translators:
+# Chloe Wang, 2024
+# Wil Odoo, 2024
+#
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-07 09:58+0000\n"
+"PO-Revision-Date: 2025-09-17 03:01+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+"projects/odoo-19/sports_club/zh_Hans/>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "&amp;nbsp;and get to play with our members"
+msgstr "&amp;nbsp;与我们的会员一起玩耍"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "+1 (650) 555-0111"
+msgstr "+1 (650) 555-0111"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<b>Ready to play?</b>"
+msgstr "<b>准备好了吗？</b>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<font class=\"text-white\">Book a court</font>"
+msgstr "<font class=\"text-white\">预订球场</font>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<font style=\"font-size: 62px;\">Get your new Gear&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+msgstr ""
+"<font style=\"font-size: 62px;\">获取新装备&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden "
+"o_default_snippet_text\">下一页</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\""
+">下一页</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden "
+"o_default_snippet_text\">上一页</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\""
+">上一页</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Coach</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • 教练</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Member</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • 会员</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Member since "
+"2017</span>"
+msgstr ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • 自 2017 "
+"年起成为会员</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">100</span>"
+msgstr "<span class=\"s_number display-4\">100</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">142</span>"
+msgstr "<span class=\"s_number display-4\">142</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">1500+</span>"
+msgstr "<span class=\"s_number display-4\">1500+</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">97%</span>"
+msgstr "<span class=\"s_number display-4\">97%</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "About us"
+msgstr "关于我们"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_5
+msgid "Advanced"
+msgstr "高级"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Aline Turner, CTO"
+msgstr "Aline Turner，首席技术官"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Aline is one of the iconic people in life who can say they love what they "
+"do. She mentors 100+ in-house developers and looks after the community of "
+"thousands of developers."
+msgstr "艾琳是生活中的标志性人物之一，他们可以说自己热爱自己的工作。她指导了 100 多名内部开发人员，并负责管理由数千名开发人员组成的社区。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "An address must be specified for a map to be embedded"
+msgstr "必须为要嵌入的地图指定地址"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_18
+msgid "Aquadrink "
+msgstr "水饮料 "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_15
+msgid "Bag of Crisps "
+msgstr "一袋薯片 "
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_1
+msgid "Bags"
+msgstr "包"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_5
+msgid "Bar"
+msgstr "条"
+
+#. module: sports_club
+#: model:planning.role,name:sports_club.planning_role_1
+msgid "Barman/Maid"
+msgstr "酒保/女仆"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_14
+msgid "Beer"
+msgstr "啤酒"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_3
+msgid "Beginners"
+msgstr "初学者"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_12
+#: model_terms:ir.ui.view,arch_db:sports_club.sports_club_custom_cta_btn
+msgid "Book a Court"
+msgstr "预订球场"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_1
+msgid "Cash"
+msgstr "现金"
+
+#. module: sports_club
+#: model:account.journal,name:sports_club.cash
+msgid "Cash (Sports)"
+msgstr "现金 (运动)"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_5
+msgid "Chimera"
+msgstr "奇美拉"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_10
+msgid "Club Bag "
+msgstr "俱乐部包 "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_9_product_template
+msgid "Club Towel"
+msgstr "俱乐部毛巾"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_17
+msgid "Coffee"
+msgstr "咖啡"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Connect with us"
+msgstr "与我们联系"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Contact us"
+msgstr "联系我们"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_16
+msgid "Croque-Monsieur"
+msgstr "克罗克-蒙西"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_2
+msgid "Customer Account"
+msgstr "客户帐号"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_1
+msgid "Drinks"
+msgstr "饮料"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_8
+msgid "Equipment"
+msgstr "设备"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "F.A.Q."
+msgstr "F.A.Q."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Follow us"
+msgstr "跟随我们"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_2
+msgid "Food"
+msgstr "食品"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"For all those that are still hesitating, just go ahead and give this sport a"
+" try. It's great fun!"
+msgstr "对于那些还在犹豫不决的人来说，不妨试一试这项运动。它非常有趣！"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Founder and chief visionary, Tony is the driving force behind the company. He loves\n"
+"                                                                to keep his hands full by participating in the development of the software,\n"
+"                                                                marketing, and customer experience strategies."
+msgstr ""
+"作为创始人兼首席愿景官，Tony是公司背后的推动力。\n"
+"                                                                他热衷于亲力亲为，积极参与软件开发\n"
+"                                                                、市场营销和客户体验策略的制定。"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_13
+msgid "Friday Free Play"
+msgstr "周五免费运动"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_2
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Friday Night Free Play"
+msgstr "周五晚免费运动"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_2_product_template
+msgid "Furiosa"
+msgstr "复仇女神"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Give us a call and we'll be happy to offer you a free introduction with our "
+"dedicated coaches."
+msgstr "请给我们打电话，我们很乐意为您免费介绍我们的专业教练。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Home"
+msgstr "首页"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Hours of lessons per week"
+msgstr "每周课时"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_4_product_template
+msgid "Hydra"
+msgstr "九头蛇"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"I love this club! The courts are great and there's always someone to play "
+"with."
+msgstr "我喜欢这个俱乐部！这里的球场很棒，而且总有人和我一起玩。"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_4
+msgid "Intermediate"
+msgstr "中级"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Iris Joe, CFO"
+msgstr "Iris Joe，首席财务官"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Iris, with her international experience, helps us easily understand the "
+"numbers and improves them. She is determined to drive success and delivers "
+"her professional acumen to bring the company to the next level."
+msgstr "Iris 凭借她的国际经验，帮助我们轻松理解这些数字并加以改进。她决心推动成功，并以她的专业敏锐度将公司提升到一个新的水平。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Just register to our"
+msgstr "只需注册我们的"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_4
+msgid "MISC"
+msgstr "杂项"
+
+#. module: sports_club
+#: model_terms:appointment.type,message_intro:sports_club.appointment_type_2
+msgid ""
+"Meet new players!<br>Every Friday evening, come alone or with friends and "
+"get to play with new players."
+msgstr "认识新玩家！<br>每周五晚上，单独或与朋友一起来，与新玩家一起游戏。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Members"
+msgstr "成员"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Mich Stark, COO"
+msgstr "Mich Stark，首席运营官"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Mich loves taking on challenges. With his multi-year experience as "
+"Commercial Director in the software industry, Mich has helped the company to"
+" get where it is today. Mich is among the best minds."
+msgstr "Mich 喜欢接受挑战。凭借在软件行业担任商务总监的多年经验，Mich 帮助公司取得了今天的成就。米奇是最聪明的人之一。"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_6
+msgid "Minotaur"
+msgstr "牛头人"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_6
+msgid "Misc"
+msgstr "杂项"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Next"
+msgstr "下一页"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "No worries, just ask for one at the reception desk!"
+msgstr "不用担心，只需在前台索取即可！"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_7_product_template
+msgid "Pack of 3 balls"
+msgstr "每包 3 个球"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_7
+msgid "Play"
+msgstr "播放"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Positive energy, great team spirit, hard workers and awesome people! Gotta "
+"love those players! :-)"
+msgstr "积极的能量、伟大的团队精神、勤奋的工作者和了不起的人！我爱这些球员！:-)"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Previous"
+msgstr "上一页"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_7
+msgid "Racket"
+msgstr "球拍"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_20
+msgid "Racket Rental"
+msgstr "球拍租赁"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_2
+msgid "Rackets"
+msgstr "球拍"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_6
+msgid "Shop"
+msgstr "商店"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_3
+msgid "Snacks"
+msgstr "零食"
+
+#. module: sports_club
+#: model:crm.team,name:sports_club.crm_team_5
+msgid "Sport Club Admins"
+msgstr "体育俱乐部管理员"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_1
+msgid "Sport Court Booking"
+msgstr "运动场预订"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_11
+msgid "The Club"
+msgstr "俱乐部"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Then it is very easy, just"
+msgstr "那就非常简单了，只需"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Time to show who's best! Book a court and get working."
+msgstr "是时候一决高下了！预订球场，开始工作。"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Tony Fred, CEO"
+msgstr "Tony Fred，首席执行官"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Trophies Won"
+msgstr "赢得的奖杯"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Useful Links"
+msgstr "友情链接"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We are a team of passionate people who loves to Play.<br/>"
+msgstr "我们是一个热爱运动的团队。<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We provide courts, greats and courses if needed."
+msgstr "如有需要，我们将提供球场、乒乓球台和课程."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provided both a filter and a template to use.<br/>"
+msgstr "您的动态片段将显示在此处... 显示此消息是因为您没有同时提供要使用的筛选和模板。<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "and get started!&amp;nbsp;"
+msgstr "并开始使用！&amp;nbsp;"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "book a court"
+msgstr "预订球场"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "happy customers"
+msgstr "满意客户"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't have anyone to play with..."
+msgstr "🤔 没人陪我玩..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't know how to play..."
+msgstr "🤔 我不知道怎么玩..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 Where can I play...<br/>"
+msgstr "🤔 我在哪里可以玩...... <br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔I don't have a racket<br/>"
+msgstr "🤔我没有球拍<br/>"

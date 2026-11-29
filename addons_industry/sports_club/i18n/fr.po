@@ -1,0 +1,582 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sports_club
+#
+# Translators:
+# Wil Odoo, 2024
+# Manon Rondou, 2024
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-07 09:58+0000\n"
+"PO-Revision-Date: 2025-09-15 11:26+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-19/"
+"sports_club/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
+"1000000 == 0) ? 1 : 2);\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "&amp;nbsp;and get to play with our members"
+msgstr "&amp;nbsp;et jouez avec nos membres"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "+1 (650) 555-0111"
+msgstr "+1 (650) 555-0111"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<b>Ready to play?</b>"
+msgstr "<b>Envie de jouer ?</b>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<font class=\"text-white\">Book a court</font>"
+msgstr "<font class=\"text-white\">Réserver un terrain</font>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<font style=\"font-size: 62px;\">Get your new Gear&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+msgstr ""
+"<font style=\"font-size: 62px;\">Obtenez votre nouvel équipement&amp;nbsp;🔥</font>\n"
+"                                    <br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Suivant</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Suivant</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                        <span class=\"visually-hidden o_default_snippet_text\">Précédent</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Précédent</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Coach</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Iris Doe</b> • Entraîneur</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Member</span>"
+msgstr "<span class=\"s_blockquote_author\"><b>Jane Doe</b> • Membre</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Member since "
+"2017</span>"
+msgstr ""
+"<span class=\"s_blockquote_author\"><b>John Doe</b> • Membre depuis "
+"2017</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">100</span>"
+msgstr "<span class=\"s_number display-4\">100</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">142</span>"
+msgstr "<span class=\"s_number display-4\">142</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">1500+</span>"
+msgstr "<span class=\"s_number display-4\">1500+</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "<span class=\"s_number display-4\">97%</span>"
+msgstr "<span class=\"s_number display-4\">97%</span>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "About us"
+msgstr "À propos de nous"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_5
+msgid "Advanced"
+msgstr "Avancé"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Aline Turner, CTO"
+msgstr "Aline Turner, CTO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Aline is one of the iconic people in life who can say they love what they "
+"do. She mentors 100+ in-house developers and looks after the community of "
+"thousands of developers."
+msgstr ""
+"Aline est une personne emblématique. On peut dire qu'elle aime ce qu'elle "
+"fait. Elle encadre plus de 100 développeurs internes et s'occupe de la "
+"communauté de milliers de développeurs."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "An address must be specified for a map to be embedded"
+msgstr "Une adresse doit être spécifiée pour qu'une carte soit intégrée"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_18
+msgid "Aquadrink "
+msgstr "Aquadrink "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_15
+msgid "Bag of Crisps "
+msgstr "Sachet de chips "
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_1
+msgid "Bags"
+msgstr "Sacs"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_5
+msgid "Bar"
+msgstr "Bar"
+
+#. module: sports_club
+#: model:planning.role,name:sports_club.planning_role_1
+msgid "Barman/Maid"
+msgstr "Barman/Maid"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_14
+msgid "Beer"
+msgstr "Bière"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_3
+msgid "Beginners"
+msgstr "Débutants"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_12
+#: model_terms:ir.ui.view,arch_db:sports_club.sports_club_custom_cta_btn
+msgid "Book a Court"
+msgstr "Réserver un terrain"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_1
+msgid "Cash"
+msgstr "Espèces"
+
+#. module: sports_club
+#: model:account.journal,name:sports_club.cash
+msgid "Cash (Sports)"
+msgstr "Espèces (Sports)"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_5
+msgid "Chimera"
+msgstr "Chimera"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_10
+msgid "Club Bag "
+msgstr "Sac du club "
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_9_product_template
+msgid "Club Towel"
+msgstr "Serviette du club"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_17
+msgid "Coffee"
+msgstr "Café"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Connect with us"
+msgstr "Rejoignez-nous"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Contact us"
+msgstr "Contactez-nous"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_16
+msgid "Croque-Monsieur"
+msgstr "Croque-Monsieur"
+
+#. module: sports_club
+#: model:pos.payment.method,name:sports_club.pos_payment_method_2
+msgid "Customer Account"
+msgstr "Compte client"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_1
+msgid "Drinks"
+msgstr "Boissons"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_8
+msgid "Equipment"
+msgstr "Équipement"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "F.A.Q."
+msgstr "Q&R"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Follow us"
+msgstr "Suivez-nous"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_2
+msgid "Food"
+msgstr "Alimentation"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"For all those that are still hesitating, just go ahead and give this sport a"
+" try. It's great fun!"
+msgstr ""
+"Pour tous ceux qui hésitent encore, lancez-vous et essayez ce sport. C'est "
+"très amusant !"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Founder and chief visionary, Tony is the driving force behind the company. He loves\n"
+"                                                                to keep his hands full by participating in the development of the software,\n"
+"                                                                marketing, and customer experience strategies."
+msgstr ""
+"Fondateur et visionnaire en chef, Tony est le moteur de l'entreprise. Il aime\n"
+"                                                                rester occupé en participant au développement des stratégies logicielles,\n"
+"                                                                de marketing et d'expérience client."
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_13
+msgid "Friday Free Play"
+msgstr "Jeu gratuit le vendredi"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_2
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Friday Night Free Play"
+msgstr "Jeu gratuit le vendredi soir"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_2_product_template
+msgid "Furiosa"
+msgstr "Furiosa"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Give us a call and we'll be happy to offer you a free introduction with our "
+"dedicated coaches."
+msgstr ""
+"Appelez-nous et nous nous ferons un plaisir de vous présenter gratuitement "
+"nos entraîneurs dévoués."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Home"
+msgstr "Accueil"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Hours of lessons per week"
+msgstr "Heures de cours par semaine"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_4_product_template
+msgid "Hydra"
+msgstr "Hydra"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"I love this club! The courts are great and there's always someone to play "
+"with."
+msgstr ""
+"J'adore ce club ! Les terrains sont superbes et il y a toujours quelqu'un "
+"avec qui jouer."
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_4
+msgid "Intermediate"
+msgstr "Intermédiaire"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Iris Joe, CFO"
+msgstr "Iris Joe, CFO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Iris, with her international experience, helps us easily understand the "
+"numbers and improves them. She is determined to drive success and delivers "
+"her professional acumen to bring the company to the next level."
+msgstr ""
+"Grâce à son expérience internationale, Iris nous aide à comprendre les "
+"chiffres et à les améliorer. Elle est déterminée à réussir et met ses "
+"compétences professionnelles au service de l'entreprise pour la faire "
+"progresser."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Just register to our"
+msgstr "Il suffit de s'inscrire à nos"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_4
+msgid "MISC"
+msgstr "OD"
+
+#. module: sports_club
+#: model_terms:appointment.type,message_intro:sports_club.appointment_type_2
+msgid ""
+"Meet new players!<br>Every Friday evening, come alone or with friends and "
+"get to play with new players."
+msgstr ""
+"Rencontrez de nouveaux joueurs !<br>Tous les vendredis soirs, venez seul ou "
+"avec des amis et jouez avec de nouveaux joueurs."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Members"
+msgstr "Membres"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Mich Stark, COO"
+msgstr "Mich Stark, COO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid ""
+"Mich loves taking on challenges. With his multi-year experience as "
+"Commercial Director in the software industry, Mich has helped the company to"
+" get where it is today. Mich is among the best minds."
+msgstr ""
+"Mich adore relever des défis. Fort de son expérience de plusieurs années en "
+"tant que directeur commercial dans l'industrie du logiciel, Mich a aidé "
+"l'entreprise à en arriver là où elle en est aujourd'hui. Mich fait partie "
+"des meilleurs esprits."
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_6
+msgid "Minotaur"
+msgstr "Minotaur"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_6
+msgid "Misc"
+msgstr "Divers"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Next"
+msgstr "Suivant"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "No worries, just ask for one at the reception desk!"
+msgstr "Pas de problème, il suffit de demander à la réception !"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_product_7_product_template
+msgid "Pack of 3 balls"
+msgstr "Lot de 3 balles"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_7
+msgid "Play"
+msgstr "Play"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Positive energy, great team spirit, hard workers and awesome people! Gotta "
+"love those players! :-)"
+msgstr ""
+"Une énergie positive, un grand esprit d'équipe, des personnes ambitieuses et"
+" des gens formidables ! On ne peut qu'aimer ces joueurs ! :-)"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Previous"
+msgstr "Précédent"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_7
+msgid "Racket"
+msgstr "Raquette"
+
+#. module: sports_club
+#: model:product.template,name:sports_club.product_template_20
+msgid "Racket Rental"
+msgstr "Location de raquette"
+
+#. module: sports_club
+#: model:product.public.category,name:sports_club.product_public_category_2
+msgid "Rackets"
+msgstr "Raquettes"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_6
+msgid "Shop"
+msgstr "Boutique"
+
+#. module: sports_club
+#: model:pos.category,name:sports_club.pos_category_3
+msgid "Snacks"
+msgstr "Snacks"
+
+#. module: sports_club
+#: model:crm.team,name:sports_club.crm_team_5
+msgid "Sport Club Admins"
+msgstr "Administrateurs du club de sport"
+
+#. module: sports_club
+#: model:appointment.type,name:sports_club.appointment_type_1
+msgid "Sport Court Booking"
+msgstr "Réservation d'un terrain de sport"
+
+#. module: sports_club
+#: model:website.menu,name:sports_club.website_menu_11
+msgid "The Club"
+msgstr "Le Club"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Then it is very easy, just"
+msgstr "Ensuite, c'est très facile, il suffit de"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Time to show who's best! Book a court and get working."
+msgstr ""
+"Il est temps de montrer qui est le meilleur ! Réservez un terrain et lancez-"
+"vous."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.about-us
+msgid "Tony Fred, CEO"
+msgstr "Tony Fred, CEO"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "Trophies Won"
+msgstr "Trophées gagnés"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "Useful Links"
+msgstr "Liens utiles"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We are a team of passionate people who loves to Play.<br/>"
+msgstr "Nous formons une équipe de passionnés qui aiment jouer.<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "We provide courts, greats and courses if needed."
+msgstr "Nous proposons des terrains et des cours si nécessaire."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provided both a filter and a template to use.<br/>"
+msgstr ""
+"Votre snippet dynamique sera affiché ici... Ce message est affiché parce que"
+" vous n'avez pas défini le filtre et le modèle à utiliser.<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "and get started!&amp;nbsp;"
+msgstr "et lancez-vous !&amp;nbsp;"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "book a court"
+msgstr "réserver un terrain"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "happy customers"
+msgstr "clients heureux"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.footer_custom
+msgid "info@yourcompany.example.com"
+msgstr "info@yourcompany.example.com"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't have anyone to play with..."
+msgstr "🤔 Je n'ai personne avec qui jouer..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 I don't know how to play..."
+msgstr "🤔 Je ne sais pas jouer..."
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔 Where can I play...<br/>"
+msgstr "🤔 Où puis-je jouer...<br/>"
+
+#. module: sports_club
+#: model_terms:ir.ui.view,arch_db:sports_club.homepage
+msgid "🤔I don't have a racket<br/>"
+msgstr "🤔Je n'ai pas de raquette<br/>"

@@ -1,0 +1,21 @@
+# Part of VentaX. See LICENSE file for full copyright and licensing details.
+{
+    "name": "Iraq - Accounting",
+    "countries": ["iq"],
+    "description": """
+This is the base module to manage the accounting chart for Iraq in VentaX.
+==============================================================================
+Iraq accounting basic charts and localization.
+Activates:
+- Chart of accounts
+- Taxes
+    """,
+    "category": "Accounting/Localizations/Account Charts",
+    "version": "1.0",
+    "depends": [
+        "account",
+    ],
+    "demo": ["demo/demo_company.xml"],
+    "author": "VentaX S.A.",
+    "license": "LGPL-3",
+}

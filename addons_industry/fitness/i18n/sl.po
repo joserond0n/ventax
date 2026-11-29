@@ -1,0 +1,1343 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * fitness
+#
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-10 07:05+0000\n"
+"PO-Revision-Date: 2025-09-17 03:01+0000\n"
+"Last-Translator: \"Tiffany Chang (tic)\" <tic@odoo.com>\n"
+"Language-Team: Slovenian <https://translate.odoo.com/projects/odoo-19/"
+"fitness/sl/>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
+"n%100==4 ? 2 : 3;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+", and feel free\n"
+"                    to"
+msgstr ""
+", in se lahko svobodno\n"
+"                    da"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_14_product_template
+#: model:project.project,name:fitness.project_project_1
+msgid "20-Day Beginner Fitness Program"
+msgstr "20-Dnevni program za začetnike"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "24/7 Customer Support"
+msgstr "24/7 Podpora strankam"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "24/7 Customer Support<br/>"
+msgstr "24/7 Podpora strankam<br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "30-day trial, satisfaction guaranteed."
+msgstr "30-dnevni preizkus, zadovoljstvo zagotovljeno."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<b><u>Add Resources</u></b>: Easily add resources like classes or coaches to"
+" your system."
+msgstr ""
+"<b><u>Dodaj vire</u></b>: V svoj sistem preprosto dodajte vire, kot so "
+"tečaji ali trenerji."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<b><u>Comprehensive Scheduling</u></b>: Plan and manage schedules, allowing "
+"customers to book appointments directly from your website, manage classes "
+"and sessions, and track attendance."
+msgstr ""
+"<b><u>Celovito razporejanje</u></b>: Načrtujte in upravljajte urnike, kar "
+"strankam omogoča rezervacijo terminov neposredno z vašega spletnega mesta, "
+"upravljanje tečajev in sej ter spremljanje udeležbe."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<b><u>Customize Availability</u></b>: Set availability for different "
+"resources, ensuring that your scheduling system is always up-to-date."
+msgstr ""
+"<b><u>Prilagodi razpoložljivost</u></b>: Nastavite razpoložljivost za "
+"različne vire in tako zagotovite, da je vaš sistem za razporejanje vedno "
+"posodobljen."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<b><u>Link to Courses</u></b>: Connect resources to specific courses that "
+"can be either free or paid, depending on the user’s subscription status."
+msgstr ""
+"<b><u>Povezava do tečajev</u></b>: Povežite vire z določenimi tečaji, ki so "
+"lahko brezplačni ali plačljivi, odvisno od stanja naročnine uporabnika."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<b><u>Website Integration</u></b>: Seamlessly integrate all these features "
+"into your website, providing a unified experience for your customers to book"
+" appointments, view class schedules, and manage subscriptions online."
+msgstr ""
+"<b><u>Integracija spletnih strani</u></b>: Vse te funkcije brezhibno "
+"integrirajte v svoje spletno mesto in tako svojim strankam zagotovite enotno "
+"izkušnjo za rezervacijo terminov, ogled urnikov predavanj in upravljanje "
+"naročnin prek spleta."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "<small>/ month</small>"
+msgstr "<small>/ mesec</small>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "<small>/month</small>"
+msgstr "<small>/mesec</small>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<span class=\"display-4-fs\"><strong>Fitness Center by Odoo</strong></span>"
+msgstr "<span class=\"display-4-fs\"><strong>Fitnes center Odoo</strong></span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<span class=\"h1-fs\">Do you want to go further?</span>"
+msgstr "<span class=\"h1-fs\">Ali želite iti še dlje?</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid ""
+"<span class=\"s_comparisons_currency\">$</span>\n"
+"                                                        <span class=\"s_comparisons_price\">\n"
+"                                                            <b>125</b>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"s_comparisons_decimal\">.00</span>"
+msgstr ""
+"<span class=\"s_comparisons_currency\">€</span>\n"
+"                                                        <span class="
+"\"s_comparisons_price\">\n"
+"                                                            <b>125</b>\n"
+"                                                        </span>\n"
+"                                                        <span class="
+"\"s_comparisons_decimal\">.00</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid ""
+"<span class=\"s_comparisons_currency\">$</span>\n"
+"                                                        <span class=\"s_comparisons_price\">\n"
+"                                                            <b>35</b>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"s_comparisons_decimal\">.00</span>"
+msgstr ""
+"<span class=\"s_comparisons_currency\">€</span>\n"
+"                                                        <span class="
+"\"s_comparisons_price\">\n"
+"                                                            <b>35</b>\n"
+"                                                        </span>\n"
+"                                                        <span class="
+"\"s_comparisons_decimal\">.00</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid ""
+"<span class=\"s_comparisons_currency\">$</span>\n"
+"                                                        <span class=\"s_comparisons_price\">\n"
+"                                                            <b>65</b>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"s_comparisons_decimal\">.00</span>"
+msgstr ""
+"<span class=\"s_comparisons_currency\">€</span>\n"
+"                                                        <span class="
+"\"s_comparisons_price\">\n"
+"                                                            <b>65</b>\n"
+"                                                        </span>\n"
+"                                                        <span class="
+"\"s_comparisons_decimal\">.00</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Appointment booking <strong>🗓️</strong></strong>"
+msgstr "<strong>Rezervacija termina <strong>🗓️</strong></strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Assign Personnel</strong>: Assign maintenance tasks to specific "
+"employees or teams, ensuring that the right person is handling the repair."
+msgstr ""
+"<strong>Dodelitev osebja</strong>: Dodelite vzdrževalna opravila določenim "
+"zaposlenim ali ekipam in tako zagotovite, da popravilo izvaja prava oseba."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Automate Your Reordering Process 🚀</strong>"
+msgstr "<strong>Avtomatizirajte postopek ponovnega naročanja 🚀</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Check Stock Levels</strong>:"
+msgstr "<strong>Preverite stanje zalog</strong>:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Choose Your Vendors</strong>: Select the vendors you want to reorder"
+" from. You can also add bulk pricing options to save time and money."
+msgstr ""
+"<strong>Izberite svoje prodajalce</strong>: Izberite dobavitelje, pri "
+"katerih želite ponovno naročiti. Dodate lahko tudi možnosti oblikovanja cen "
+"v razsutem stanju, da prihranite čas in denar."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Confirm Orders</strong>: When an order is confirmed, a delivery is automatically created in the Inventory app. This allows you to keep track of stock levels and ensure you have enough inventory for your daily\n"
+"                        operations."
+msgstr ""
+"<strong>Potrdi naročila</strong>: Ko je naročilo potrjeno, se v aplikaciji "
+"Zaloga samodejno ustvari dostava. To vam omogoča spremljanje stanja zalog in "
+"zagotavljanje zadostnih količin zalog za vaše vsakodnevno\n"
+"                        poslovanje."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Create Maintenance Requests</strong>: Easily generate maintenance "
+"requests when equipment needs repair or servicing. These requests can be "
+"categorized and prioritized based on urgency."
+msgstr ""
+"<strong>Ustvarite zahteve za Vzdrževanje</strong>: Preprosto ustvarite "
+"zahteve za vzdrževanje, ko oprema potrebuje popravilo ali servisiranje. Te "
+"zahteve je mogoče kategorizirati in razvrstiti po pomembnosti glede na "
+"nujnost."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Create Reordering Rules</strong>: Click on the Products menu and "
+"select Reordering Rules. Here, you can set minimum and maximum quantities "
+"for each product to trigger automatic reordering."
+msgstr ""
+"<strong>Ustvari pravila za Prerazporejanje</strong>: Kliknite meni Izdelki "
+"in izberite Pravila za ponovno naročanje. Tukaj lahko nastavite najmanjše in "
+"največje količine za vsak izdelek, da se sproži samodejno ponovno naročanje."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Create Tailor-Made Subscriptions and Sell Products Effortlessly "
+"🛒</strong>"
+msgstr ""
+"<strong>Ustvarite naročnine po meri in prodajajte izdelke brez napora "
+"🛒</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Define Equipment</strong>: Create detailed profiles for each piece "
+"of equipment, including specifications, usage history,emplacement,  and "
+"maintenance requirements."
+msgstr ""
+"<strong>Definiraj opremo</strong>: Ustvarite podrobne profile za vsak kos "
+"opreme, vključno s specifikacijami, zgodovino uporabe, namestitvijo in "
+"zahtevami glede vzdrževanja."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Effortlessly manage your Point of Sale 💵</strong>"
+msgstr "<strong>Brez težav upravljajte svojo prodajno točko 💵</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Effortlessly manage your eCommerce 💵</strong>"
+msgstr "<strong>Brez težav upravljajte svojo e-Trgovino 💵</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Equipment Definition and Maintenance Requests</strong> 🛠️🔧"
+msgstr "<strong>Opredelitev opreme in zahteve za vzdrževanje</strong> 🛠️🔧"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>If you want to execute a practical guided tour of this module, you "
+"should Import demo data and try the features described in this "
+"article.</strong>"
+msgstr ""
+"<strong>Če želite izvesti praktičen voden ogled tega modula, uvozite demo "
+"podatke in preizkusite funkcije, opisane v tem članku.</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Integration with Employee Management</strong>: Link maintenance "
+"tasks to employee schedules, ensuring efficient allocation of resources."
+msgstr ""
+"<strong>Integracija z upravljanjem zaposlenih</strong>: Povežite vzdrževalna "
+"opravila z urniki zaposlenih in tako zagotovite učinkovito razporeditev "
+"virov."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Navigate to the Inventory App</strong>: Go to the Inventory app in "
+"Odoo."
+msgstr ""
+"<strong>Pomaknite se do aplikacije Inventar</strong>: Pojdite v aplikacijo "
+"Inventar v Odooju."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Resupply as Needed</strong>: If stock levels are low, create a "
+"purchase order from the Purchase app. Link it to the right vendor to ensure "
+"timely replenishment."
+msgstr ""
+"<strong>Dopolnitev po potrebi</strong>: Če je zaloga nizka, ustvarite "
+"naročilnico v aplikaciji Nakup. Povežite jo s pravim dobaviteljem, da "
+"zagotovite pravočasno dopolnitev."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Scheduling and Resource Allocation 🏋️‍♂️</strong>"
+msgstr "<strong>Načrtovanje in dodeljevanje virov 🏋️‍♂️</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<strong>Set Up Automatic Reordering</strong>:"
+msgstr "<strong>Nastavitev samodejnega prerazporejanja</strong>:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Thanks</strong> to the invoicing policy that you can modify, the "
+"generated invoice is always the reflect of the reality on the field and it "
+"is fair for the customer."
+msgstr ""
+"<strong>Zahvaljujoč</strong> politiki izdajanja računov, ki jo lahko "
+"spremenite, ustvarjeni račun vedno odraža dejansko stanje na terenu in je "
+"pošten za stranko."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<strong>Track Progress</strong>: Monitor the status of maintenance requests "
+"in real-time, from creation to completion, ensuring nothing falls through "
+"the cracks."
+msgstr ""
+"<strong>Spremljanje napredka</strong>: Spremljajte stanje zahtev za "
+"vzdrževanje v realnem času, od nastanka do zaključka, in zagotovite, da nič "
+"ne uide."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"A free, personalized, integrated <strong><font class=\"text-o-color-1\">Website</font></strong> in a few clicks. Start receiving orders directly in Odoo and go live with your \n"
+"                <strong><font class=\"text-o-color-1\">E-shop</font></strong> in a few minutes."
+msgstr ""
+"Brezplačna, prilagojena, integrirana <strong><font class=\"text-o-color-1\""
+">Spletna stran</font></strong> Začnite prejemati naročila neposredno v "
+"Odooju in v nekaj minutah zaženite svojo \n"
+"                <strong><font class=\"text-o-color-1\">Spletno "
+"trgovino</font></strong>."
+
+#. module: fitness
+#: model:website.menu,name:fitness.website_menu_11
+msgid "About Us"
+msgstr "O nas"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "About us"
+msgstr "O nas"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "Adaptable"
+msgstr "Prilagodljiv"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Aline Turner, Head Trainer"
+msgstr "Andreja Turjan, glavna trenerka"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"Aline is one of the iconic people in life who can say they love what they "
+"do. She mentors 100+ in-house trainers and looks after the community of "
+"fitness enthusiasts."
+msgstr ""
+"Andreja je ena izmed ikoničnih osebnosti, ki lahko reče, da ljubi to, kar "
+"počne. Je mentorica več kot 100 internim trenerjem in skrbi za skupnost "
+"ljubiteljev fitnesa."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Appointment, classes &amp; courses"
+msgstr "Termin, predavanja &amp; tečaji"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"As the first invoicing step, create a down payment from the sales order. This will generate the first invoice in the\n"
+"            <strong>\n"
+"                <font class=\"text-o-color-1\">Invoicing</font>\n"
+"            </strong>\n"
+"            app. Then, schedule one or several \"Invoicing Schedule\" activities on the sales order with the aim to never forget to send an intermediary invoice in order to sustain your cash flow"
+msgstr ""
+"Kot prvi korak pri izstavljanju računov ustvarite predplačilo iz prodajnega "
+"naročila. To bo ustvarilo prvi račun v aplikaciji\n"
+"            <strong>\n"
+"                <font class=\"text-o-color-1\">Izdajanje računov</font>\n"
+"            </strong>\n"
+"            Nato v prodajnem naročilu načrtujte eno ali več dejavnosti »"
+"Razporeda izstavljanja računov«, da nikoli ne pozabite poslati vmesnega "
+"računa, da ohranite svoj denarni tok."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"At any time, create customized subscriptions for your members that clearly "
+"display pricing, discounts, and details of each:"
+msgstr ""
+"Kadar koli lahko za svoje člane ustvarite prilagojene naročnine, ki jasno "
+"prikazujejo cene, popuste in podrobnosti o vsakem od:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid ""
+"At our fitness center, we believe that fitness is not just about working "
+"out. It's about creating a lifestyle that promotes health and wellness. Let "
+"us help you achieve your fitness goals and live your best life."
+msgstr ""
+"V našem fitnes centru verjamemo, da fitnes ni samo vadba. Gre za ustvarjanje "
+"življenjskega sloga, ki spodbuja zdravje in dobro počutje. Naj vam pomagamo "
+"doseči vaše fitnes cilje in živeti najboljše življenje."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"At our gym club, we offer a diverse range of classes and programs tailored "
+"to meet your fitness needs. Whether you are a beginner looking to start your"
+" fitness journey or a seasoned athlete aiming to enhance your performance, "
+"we have something for everyone. Our classes include yoga, personal training "
+"sessions, and various group fitness activities designed to keep you "
+"motivated and engaged. Join us to experience a supportive community and "
+"achieve your fitness goals in a fun and effective way."
+msgstr ""
+"V našem telovadnem klubu ponujamo raznoliko paleto tečajev in programov, "
+"prilagojenih vašim fitnes potrebam. Ne glede na to, ali ste začetnik, ki "
+"želi začeti svojo fitnes pot, ali izkušen športnik, ki želi izboljšati svojo "
+"zmogljivost, imamo nekaj za vsakogar. Naši tečaji vključujejo jogo, osebne "
+"treninge in različne skupinske fitnes aktivnosti, zasnovane tako, da vas "
+"motivirajo in angažirajo. Pridružite se nam, da izkusite podporno skupnost "
+"in dosežete svoje fitnes cilje na zabaven in učinkovit način."
+
+#. module: fitness
+#: model:project.task.type,name:fitness.project_task_type_1
+msgid "Backlog"
+msgstr "Zaostanki"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Basic fitness programs &amp;amp; training for all levels"
+msgstr "Osnovni fitnes programi &amp;amp; usposabljanje za vse ravni"
+
+#. module: fitness
+#: model:pos.payment.method,name:fitness.pos_payment_method_1
+msgid "Cash"
+msgstr "Gotovina"
+
+#. module: fitness
+#: model:account.journal,name:fitness.cash
+msgid "Cash (Fitness Center)"
+msgstr "Gotovina (fitnes center)"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Complete Fitness Solutions for Everyone"
+msgstr "Celovite fitnes rešitve za vsakogar"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "Creative Studio"
+msgstr "Ustvarjalni studio"
+
+#. module: fitness
+#: model:pos.payment.method,name:fitness.pos_payment_method_2
+msgid "Customer Account"
+msgstr "Uporabniški račun kupca"
+
+#. module: fitness
+#: model:product.pricelist,name:fitness.product_pricelist_1
+msgid "Default Website Pricelist"
+msgstr "Privzeti cenik spletnih strani"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Diamond"
+msgstr "Diamant"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_9_product_template
+msgid "Diamond membership"
+msgstr "Diamantno članstvo"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr "Odkrijte več o Odoo-ju tako, da se poglobite v našo"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Do you want to go further?"
+msgstr "Ali želite iti še dlje?"
+
+#. module: fitness
+#: model:project.task.type,name:fitness.project_task_type_2
+msgid "Done sessions"
+msgstr "Opravljene seje"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "Durable"
+msgstr "Trpežno"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Ensuring your equipment is always in top-notch condition is crucial for smooth operations. Odoo's <strong><font class=\"text-o-color-1\">Maintenance</font></strong> app provides a comprehensive solution for managing all your maintenance\n"
+"            needs. From defining equipment to creating maintenance requests and assigning repair tasks, Odoo simplifies every aspect of maintenance management. Let’s dive into how Odoo can transform your maintenance processes."
+msgstr ""
+"Za nemoteno delovanje je ključnega pomena, da je vaša oprema vedno v "
+"vrhunskem stanju. Odoo-jeva Aplikacija<strong><font class=\"text-o-color-1\""
+">Vzdrževanje</font></strong>ponuja celovito rešitev za upravljanje vseh "
+"vaših\n"
+"            potreb po vzdrževanju. Od definiranja opreme do ustvarjanja "
+"zahtevkov za vzdrževanje in dodeljevanja popravil, Odoo poenostavlja vse "
+"vidike upravljanja vzdrževanja. Poglejmo si, kako lahko Odoo preoblikuje "
+"vaše procese vzdrževanja."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Feel free to create all the needed products you often sell, such as "
+"supplements and workout gear. This will save you time for the next "
+"subscriptions."
+msgstr ""
+"Prosto ustvarite vse potrebne izdelke, ki jih pogosto prodajate, kot so "
+"prehranska dopolnila in oprema za vadbo. To vam bo prihranilo čas za "
+"naslednje naročnine."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Fitness Center"
+msgstr "Fitnes center"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Fitness Center by Odoo"
+msgstr "Fitnes center Odoo"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Fitness Programs <strong>🏋️‍♂️</strong>"
+msgstr "Fitnes programi <strong>🏋️‍♂️</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Fitness Programs 🏋️‍♂️"
+msgstr "Fitnes programi 🏋️‍♂️"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Fitness classes and personal training sessions"
+msgstr "Tečaji fitnesa in osebni treningi"
+
+#. module: fitness
+#: model:pos.category,name:fitness.pos_category_7
+msgid "Food"
+msgstr "Hrana"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"Founder and head coach, Tony is the driving force behind the fitness center."
+" He loves to keep his hands full by participating in the development of "
+"fitness programs, marketing, and customer experience strategies."
+msgstr ""
+"Ustanovitelj in glavni trener Tony je gonilna sila fitnes centra. Rad ima "
+"polne roke dela s sodelovanjem pri razvoju fitnes programov, trženju in "
+"strategijah za uporabniško izkušnjo."
+
+#. module: fitness
+#: model:product.pricelist,name:fitness.product_pricelist_2
+msgid "Free courses"
+msgstr "Brezplačni tečaji"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"From maintaining equipment and scheduling appointments to managing "
+"subscriptions and running a smooth point-of-sale system with products and "
+"stock management, everything is covered."
+msgstr ""
+"Od vzdrževanja opreme in načrtovanja terminov do upravljanja naročnin in "
+"nemotenega delovanja prodajnega sistema z izdelki in upravljanjem zalog, vse "
+"je pokrito."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Get access to all fitness programs"
+msgstr "Pridobite dostop do vseh fitnes programov"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Get access to all fitness programs and classes"
+msgstr "Pridobite dostop do vseh fitnes programov in tečajev"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid ""
+"Get fit and healthy with Company edu-test's new fitness center. Our "
+"personalized approach ensures that every member gets the attention they need"
+" to achieve their fitness goals. Join us today and start your journey to a "
+"healthier you!"
+msgstr ""
+"Postanite fit in zdravi z novim fitnes centrom Company edu-test. Naš osebni "
+"pristop zagotavlja, da vsak član dobi pozornost, ki jo potrebuje za "
+"doseganje svojih fitnes ciljev. Pridružite se nam še danes in začnite svojo "
+"pot do bolj zdravega sebe!"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Gold"
+msgstr "Zlati"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_8_product_template
+msgid "Gold Membership"
+msgstr "Zlato članstvo"
+
+#. module: fitness
+#: model:planning.role,name:fitness.planning_role_2
+msgid "Hit 45' Stars"
+msgstr "Hit 45' Zvezde"
+
+#. module: fitness
+#: model:appointment.type,name:fitness.appointment_type_1
+#: model:product.template,name:fitness.default_booking_product_product_template
+msgid "Hit Course"
+msgstr "Hit Tečaj"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"If the customer replies to the email, the response is automatically logged in the chatter on the right of the screen. All discussions regarding the quotation, updates, and fine-tuning are attached, making it easy for all involved users\n"
+"            to consult the history."
+msgstr ""
+"Če stranka odgovori na e-poštno sporočilo, se odgovor samodejno zabeleži v "
+"klepetu na desni strani zaslona. Vse razprave o ponudbi, posodobitvah in "
+"natančnejših prilagoditvah so priložene, kar vsem vpletenim uporabnikom\n"
+"            omogoča enostaven vpogled v zgodovino."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "Intuitive"
+msgstr "Intuitivno"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Inventory 📦"
+msgstr "Zaloga📦"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Invoicing 📈"
+msgstr "Izdajanje računov 📈"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Iris Joe, Head of Finance"
+msgstr "Irena Novak, vodja financ"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"Iris, with her international experience, helps us easily understand the "
+"Fitness Center and improves our programs. She is determined to drive success"
+" and delivers her professional acumen to bring the fitness center to the "
+"next level."
+msgstr ""
+"Irena nam s svojimi mednarodnimi izkušnjami pomaga lažje razumeti fitnes "
+"center in izboljšati naše programe. Odločena je za uspeh in s svojo "
+"profesionalno bistrostjo dvigne fitnes center na višjo raven."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Join Now"
+msgstr "Pridruži se zdaj"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Join Us Now"
+msgstr "Pridruži se nam zdaj"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "Join the Fitness Revolution"
+msgstr "Pridružite se fitnes revoluciji"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Learn more"
+msgstr "Več o tem"
+
+#. module: fitness
+#: model:maintenance.equipment,name:fitness.maintenance_equipment_1
+msgid "Lifiting machine A1"
+msgstr "Dvižni stroj A1"
+
+#. module: fitness
+#: model:maintenance.equipment,name:fitness.maintenance_equipment_2
+msgid "Lifting Machine A2"
+msgstr "Dvižni stroj A2"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Maintenance of your equipments"
+msgstr "Vzdrževanje vaše opreme"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Manage all your communication channels in one place with Odoo <strong><font class=\"text-o-color-1\">Marketing Automation</font></strong>, <strong><font class=\"text-o-color-1\">Email Marketing</font></strong>, \n"
+"                <strong><font class=\"text-o-color-1\">Social Media Marketing</font></strong>, and <strong><font class=\"text-o-color-1\">SMS Marketing</font></strong>."
+msgstr ""
+"Upravljajte vse svoje komunikacijske kanale na enem mestu z Odoo "
+"<strong><font class=\"text-o-color-1\">Avtomatizacijo trženja</font></"
+"strong>, <strong><font class=\"text-o-color-1\">E-poštnim trženjem</font></"
+"strong>, \n"
+"                <strong><font class=\"text-o-color-1\">Trženjem na družbenih "
+"omrežjih</font></strong>, in<strong><font class=\"text-o-color-1\">SMS "
+"Trženjem</font></strong>."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Manage in the Planning App the schedule of your teachers, the booking of "
+"your rooms and equipments."
+msgstr ""
+"V aplikaciji za načrtovanje upravljajte urnik svojih učiteljev, rezervacijo "
+"sob in opreme."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Manage personalised fitness program using the <strong><font class=\"text-o-"
+"color-1\">Project App</font></strong>. You can create templates and sell it "
+"using a simple Service product."
+msgstr ""
+"Upravljajte prilagojen fitnes program z aplikacijo <strong><font class="
+"\"text-o-color-1\">Projekt</font></strong>. Predloge lahko ustvarite in jih "
+"prodajate s preprostim storitvenim izdelkom."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Manage the prices applied by your subscription on every product using the "
+"Pricelists. Assign a specific pricelist to a reccuring product "
+"(subscription) and edit your pricelist rule in Sales &gt; Products &gt; "
+"Pricelists."
+msgstr ""
+"Upravljajte cene, ki jih vaša naročnina uporablja za vsak izdelek, z uporabo "
+"cenikov. Dodelite določen cenik ponavljajočemu se izdelku (naročnini) in "
+"uredite pravilo cenika v prodaji. &gt; Izdelki &gt; Ceniki."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Manage your accounting easier than ever with a completely integrated "
+"environment. (<strong><font class=\"text-o-color-1\">Accounting "
+"App</font></strong>)"
+msgstr ""
+"Upravljajte svoje računovodstvo lažje kot kdaj koli prej s popolnoma "
+"integriranim okoljem. (<strong><font class=\"text-o-color-1\">Računovodska "
+"aplikacija\n"
+"</font></strong>)"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Managing appointments effectively requires a robust resource management system that can handle various elements seamlessly. Odoo offers comprehensive solutions for employee management, appointment scheduling, and resource allocation,\n"
+"            ensuring your operations run smoothly. Let’s explore how Odoo manages appointment ."
+msgstr ""
+"Učinkovito upravljanje sestankov zahteva robusten sistem za upravljanje "
+"virov, ki lahko brezhibno obvladuje različne elemente. Odoo ponuja celovite "
+"rešitve za upravljanje zaposlenih, načrtovanje sestankov, dodeljevanje virov "
+"in\n"
+"            zagotavljanje nemotenega delovanja. Oglejmo si, kako Odoo "
+"upravlja z naročanjem."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Managing maintenance effectively starts with having a clear overview of your"
+" equipment and its status. Odoo allows you to:"
+msgstr ""
+"Učinkovito upravljanje vzdrževanja se začne z jasnim pregledom vaše opreme "
+"in njenega stanja. Odoo vam omogoča:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Membership plans with different durations and benefits"
+msgstr "Članski paketi z različnim trajanjem in ugodnostmi"
+
+#. module: fitness
+#: model:pos.category,name:fitness.pos_category_8
+msgid "Merchandise"
+msgstr "Blago"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Mich Stark, Head of Marketing"
+msgstr "Miha Stare, vodja trženja"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"Mich loves taking on fitness challenges. With his multi-year experience as a"
+" fitness trainer, Mich has helped countless clients achieve their fitness "
+"goals. Mich is among the best trainers in the industry."
+msgstr ""
+"Miha rad sprejema fitnes izzive. Z večletnimi izkušnjami kot fitnes trener "
+"je Miha pomagal neštetim strankam doseči njihove fitnes cilje. Miha je med "
+"najboljšimi trenerji v panogi."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "No Commitment"
+msgstr "Brez obveznosti"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "No Hidden Fees"
+msgstr "Brez skritih stroškov"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Now that we've covered inventory and vendor management, let's dive into how you can extend all of these features to your <strong><font class=\"text-o-color-1\">Point of Sale</font></strong> (POS) system and seamlessly link it to your\n"
+"            website for a complete eCommerce solution."
+msgstr ""
+"Zdaj, ko smo obravnavali upravljanje zalog in dobaviteljev, si poglejmo, "
+"kako lahko vse te funkcije razširite na svoje <strong><font class="
+"\"text-o-color-1\">Prodajno mesto</font></strong> (POS) sistem in ga "
+"brezhibno povežite z vašim\n"
+"            spletnim mestom za celovito rešitev e-trgovine."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Odoo allows you to enhance your appointment scheduling by adding various "
+"resources such as classes and coaches. Whether you offer fitness classes, "
+"personal training sessions, or educational courses, you can:"
+msgstr ""
+"Odoo vam omogoča izboljšanje razporejanja terminov z dodajanjem različnih "
+"virov, kot so tečaji in trenerji. Ne glede na to, ali ponujate tečaje "
+"fitnesa, osebne treninge ali izobraževalne tečaje, lahko:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Odoo can also manage your accounting entirely, integrated with every other "
+"apps. Check out more about the Accounting App"
+msgstr ""
+"Odoo lahko v celoti upravlja tudi vaše računovodstvo, integrirano z vsemi "
+"drugimi aplikacijami. Več o aplikaciji za računovodstvo si oglejte tukaj."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Odoo offers you infinite possibilities, such as :"
+msgstr "Odoo vam ponuja neskončne možnosti, kot so:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Of course, all of this functionality is extendable to your POS system. With Odoo's integrated <strong><font class=\"text-o-color-1\">POS</font></strong> app, you can set up a cash register, manage sales transactions, and track inventory\n"
+"            in real-time. This means that as soon as a sale is made, your stock levels are updated automatically, ensuring you never run out of popular items."
+msgstr ""
+"Seveda je vso to funkcionalnost mogoče razširiti na vaš POS sistem. Z "
+"integrirano Odoo aplikacijo <strong><font class=\"text-o-color-1\""
+">POS</font></strong> , lahko nastavite blagajno, upravljate prodajne "
+"transakcije in spremljate zaloge\n"
+"            v realnem času. To pomeni, da se takoj, ko je prodaja "
+"opravljena, vaše zaloge samodejno posodobijo, kar zagotavlja, da vam nikoli "
+"ne zmanjka priljubljenih artiklov."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Once confirmed, the quotation becomes a sales order. All quotations and "
+"sales orders are centralized in the <strong><font class=\"text-o-"
+"color-1\">Sales</font></strong> app."
+msgstr ""
+"Ko je potrjena, ponudba postane prodajno naročilo. Vse ponudbe in prodajna "
+"naročila so centralizirana v aplikaciji <strong><font class="
+"\"text-o-color-1\">Prodaja</font></strong>."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Online Booking"
+msgstr "Spletna rezervacija"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Order now"
+msgstr "Naroči zdaj"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Organise your events and connect with your customers easily with the<strong>"
+" <font class=\"text-o-color-1\">Events App</font></strong>."
+msgstr ""
+"Organizirajte svoje dogodke in se enostavno povežite s strankami z\n"
+"<strong> <font class=\"text-o-color-1\">Aplikacijo za Dogodke\n"
+"</font></strong>."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Our Classes and Programs"
+msgstr "Naši tečaji in programi"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Our Services"
+msgstr "Naše storitve"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "Our Testimonials"
+msgstr "Naša pričevanja"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"Our gym club is dedicated to providing exceptional services that cater to "
+"all aspects of your fitness journey. From basic and premium gym memberships "
+"to personalized training sessions and nutritional support, we ensure that "
+"every member receives the attention and resources they need. Our facilities "
+"are equipped with state-of-the-art equipment, and our professional trainers "
+"are here to guide you every step of the way. Invest in your health and "
+"wellness with us, and see the results you've always wanted.<br/>"
+msgstr ""
+"Naš telovadni klub je predan zagotavljanju izjemnih storitev, ki ustrezajo "
+"vsem vidikom vaše fitnes poti. Od osnovnih in premium članstev v telovadnici "
+"do prilagojenih vadb in prehranske podpore zagotavljamo, da vsak član prejme "
+"pozornost in vire, ki jih potrebuje. Naši prostori so opremljeni z "
+"najsodobnejšo opremo, naši profesionalni trenerji pa so tu, da vas vodijo na "
+"vsakem koraku. Investirajte v svoje zdravje in dobro počutje z nami in si "
+"oglejte rezultate, ki ste si jih vedno želeli.<br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Personal coaching with an expert<br/>"
+msgstr "Osebni coaching s strokovnjakom<br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Personal diet plan"
+msgstr "Osebni načrt prehrane"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Plus, you may add any Odoo App such as <strong><font class=\"text-o-color-1\">Marketing Apps </font></strong>to attract new members and keep your community engaged,\n"
+"            <strong><font class=\"text-o-color-1\">Planning</font></strong> to schedule your shifts efficiently, <strong><font class=\"text-o-color-1\">Events</font></strong> to manage all kind of happenings,\n"
+"            <strong><font class=\"text-o-color-1\">Project</font></strong> or <strong><font class=\"text-o-color-1\">Surveys</font></strong>..."
+msgstr ""
+"Poleg tega lahko dodate katero koli aplikacijo Odoo, kot je na primer "
+"<strong><font class=\"text-o-color-1\">aplikacija Trženje </font></strong>da "
+"privabite nove člane in ohranite vključenost v skupnosti,\n"
+"            <strong><font class=\"text-o-color-1\">Načrtovanje</font></"
+"strong> učinkovitega razporejanja izmen, <strong><font class="
+"\"text-o-color-1\">Dogodki</font></strong> za upravljanje vsega kar se "
+"dogaja,\n"
+"            <strong><font class=\"text-o-color-1\">Projekt</font></strong> "
+"ali <strong><font class=\"text-o-color-1\">Ankete</font></strong>..."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Point of Sale and eCommerce 📈"
+msgstr "Prodajno mesto in e-trgovina 📈"
+
+#. module: fitness
+#: model:website.menu,name:fitness.website_menu_12
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Pricing"
+msgstr "Določanje cen"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_11_product_template
+msgid "Protein Bar"
+msgstr "Beljakovinska ploščica"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_12_product_template
+msgid "Protein Powder"
+msgstr "Beljakovinski prašek"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_13_product_template
+msgid "Protein Powder Strawberry "
+msgstr "Beljakovinski prah jagoda "
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_10_product_template
+msgid "Protein Shaker"
+msgstr "Stresalnik za beljakovine"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Reach us"
+msgstr "Kontaktirajte nas"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid ""
+"Ready to take your fitness journey to the next level? Our team of experts is"
+" here to help you achieve your goals."
+msgstr ""
+"Ste pripravljeni, da svojo fitnes pot popeljete na višjo raven? Naša ekipa "
+"strokovnjakov vam je na voljo, da vam pomaga doseči vaše cilje."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Sales &amp; Subscriptions 💪"
+msgstr "Prodaja &amp; Naročnine💪"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Selling food and consumables at your fitness center? With Odoo, you can "
+"automate your reordering process, ensuring you never run out of stock. "
+"Here's how to make the most of Odoo's inventory management features:"
+msgstr ""
+"Prodajate hrano in potrošni material v svojem fitnes centru? Z Odoo lahko "
+"avtomatizirate postopek ponovnega naročanja in tako zagotovite, da vam "
+"nikoli ne zmanjka zalog. Tukaj je opisano, kako kar najbolje izkoristiti "
+"funkcije upravljanja zalog v Odooju:"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Setting up your POS system is a breeze. Simply navigate to the <strong><font class=\"text-o-color-1\">POS</font></strong> app, configure your cash register, and customize your product listings. The system supports various payment methods,\n"
+"            making it convenient for your customers to complete their purchases. Plus, you can generate detailed sales reports to keep track of your daily, weekly, and monthly performance."
+msgstr ""
+"Nastavitev vašega POS sistema je preprosta. Preprosto pojdite v "
+"aplikacijo<strong><font class=\"text-o-color-1\">POS</font></strong> "
+"konfigurirajte blagajno in prilagodite seznam izdelkov. Sistem podpira "
+"različne načine plačila,\n"
+"            kar vašim strankam olajša dokončanje nakupov. Poleg tega lahko "
+"ustvarite podrobna poročila o prodaji, s katerimi boste spremljali svojo "
+"dnevno, tedensko in mesečno uspešnost."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Setting up your online store is as easy as customizing a few settings. Go to the <strong><font class=\"text-o-color-1\">Website</font></strong> app, choose your theme, and start adding your products. You can offer various payment\n"
+"            options, manage shipping methods, and even set up automated marketing campaigns to boost your sales. With real-time inventory updates, your customers will always know what's available, enhancing their shopping experience."
+msgstr ""
+"Nastavitev spletne trgovine je preprosta kot prilagoditev nekaj nastavitev. "
+"Pojdite v aplikacijo <strong><font class=\"text-o-color-1\">Spletna "
+"stran</font></strong> izberite temo in začnite dodajati izdelke. Ponudite "
+"lahko različne možnosti plačilnih sredstev\n"
+"            upravljajte načine dostave in celo nastavite avtomatizirane "
+"trženjske kampanje za povečanje prodaje. Z posodobitvami zalog v realnem "
+"času bodo vaše stranke vedno vedele, kaj je na voljo, kar bo izboljšalo "
+"njihovo nakupovalno izkušnjo."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Silver"
+msgstr "Srebrni"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_product_7_product_template
+msgid "Silver Membership"
+msgstr "Srebrno članstvo"
+
+#. module: fitness
+#: model:project.task.type,name:fitness.project_task_type_3
+msgid "Skipped"
+msgstr "Izpuščeno"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Start now"
+msgstr "Začni zdaj"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid ""
+"Start with the customer – find out what they need and give it to them.<br/>"
+msgstr "Začnite s stranko – ugotovite, kaj potrebuje, in ji to dajte.<br/>"
+
+#. module: fitness
+#: model:res.partner.grade,name:fitness.res_partner_grade_data_sub
+msgid "Subscriber"
+msgstr ""
+
+#. module: fitness
+#: model:project.project,label_tasks:fitness.project_project_1
+msgid "Tasks"
+msgstr "Opravila"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"These all go free in your current subscription; feel free to explore! 🙃"
+msgstr "Vse to je brezplačno v vaši trenutni naročnini; kar raziščite! 🙃"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"This industry package offers everything you need to run your fitness center."
+msgstr ""
+"Ta industrijski paket ponuja vse, kar potrebujete za vodenje vašega fitnes "
+"centra."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+msgid "Tony Fred, Head Coach"
+msgstr "Tone Fredin, Glavni trener"
+
+#. module: fitness
+#: model:maintenance.equipment,name:fitness.maintenance_equipment_3
+msgid "Treadmill A1"
+msgstr "Tekalna steza A1"
+
+#. module: fitness
+#: model:maintenance.equipment,name:fitness.maintenance_equipment_4
+msgid "Treadmill A2"
+msgstr "Tekalna steza A2"
+
+#. module: fitness
+#: model:maintenance.equipment,name:fitness.maintenance_equipment_5
+msgid "Treadmill A3"
+msgstr "Tekalna steza A3"
+
+#. module: fitness
+#: model:maintenance.equipment,name:fitness.maintenance_equipment_6
+msgid "Treadmill A4"
+msgstr "Tekalna steza A4"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.pricing
+msgid "Unlimited customization"
+msgstr "Neomejena prilagoditev"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "We build modular solutions."
+msgstr "Gradimo modularne rešitve."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid ""
+"We combine smart design with rich technology to craft innovative products."
+msgstr ""
+"Pametno oblikovanje združujemo z bogato tehnologijo za ustvarjanje "
+"inovativnih izdelkov."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "We craft long-lasting goods."
+msgstr "Izdelujemo izdelke z dolgo življenjsko dobo."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.homepage
+msgid "We create easy-to-use products."
+msgstr "Ustvarjamo izdelke, ki so enostavni za uporabo."
+
+#. module: fitness
+#: model_terms:web_tour.tour,rainbow_man_message:fitness.knowledge_tour
+msgid "Welcome! Happy exploring."
+msgstr "Dobrodošli! Veselo raziskovanje."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"Whether it's planning fitness programs, collaborating with vendors, keeping an eye on the budget, handling invoicing, or delivering exceptional customer service, we've got you covered. Get ready to take your fitness business to the next\n"
+"            level!"
+msgstr ""
+"Ne glede na to, ali gre za načrtovanje fitnes programov, sodelovanje s "
+"ponudniki, spremljanje proračuna, izstavljanje računov ali zagotavljanje "
+"izjemne storitve za stranke, poskrbeli smo za vse. Pripravite se, da svoje "
+"fitnes podjetje dvignete na višjo\n"
+"            raven!"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr "Bi se radi z nami pogovorili o svoji nastavitvi Odoo ali šli še dlje?"
+
+#. module: fitness
+#: model:planning.role,name:fitness.planning_role_1
+msgid "Yoga Beginners Class"
+msgstr "Tečaj joge za začetnike"
+
+#. module: fitness
+#: model:appointment.type,name:fitness.appointment_type_2
+#: model:product.template,name:fitness.product_product_6_product_template
+msgid "Yoga Course"
+msgstr "Tečaj joge"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"You can then use the power of the <strong><font class=\"text-o-"
+"color-1\">Project App</font></strong> to ensure a great follow up, with "
+"automations, feedbacks, stages..."
+msgstr ""
+"Nato lahko z močjo <strong><font class=\"text-o-color-1\">aplikacije "
+"Project</font></strong> zagotovite odlično nadaljnje spremljanje z "
+"avtomatizacijami, povratnimi informacijami, fazami ..."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"You completed that industry tour! There are millions of other ways to adapt "
+"your Odoo setup to fit your business needs."
+msgstr ""
+"Zaključili ste to industrijsko turnejo! Obstaja na milijone drugih načinov, "
+"kako prilagoditi svojo Odoo nastavitev svojim poslovnim potrebam."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"You didn't import demo data? You can still do it. Go to Apps &gt; Industries"
+" &gt; Upgrade your Fitness Center package and check the related box."
+msgstr ""
+"Niste uvozili predstavitvenih podatkov? Še vedno lahko uvozite. Pojdite v "
+"aplikacijo &gt; Industrija &gt; Nadgradite svoj paket za fitnes center in "
+"označite ustrezno polje."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "academy"
+msgstr "akademija"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "and"
+msgstr "in"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "documentation"
+msgstr "dokumentacija"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "if you need help!<br/>"
+msgstr ""
+"če potrebujete pomoč!\n"
+"<br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "request a demo"
+msgstr "zahtevajte demo predstavitev"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓 Accounting"
+msgstr "🎓 Računovodstvo"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓 Invoicing"
+msgstr "🎓 Izdajanje računov"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓 Pricelists"
+msgstr "🎓 Cenik"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓 Project"
+msgstr "🎓 Projekt"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓 Sales"
+msgstr "🎓 Prodaja"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓 eCommerce"
+msgstr "🎓 e-Trgovina"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓Appointment"
+msgstr "🎓Sestanek"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓Inventory"
+msgstr "🎓Zaloga"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓Maintenance"
+msgstr "🎓Vzdrževanje"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓Planning"
+msgstr "🎓Planiranje"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "🎓Point of Sale"
+msgstr "🎓Prodajno mesto"

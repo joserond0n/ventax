@@ -1,0 +1,1179 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * florist
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-23 11:22+0000\n"
+"PO-Revision-Date: 2025-09-16 03:00+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-19/"
+"florist/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "+1 555-555-5556"
+msgstr "+1 555-555-5556"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ", and feel free to"
+msgstr "của chúng tôi, và đừng ngần ngại"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "01"
+msgstr "01"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "02"
+msgstr "02"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "03"
+msgstr "03"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "04"
+msgstr "04"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "<b>Designed</b> for companies"
+msgstr "<b>Được thiết kế</b> cho công ty"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid ""
+"<b>My Company</b><br/>250 Executive Park Blvd, Suite 3400 <br/> San "
+"Francisco CA 94134 <br/>United States"
+msgstr ""
+"<b>My Company</b><br/>250 Executive Park Blvd, Suite 3400 <br/> San "
+"Francisco CA 94134 <br/>Hoa Kỳ"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>hello@bloomworks.co.uk"
+msgstr "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>hello@bloomworks.co.uk"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                  <span class=\"o_force_ltr\">\n"
+"                    <small>+1 555-555-5556</small>\n"
+"                  </span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                  <span class=\"o_force_ltr\">\n"
+"                    <small>+1 555-555-5556</small>\n"
+"                  </span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                <span class=\"o_force_ltr\">\n"
+"                  <small>+1 555-555-5556</small>\n"
+"                </span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>\n"
+"                <span class=\"o_force_ltr\">\n"
+"                  <small>+1 555-555-5556</small>\n"
+"                </span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid "<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>͏"
+msgstr "<i class=\"fa fa-1x fa-fw fa-phone me-1\"/>͏"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">45 Rosewood Lane,&amp;nbsp;Cambridge, CB2 3DQ</span>"
+msgstr ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                        <span class=\"o_force_ltr\">45 Rosewood "
+"Lane,&amp;nbsp;Cambridge, CB2 3DQ</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Info\">💡</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">🎉</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label="
+"\"Banner Success\">🎉</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">🚀</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Info\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Warning\" class="
+"\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<small class=\"d-flex align-items-center\"><i class=\"fa fa-1x fa-fw fa-usd fa-stack me-1\"/>\n"
+"                        Low Price Guarantee\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class=\"fa fa-1x fa-fw fa-shopping-basket fa-stack me-1\"/>\n"
+"                        30 Days Online Returns\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class=\"fa fa-1x fa-fw fa-truck fa-stack me-1\"/>\n"
+"                        Standard Shipping\n"
+"                    </small>"
+msgstr ""
+"<small class=\"d-flex align-items-center\"><i class="
+"\"fa fa-1x fa-fw fa-usd fa-stack me-1\"/>\n"
+"                        Đảm bảo mức giá hấp dẫn\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class="
+"\"fa fa-1x fa-fw fa-shopping-basket fa-stack me-1\"/>\n"
+"                        30 ngày trả hàng online\n"
+"                    </small>\n"
+"                <small class=\"d-flex align-items-center\"><i class="
+"\"fa fa-1x fa-fw fa-truck fa-stack me-1\"/>\n"
+"                        Giao hàng tiêu chuẩn\n"
+"                    </small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+msgstr ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/> "
+"info@yourcompany.example.com</small>"
+msgstr ""
+"<small><i class=\"fa fa-1x fa-fw fa-envelope me-1\"/> "
+"info@yourcompany.example.com</small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid "<small>Free Returns and Standard Shipping</small>"
+msgstr "<small>Trả hàng miễn phí và giao hàng tiêu chuẩn</small>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "<span class=\"base-fs\">Floralize My Event </span>"
+msgstr "<span class=\"base-fs\">Trang trí hoa cho sự kiện của tôi</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"<span class=\"base-fs\">Planning a wedding, birthday, or corporate "
+"event?&amp;nbsp;<br/>Let BloomWorks create breathtaking floral decor "
+"tailored to your vision. From elegant bridal bouquets to stunning "
+"centerpieces and venue designs, we’ll make your event bloom with "
+"beauty.</span>"
+msgstr ""
+"<span class=\"base-fs\">Bạn đang lên kế hoạch cho đám cưới, sinh nhật hay sự "
+"kiện công ty?<br/> Hãy để BloomWorks thiết kế không gian hoa rực rỡ theo "
+"đúng ý tưởng của bạn. Từ bó hoa cưới tinh tế đến những bàn tiệc lộng lẫy và "
+"trang trí không gian ấn tượng, chúng tôi sẽ biến sự kiện của bạn trở nên "
+"ngập tràn sắc hoa.</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3596
+msgid "<span class=\"o_force_ltr\">+1 555-555-5556</span>"
+msgstr "<span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Số điện thoại</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Tiêu đề</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Tên</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Question</span>\n"
+"                                  <span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Câu hỏi</span>\n"
+"                                  <span class=\"s_website_form_mark\"> "
+"*</span>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>\n"
+"                    <font style=\"color: rgb(113, 75, 103);\">The Point of Sale app </font><font class=\"text-o-color-5\"><span style=\"font-weight: normal;\">h</span></font>\n"
+"                </strong>\n"
+"                andles in-store sales of bouquets, flowers, gift cards, and more."
+msgstr ""
+"<strong>\n"
+"<font style=\"color: rgb(113, 75, 103);\">Ứng dụng POS</font> giúp <font "
+"class=\"text-o-color-5\"><span style=\"font-weight: normal;\">xử lý</span></"
+"font> \n"
+"</strong>\n"
+"các giao dịch tại cửa hàng như bán bó hoa, hoa tươi, thiệp quà tặng và nhiều "
+"sản phẩm khác."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>\n"
+"                    <font style=\"color: rgb(113, 75, 103);\">The Sales app </font>\n"
+"                    <font class=\"text-o-color-5\"><span style=\"font-weight: normal;\">makes it simple to handle customer orders, including big floral arrangements for weddings, corporate events, and other special occasions.</span></font>\n"
+"                </strong>"
+msgstr ""
+"<strong>\n"
+"                    <font style=\"color: rgb(113, 75, 103);\">Ứng dụng Bán "
+"hàng </font>\n"
+"                    <font class=\"text-o-color-5\"><span style=\"font-weight:"
+" normal;\">giúp bạn dễ dàng xử lý các đơn đặt hàng, bao gồm cả những thiết "
+"kế hoa quy mô lớn cho đám cưới, sự kiện công ty và các dịp đặc biệt "
+"khác.</span></font>\n"
+"                </strong>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">The CRM "
+"app</font></strong><font class=\"text-o-color-5\"> helps you manage customer"
+" relationships, event requests, and flower inquiries easily.</font><br/>"
+msgstr ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">Ứng dụng CRM</font></"
+"strong><font class=\"text-o-color-5\"> giúp bạn dễ dàng quản lý mối quan hệ "
+"khách hàng, các yêu cầu sự kiện và những thắc mắc liên quan đến hoa.</font><"
+"br/>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">The Purchase "
+"app</font></strong> manages vendor and ensures your shop is stocked with the"
+" freshest flowers."
+msgstr ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">Ứng dụng Mua hàng</font></"
+"strong> giúp quản lý nhà cung cấp và đảm bảo cửa hàng của bạn luôn có hoa "
+"tươi mới nhất."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">The Website app "
+"</font></strong>allows customers to showcase your flowers vision and "
+"services online."
+msgstr ""
+"<strong><font style=\"color: rgb(113, 75, 103);\">Ứng dụng Trang web</font></"
+"strong> cho phép bạn giới thiệu phong cách thiết kế hoa và dịch vụ của mình "
+"đến khách hàng ngay trên môi trường số."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"<strong><strong><i class=\"fa fa-phone fa-"
+"fw\"/></strong></strong>&amp;nbsp;+44 1223 123456"
+msgstr ""
+"<strong><strong><i class=\"fa fa-phone fa-fw\"/></strong></strong>&amp;nbsp;+"
+"44 1223 123456"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Activate payment methods: </strong>Activate payment options such as "
+"Cash, Card, Mobile Payments, and Gift Cards directly in your POS settings."
+msgstr ""
+"<strong>Kích hoạt phương thức thanh toán:</strong> Bật các lựa chọn thanh "
+"toán như Tiền mặt, Thẻ, Thanh toán qua điện thoại và Thẻ quà tặng ngay trong "
+"phần cài đặt POS."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "<strong>Basics</strong>"
+msgstr "<strong>Cơ bản</strong>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Choose the best deal</strong>: Pick the vendor offering the best "
+"deal for the requested materials."
+msgstr ""
+"<strong>Chọn nhà cung cấp tốt nhất</strong>: Lựa chọn nhà cung cấp đưa ra "
+"mức giá và điều kiện tốt nhất cho nguyên liệu bạn cần."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Create a Purchase Order</strong>: Order the flowers, plants, and "
+"accessories you need for your business."
+msgstr ""
+"<strong>Tạo đơn mua hàng</strong>: Đặt hoa, cây cảnh và phụ kiện cần thiết "
+"cho hoạt động kinh doanh của bạn."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Create tailored sales quotations: </strong>Generate a customized "
+"Sales Quotation for weddings, birthdays, or corporate floral events, "
+"directly on the sales app."
+msgstr ""
+"<strong>Tạo báo giá bán hàng theo yêu cầu:</strong> Tạo báo giá tùy chỉnh "
+"cho đám cưới, tiệc sinh nhật hoặc sự kiện hoa của doanh nghiệp ngay trên ứng "
+"dụng Bán hàng."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Extend your offerings: </strong>Configure Gift Cards to offer "
+"flexible floral gifts and provide more options for your clients."
+msgstr ""
+"<strong>Mở rộng dịch vụ của bạn:</strong> Cấu hình Thẻ quà tặng để cung cấp "
+"những món quà hoa linh hoạt và mang đến nhiều lựa chọn hơn cho khách hàng."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Manage customer requests</strong>: Track customer inquiries coming from your Website (such as wedding floral requests or custom bouquet orders), manage engagement, follow up easily, and convert them into confirmed sales\n"
+"            opportunities."
+msgstr ""
+"<strong>Quản lý yêu cầu từ khách hàng</strong>: Theo dõi các yêu cầu từ "
+"trang web của bạn (như đặt hoa cưới hoặc bó hoa theo yêu cầu), quản lý tương "
+"tác, dễ dàng follow up và chuyển đổi thành cơ hội bán hàng đã \n"
+"xác nhận."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Organize event projects: </strong>Create a project to manage and "
+"organize specific events, assign tasks, set deadlines, and track progress."
+msgstr ""
+"<strong>Tổ chức các dự án sự kiện:</strong> Tạo dự án để quản lý và sắp xếp "
+"các sự kiện cụ thể, giao nhiệm vụ, đặt thời hạn và theo dõi tiến độ."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Set up product offering: </strong>Create and configure your flower products and add variants if you have different size or color for the same product. You can also add an extra charges for specific options (e.g., +£2 for a\n"
+"            red tulip, +£10 for a medium bouquet)."
+msgstr ""
+"<strong>Thiết lập danh mục sản phẩm:</strong> Tạo và cấu hình các sản phẩm "
+"hoa của bạn, đồng thời thêm các biến thể nếu cùng một loại hoa có nhiều kích "
+"cỡ hoặc màu sắc khác nhau. Bạn cũng có thể thêm phụ phí cho một số lựa chọn "
+"cụ thể (VD: +2£ cho \n"
+"tulip đỏ, +10£ cho bó hoa cỡ vừa)."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Showcase your floral vision and offer: </strong>Configure your "
+"website to highlight your floral style, present your services and get new "
+"opportunities through a contact form."
+msgstr ""
+"<strong>Giới thiệu bộ sưu tập hoa và dịch vụ của bạn:</strong> Tùy chỉnh "
+"trang web để làm nổi bật phong cách thiết kế hoa, giới thiệu các dịch vụ và "
+"thu hút cơ hội mới qua biểu mẫu liên hệ."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>Take orders in Point of Sale</strong>: Open a register and process "
+"in-store purchases such as bouquets, flowers, cards, and more."
+msgstr ""
+"<strong>Nhận đơn hàng trong POS:</strong> Mở quầy và xử lý các giao dịch mua "
+"tại cửa hàng như bó hoa, hoa tươi, thiệp và nhiều mặt hàng khác."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "<strong>Use Case</strong>"
+msgstr "<strong>Trường hợp vận dụng</strong>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"<strong>You didn't import demo data?</strong> You can still do it. Go to "
+"<strong>Apps &gt; Industries &gt; Upgrade your Florist Package</strong> and "
+"check the related box."
+msgstr ""
+"<strong>Bạn chưa nhập dữ liệu demo?</strong> Đừng lo! Bạn vẫn có thể làm "
+"được bằng cách đi đến <strong>Ứng dụng &gt; Ngành &gt; Nâng cấp gói Tiệm hoa "
+"của bạn</strong> và đánh dấu vào ô liên quan."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Add the <strong>eCommerce </strong>features to extend your floral business."
+msgstr ""
+"Thêm tính năng <strong>Thương mại điện tử</strong> để mở rộng hoạt động kinh "
+"doanh hoa của bạn."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Add<strong> product categories</strong> to organize your point of sales and "
+"make your products easier to find during busy periods. (e.g. Bouquets, "
+"Flowers, Plants, Other,...)"
+msgstr ""
+"Thêm <strong>danh mục sản phẩm</strong> để sắp xếp POS của bạn và giúp dễ "
+"dàng tìm kiếm sản phẩm trong những thời điểm bận rộn (VD: Bó hoa, Hoa tươi, "
+"Cây cảnh, Khác,...)."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Also, create beautiful <strong>Quotation Templates</strong> for specific "
+"requests like wedding floral packages, making it faster and easier to send "
+"offers to clients."
+msgstr ""
+"Ngoài ra, hãy tạo các <strong>mẫu báo giá</strong> đẹp mắt cho những yêu cầu "
+"cụ thể như gói hoa cưới, giúp việc gửi báo giá cho khách hàng trở nên nhanh "
+"chóng và dễ dàng hơn."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Because: we can buy ourselves flowers! 💐"
+msgstr "Bởi vì: chúng ta có thể tự mua hoa cho chính mình! 💐"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "BloomWorks Floral Boutique"
+msgstr "Tiệm Hoa BloomWorks"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "BloomWorks&amp;nbsp;brings creativity and passion in every petal"
+msgstr "BloomWorks mang đến sự sáng tạo và đam mê trong từng cánh hoa"
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_2
+#: model:product.pricelist,name:florist.product_pricelist_2
+msgid "Bouquet"
+msgstr "Bó hoa"
+
+#. module: florist
+#: model_terms:product.template,public_description:florist.product_template_7
+msgid ""
+"Bright tulips to bring sunshine to any bouquet. Ideal for spring "
+"arrangements."
+msgstr ""
+"Những bông tulip rực rỡ làm bừng sáng mọi bó hoa. Lý tưởng cho các mẫu hoa "
+"mùa xuân."
+
+#. module: florist
+#: model:uom.uom,name:florist.uom_uom_30
+msgid "Bunch of 10"
+msgstr "Bó 10 bông"
+
+#. module: florist
+#: model:uom.uom,name:florist.uom_uom_31
+msgid "Bunch of 5"
+msgstr "Bó 5 bông"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"By uploading this module's demo data, your database has been filled with a "
+"few contacts."
+msgstr ""
+"Bằng cách tải lên dữ liệu demo của phân hệ này, cơ sở dữ liệu của bạn đã có "
+"sẵn một số liên hệ."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Camille Rose"
+msgstr "Camille Rose"
+
+#. module: florist
+#: model:pos.payment.method,name:florist.pos_payment_method_2
+msgid "Card"
+msgstr "Thẻ"
+
+#. module: florist
+#: model:pos.payment.method,name:florist.pos_payment_method_1
+msgid "Cash"
+msgstr "Tiền mặt"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "Contact us"
+msgstr "Liên hệ"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid ""
+"Contact us about anything related to our company or services.<br/>\n"
+"                                    We'll do our best to get back to you as soon as possible."
+msgstr ""
+"Hãy liên hệ khi bạn gặp bất cứ vấn đề nào liên quan đến công ty hoặc dịch vụ "
+"của chúng tôi.<br/>\n"
+"                                    Chúng tôi sẽ cố gắng phản hồi trong thời "
+"gian sớm nhất."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Creativity"
+msgstr "Sáng tạo"
+
+#. module: florist
+#: model:pos.payment.method,name:florist.pos_payment_method_3
+msgid "Customer Account"
+msgstr "Tài khoản khách hàng"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_19
+msgid "Delivery & Setup"
+msgstr "Giao hàng & Bố trí"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Discover more about Odoo by diving into our"
+msgstr "Khám phá thêm về Odoo bằng cách tìm hiểu"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Do You Want to Go Further?"
+msgstr "Bạn có muốn tiến xa hơn không?"
+
+#. module: florist
+#: model:project.task.type,name:florist.project_task_type_3
+msgid "Done"
+msgstr "Hoàn thành"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_16
+msgid "Dry Flowers Bouquet"
+msgstr "Bó hoa khô"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Easily handle your accounting with the integrated <strong>Accounting "
+"App</strong>."
+msgstr ""
+"Dễ dàng quản lý nghiệp vụ kế toán của bạn với <strong>Ứng dụng Kế toán</"
+"strong> tích hợp."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Easily process in-store purchases and offer flexible payment options."
+msgstr ""
+"Dễ dàng xử lý các giao dịch mua hoa tại tiệm và cung cấp nhiều hình thức "
+"thanh toán linh hoạt."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Easily turn event requests from Website into beautiful floral creations by "
+"creating projects"
+msgstr ""
+"Dễ dàng biến các yêu cầu sự kiện từ Trang web thành những tác phẩm hoa tuyệt "
+"đẹp bằng cách tạo dự án."
+
+#. module: florist
+#: model:project.project,name:florist.project_project_1
+msgid "Emily & Paul Wedding"
+msgstr "Đám cưới Emily & Paul"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Ensure you have fresh flowers at all times."
+msgstr "Đảm bảo hoa của bạn luôn tươi mới."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Event Creator&amp;nbsp;"
+msgstr "Nhà sáng tạo sự kiện"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Every customer is at the center of what we do"
+msgstr "Mỗi khách hàng đều là trung tâm trong mọi hoạt động của chúng tôi"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Excellence"
+msgstr "Tuyệt vời"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Floral Designs for Life’s Special Events&amp;nbsp;"
+msgstr "Thiết kế hoa cho những dịp đặc biệt trong cuộc sống"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Florist"
+msgstr "Tiệm hoa"
+
+#. module: florist
+#: model:hr.job,name:florist.hr_job_2
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Flower Shop Director"
+msgstr "Quản lý tiệm hoa"
+
+#. module: florist
+#: model:hr.department,name:florist.hr_department_2
+#: model:hr.job,name:florist.hr_job_1
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Flower Shop Sales Assistant"
+msgstr "Trợ lý bán hoa"
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_1
+msgid "Flowers"
+msgstr "Hoa tươi"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Flowers for Every Moment"
+msgstr "Hoa tươi cho mọi khoảnh khắc"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "Follow us"
+msgstr "Theo dõi chúng tôi"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"Founded by flower lovers for flower lovers, BloomWorks is your neighborhood "
+"florist with a flair for elegance. We believe every flower has a story to "
+"tell, and we're here to help you express it. Whether it’s a gift, a wedding,"
+" or a workspace refresh, we craft each arrangement with heart and soul."
+msgstr ""
+"Được sáng lập bởi những tâm hồn yêu hoa dành cho những trái tim yêu hoa, "
+"BloomWorks là tiệm hoa mang phong cách tinh tế và thanh lịch. Chúng tôi tin "
+"rằng mỗi bông hoa đều mang một câu chuyện riêng, và chúng tôi ở đây để giúp "
+"bạn kể câu chuyện ấy. Dù là một món quà, một lễ cưới hay để làm mới không "
+"gian làm việc, mỗi bó hoa của chúng tôi đều được tạo nên bằng cả trái tim và "
+"tâm huyết."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Get to know us"
+msgstr "Tìm hiểu về chúng tôi"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_15
+msgid "Gift Card"
+msgstr "Thẻ quà tặng"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Hugo Petal"
+msgstr "Hugo Petal"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "I can buy myself flowers.&amp;nbsp;"
+msgstr "Tôi có thể tự mua hoa cho mình."
+
+#. module: florist
+#: model:project.task.type,name:florist.project_task_type_2
+msgid "In Progress"
+msgstr "Đang thực hiện"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_10
+msgid "Iris"
+msgstr "Iris"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Lily Scott"
+msgstr "Lily Scott"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Link the \"Contact Us\" button on your website’s contact form to "
+"automatically <strong>create an opportunity </strong>in your CRM."
+msgstr ""
+"Liên kết nút \"Liên hệ\" trên biểu mẫu liên hệ của trang web để tự động "
+"<strong>tạo cơ hội</strong> trong CRM của bạn."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Event Requests and Deliver Floral Success"
+msgstr "Quản lý yêu cầu sự kiện và mang đến thành công rực rỡ với hoa"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Opportunities and Handle Tailor-Made Orders"
+msgstr "Quản lý cơ hội và xử lý đơn hàng theo yêu cầu"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Purchases"
+msgstr "Quản lý đơn mua hàng"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Manage Sales and Payments in Point of Sale"
+msgstr "Quản lý Bán hàng và Thanh toán tại POS."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Odoo is entirely integrated into an App. Download it to turn your phone into"
+" a tool to manage your entire workflow."
+msgstr ""
+"Odoo được tích hợp hoàn toàn vào một ứng dụng. Tải xuống và biến chiếc điện "
+"thoại của bạn thành một công cụ quản lý toàn bộ hoạt động kinh doanh."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Odoo offers endless customization possibilities for your flower business:"
+msgstr ""
+"Odoo mang đến vô số khả năng tùy chỉnh cho hoạt động kinh doanh hoa của bạn:"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Of course, this is just an overview of the features included in this "
+"package. Feel free to add new apps, delete/modify demo data, and test "
+"everything around!"
+msgstr ""
+"Tất nhiên, đây chỉ là thông tin tổng quan về những tính năng có trong gói "
+"này. Hãy thoải mái thêm ứng dụng mới, xóa/sửa đổi dữ liệu demo và kiểm thử "
+"các chức năng!"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Organize flower workshops to engage with customers using the <strong>Events "
+"App</strong>."
+msgstr ""
+"Tổ chức các workshop cắm hoa để gắn kết với khách hàng bằng <strong>ứng dụng "
+"Sự kiện</strong>."
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_3
+msgid "Other"
+msgstr "Khác"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Passion for Service"
+msgstr "Đam mê phục vụ"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_6
+msgid "Peonies"
+msgstr "Mẫu đơn"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Schedule a demo"
+msgstr "Lên lịch một buổi demo"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_11
+msgid "Seasonal Bouquet (Mixed Flowers)"
+msgstr "Bó hoa theo mùa (Hoa hỗn hợp)"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Set up recurring delivery services for offices or homes, such as a weekly "
+"bouquet delivery, with the <strong>Subscriptions App</strong>."
+msgstr ""
+"Thiết lập dịch vụ giao hoa định kỳ cho văn phòng hoặc gia đình, chẳng hạn "
+"như giao bó hoa hàng tuần, với <strong>ứng dụng Đăng ký</strong>."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Set up<strong> pricelists</strong> to manage promotions easily, like "
+"offering <strong>15% off all bouquets for Mother’s &amp; Father's "
+"Day</strong> or other seasonal events."
+msgstr ""
+"Thiết lập <strong>bảng giá</strong> để dễ dàng quản lý các chương trình "
+"khuyến mại, chẳng hạn như <strong>giảm 15% cho tất cả bó hoa nhân dịp Ngày "
+"của Mẹ, Ngày của Cha</strong> hoặc các sự kiện theo mùa khác."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.contactus
+msgid "Submit"
+msgstr "Gửi"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_9
+msgid "Sunflower"
+msgstr "Hướng dương"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "Sustainability"
+msgstr "Sustainability"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_17
+msgid "Table Centerpieces"
+msgstr "Hoa trang trí bàn"
+
+#. module: florist
+#: model:project.project,label_tasks:florist.project_project_1
+msgid "Tasks"
+msgstr "Nhiệm vụ"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"The package includes the Point of Sale (POS) app for handling in-store purchases, the Sales app for managing quotations and orders, the Website to showcase your floral vision and the Project app to track tasks and deadlines for specific\n"
+"        event requests. Whether you're creating a seasonal bouquet for a gift or planning floral arrangements for a wedding, Odoo helps you stay organized and deliver beautiful results to your clients."
+msgstr ""
+"Gói phần mềm bao gồm ứng dụng POS để xử lý các giao dịch mua hàng trực tiếp "
+"tại tiệm, ứng dụng Bán hàng để quản lý báo giá và đơn hàng, Trang web để "
+"giới thiệu bộ sưu tập hoa của bạn, cùng ứng dụng Dự án để theo dõi các nhiệm "
+"vụ và thời hạn cho từng yêu cầu \n"
+"tổ chức sự kiện. Dù bạn đang bó một bó hoa theo mùa để làm quà hay lên kế "
+"hoạch chuẩn bị hoa trang trí đám cưới, Odoo sẽ giúp bạn sắp xếp công việc "
+"hiệu quả và mang đến những thành phẩm tuyệt đẹp cho khách hàng của mình."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"There are millions of other ways to adapt your Odoo setup to fit your "
+"business needs."
+msgstr ""
+"Có vô vàn cách khác nhau để tinh chỉnh Odoo cho phù hợp với nhu cầu kinh "
+"doanh của bạn."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"These all go free in your current subscription; feel free to explore! 🙃"
+msgstr ""
+"Tất cả đều miễn phí trong gói đăng ký hiện tại của bạn; hãy thoải mái khám "
+"phá! 🙃"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"This setup is perfect for florists who specialize in providing fresh flowers, customized bouquets, and event floral designs, catering to walk-in customers and fulfilling orders for occasions like weddings, birthday dinners, or corporate\n"
+"        events."
+msgstr ""
+"Thiết lập này lý tưởng cho các tiệm hoa chuyên cung cấp hoa tươi, bó hoa "
+"theo yêu cầu và thiết kế hoa cho sự kiện, phục vụ cả khách vãng lai lẫn các "
+"đơn đặt hàng cho những dịp đặc biệt như đám cưới, tiệc sinh nhật hay sự kiện "
+"\n"
+"công ty."
+
+#. module: florist
+#: model:project.task.type,name:florist.project_task_type_1
+msgid "To Do"
+msgstr "Việc cần làm"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Track stock in real-time, manage multiple storage locations, automate "
+"restocking, and monitor flowers freshness and avoid shortages with the "
+"<strong>Inventory App</strong>."
+msgstr ""
+"Theo dõi tồn kho theo thời gian thực, quản lý nhiều địa điểm lưu trữ, tự "
+"động bổ sung hàng và giám sát độ tươi của hoa để tránh thiếu hụt với "
+"<strong>ứng dụng Tồn kho</strong>."
+
+#. module: florist
+#: model:product.template,name:florist.product_template_7
+msgid "Tulips"
+msgstr "Tulip"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Use the <strong>Planning App</strong> to schedule your team’s shifts, "
+"ensuring the right staffing for busy event days."
+msgstr ""
+"Sử dụng ứng dụng <strong>Kế hoạch</strong> để lên lịch ca làm cho đội ngũ "
+"của bạn, đảm bảo nhân sự phù hợp vào những ngày sự kiện bận rộn."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Use the <strong>Sales Reporting</strong> to analyze flower sales trends "
+"around major events like Valentine's Day, Mother's Day, Father's Day, or "
+"during summer wedding seasons."
+msgstr ""
+"Sử dụng <strong>báo cáo bán hàng</strong> để phân tích xu hướng mua hoa "
+"quanh các dịp lớn như Lễ Tình nhân, Ngày của Mẹ, Ngày của Cha hoặc mùa cưới "
+"vào mùa hè."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"Use the chatter of a Purchase Order to communicate with the vendor about a "
+"specific delivery and post a picture if something is missing compared to "
+"what was ordered."
+msgstr ""
+"Sử dụng cửa sổ trò chuyện trong Đơn mua hàng để trao đổi với nhà cung cấp về "
+"một lần giao hàng cụ thể và đăng hình ảnh nếu có mặt hàng bị thiếu so với "
+"đơn đã đặt."
+
+#. module: florist
+#: model:product.template,name:florist.product_template_18
+msgid "Venue Floral Design"
+msgstr "Thiết kế hoa cho địa điểm sự kiện"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid ""
+"We are a team of passionate people whose goal is to improve everyone's life "
+"through disruptive products. We build great products to solve your business "
+"problems. Our products are designed for small to medium size companies "
+"willing to optimize their performance."
+msgstr ""
+"Chúng tôi là một đội ngũ gồm những cá nhân đam mê với mục tiêu cải thiện "
+"cuộc sống của mọi người thông qua các sản phẩm đột phá. Chúng tôi tạo ra "
+"những sản phẩm tuyệt vời để giải quyết các vấn đề kinh doanh của bạn. Sản "
+"phẩm của chúng tôi được thiết kế cho các công ty vừa và nhỏ sẵn sàng tối ưu "
+"hóa hiệu suất làm việc của họ."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"We are committed to quality at every step: from the first bud to the final "
+"arrangement.&amp;nbsp;<br/>"
+msgstr ""
+"Chúng tôi cam kết chất lượng trong từng bước: từ nụ hoa đầu tiên đến sản "
+"phẩm hoàn thiện cuối cùng.<br/>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"We design unique floral arrangements that capture the personality of every "
+"client and every occasion.&amp;nbsp;<br/>"
+msgstr ""
+"Chúng tôi thiết kế những mẫu hoa độc đáo, thể hiện cá tính riêng của từng "
+"khách hàng và từng dịp đặc biệt.<br/>"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid ""
+"We partner with local and seasonal growers to promote eco-friendly, fresh "
+"flower sourcing.&amp;nbsp;<br/>"
+msgstr ""
+"Chúng tôi hợp tác với các nhà vườn địa phương và theo mùa để mang đến nguồn "
+"hoa tươi thân thiện với môi trường.<br/>"
+
+#. module: florist
+#: model:pos.category,name:florist.pos_category_4
+msgid "Wedding"
+msgstr "Đám cưới"
+
+#. module: florist
+#: model:product.template,name:florist.product_template_12
+msgid "Wedding Bouquet"
+msgstr "Bó hoa cưới"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Welcome to the <strong>Odoo Florist Package</strong>!"
+msgstr "Chào mừng bạn đến với <strong>gói Odoo Tiệm hoa</strong>!"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "Would you like to discuss your Odoo setup with us or go even further?"
+msgstr ""
+"Bạn có muốn thảo luận với chúng tôi về thiết lập Odoo của mình hoặc tìm hiểu "
+"cụ thể hơn không?"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"You can access every installed App in your Odoo database on your main "
+"dashboard."
+msgstr ""
+"Bạn có thể truy cập mọi ứng dụng đã cài đặt trong cơ sở dữ liệu Odoo trên "
+"bảng điều khiển của mình."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid ""
+"You should be able to execute the following flows to have an overview of "
+"various processes you can quickly execute with this package using Odoo."
+msgstr ""
+"Bạn sẽ có thể dùng thử các quy trình sau để có cái nhìn tổng quan về nhiều "
+"quy trình kinh doanh mà bạn có thể thực hiện nhanh chóng bằng gói này khi sử "
+"dụng Odoo."
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "academy"
+msgstr "khoá học"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "and"
+msgstr "và"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "blue flower with black background"
+msgstr "bông hoa xanh dương trên nền đen"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "documentation"
+msgstr "tài liệu"
+
+#. module: florist
+#: model:crm.tag,name:florist.crm_tag_1
+msgid "event"
+msgstr "sự kiện"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "green leafed plant clip art"
+msgstr "ảnh minh họa cây lá xanh"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "green leaves"
+msgstr "lá xanh"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.ir_ui_view_3407
+msgid "hello@mycompany.com"
+msgstr "support@openerp.vn"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "if you need help!"
+msgstr "nếu bạn cần trợ giúp!"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_6
+msgid "large"
+msgstr "large"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_5
+msgid "medium"
+msgstr "medium"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "orange flower under blue sky during daytime"
+msgstr "bông hoa màu cam dưới bầu trời xanh vào ban ngày"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_2
+msgid "purple"
+msgstr "purple"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "purple flower under blue sky during daytime"
+msgstr "bông hoa tím dưới bầu trời xanh vào ban ngày"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "purple, white, and pink floral painting"
+msgstr "bức tranh hoa màu tím, trắng và hồng"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_3
+msgid "red"
+msgstr "red"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.welcome_article_body
+msgid "request a demo"
+msgstr "đặt lịch demo"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_4
+msgid "small"
+msgstr "small"
+
+#. module: florist
+#: model:crm.tag,name:florist.crm_tag_2
+msgid "wedding"
+msgstr "wedding"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "white flowers in macro shot"
+msgstr "hình cận cảnh hoa trắng"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "white-and-brown sunflower field during daytime"
+msgstr "cánh đồng hoa hướng dương trắng và nâu vào ban ngày"
+
+#. module: florist
+#: model:product.attribute.value,name:florist.product_attribute_value_1
+msgid "yellow"
+msgstr "vàng"
+
+#. module: florist
+#: model_terms:ir.ui.view,arch_db:florist.homepage
+msgid "yellow and red flower under blue sky during daytime"
+msgstr "bông hoa vàng và đỏ dưới bầu trời xanh vào ban ngày"

@@ -1,0 +1,1231 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * art_craft
+#
+# Translators:
+# Thi Huong Nguyen, 2024
+# Wil Odoo, 2024
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~17.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-08 13:35+0000\n"
+"PO-Revision-Date: 2025-09-16 03:00+0000\n"
+"Last-Translator: \"Dylan Kiss (dyki)\" <dyki@odoo.com>\n"
+"Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-19/"
+"art_craft/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.12.2\n"
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_23
+msgid ""
+"\n"
+"            Acrylic Kit:\n"
+"            1) Heavy Cartridge Mix Media 300 gsm paper pack of 20 A5\n"
+"            2) Heavy Cartridge Mix Media 300 gsm paper pack of 20 A4\n"
+"            3) Stationerie Artists’ Canvas Board 8”x10”\n"
+"            4) Stationerie Artists’ Canvas Board 10”x12”\n"
+"            5) Stationerie Homemade Gloss Varnish 90ml\n"
+"            6) Stationerie Medium Wooden Palette (14.5×7.5)\n"
+"            7) Stationerie Professional Handmade Flat Set Of 8 Hog White\n"
+"            (0 1 2 4 6 8 10 12)\n"
+"            8) Stationerie 2” Hog White Wash Inch Brush\n"
+"            9) Stationerie Palette Knife (Sizes May Differ)\n"
+"        "
+msgstr ""
+"\n"
+"            Bộ Acrylic:\n"
+"1) Tập giấy Heavy Cartridge Mix Media 300 gsm gồm 20 tờ A5\n"
+"2) Tập giấy Heavy Cartridge Mix Media 300 gsm gồm 20 tờ A4\n"
+"3) Bảng vẽ vải canvas Stationerie 8”x10”\n"
+"4) Bảng vẽ vải canvas Stationerie 10”x12”\n"
+"5) Véc ni bóng tự làm Stationerie 90ml\n"
+"6) Bảng màu gỗ cỡ trung Stationerie (14,5×7,5)\n"
+"7) Bộ 8 cọ dẹt thủ công chuyên nghiệp Stationerie\n"
+"(0 1 2 4 6 8 10 12)\n"
+"8) Cọ 2” Hog White Wash Inch Stationerie\n"
+"9) Phay bảng màu Stationerie (Kích thước có thể khác nhau)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_21
+msgid ""
+"\n"
+"            Condition For Online sales\n"
+"            - This is saleable from physical store only. For that You need to contact Us.\n"
+"\n"
+"            Assigned Title: Radha and Krishna with Female Attendants and Musicians\n"
+"            Date: c.1800\n"
+"            Place of Origin: Rajasthan, India\n"
+"            Medium: Watercolour on paper\n"
+"            Dimensions: Visible image: H. 33 cm, W. 28 cm; Frame: H. 38 cm, W. 32 cm\n"
+"            Department: Pre-Modern Art\n"
+"        "
+msgstr ""
+"\n"
+"            Điều kiện bán hàng online\n"
+"- Chỉ bán tại cửa hàng vật lý. Để biết thêm thông tin, vui lòng liên hệ với "
+"chúng tôi\n"
+"\n"
+"Tên tác phẩm: Radha và Krishna cùng những người hầu và nhạc công nữ\n"
+"Ngày: khoảng năm 1800\n"
+"Nơi xuất xứ: Rajasthan, Ấn Độ\n"
+"Chất liệu: Màu nước trên giấy\n"
+"Kích thước: Hình ảnh rõ ràng: Cao 33 cm, Rộng 28 cm; Khung: Cao 38 cm, Rộng "
+"32 cm\n"
+"Bộ phận: Nghệ thuật tiền hiện đại\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_18
+msgid ""
+"\n"
+"            Condition For Online sales\n"
+"            - This is saleable from physical store only. For that You need to contact Us.\n"
+"\n"
+"            Assigned Title:Manorath Painting\n"
+"            Artist:Khubiram Gopilal, Indian, 1891-1970\n"
+"            Date:c.1944\n"
+"            Place of Origin:Nathdwara, Rajasthan, India\n"
+"            Medium:Opaque natural pigments and photograph cut-outs on paper\n"
+"            Dimensions: Image: H. 40.5 cm, W. 53 cm\n"
+"        "
+msgstr ""
+"\n"
+"            Điều kiện bán hàng online\n"
+"- Chỉ bán tại cửa hàng vật lýế. Để biết thêm thông tin, vui lòng liên hệ với "
+"chúng tôi\n"
+"\n"
+"Tên tác phẩm: Tranh Manorath\n"
+"Nghệ sĩ: Khubiram Gopilal, người Ấn Độ, 1891-1970\n"
+"Ngày: khoảng năm 1944\n"
+"Nơi xuất xứ: Nathdwara, Rajasthan, Ấn Độ\n"
+"Chất liệu: Sắc tố tự nhiên mờ đục và ảnh cắt dán trên giấy\n"
+"Kích thước: Hình ảnh: Cao 40,5 cm, Rộng 53 cm\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_20
+msgid ""
+"\n"
+"            Condition For Online sales\n"
+"            - This is saleable from physical store only. For that You need to contact Us.\n"
+"\n"
+"            Primary Title: Naidu\n"
+"            Artist: Anand Gadapa\n"
+"            Date: 2008\n"
+"            Place of Origin: India\n"
+"            Medium: Watercolour on paper\n"
+"            Dimensions:Image: H. 72.3 cm, W. 63.5 cm\n"
+"            Department:Modern & Contemporary Art\n"
+"        "
+msgstr ""
+"\n"
+"            Điều kiện bán hàng online\n"
+"- Chỉ bán tại cửa hàng vật lý. Để biết thêm thông tin, vui lòng liên hệ với "
+"chúng tôi.\n"
+"\n"
+"Tên chính: Naidu\n"
+"Nghệ sĩ: Anand Gadapa\n"
+"Ngày: 2008\n"
+"Nơi xuất xứ: Ấn Độ\n"
+"Chất liệu: Màu nước trên giấy\n"
+"Kích thước: Hình ảnh: Cao 72,3 cm, Rộng 63,5 cm\n"
+"Bộ phận: Nghệ thuật hiện đại và đương đại\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_19
+msgid ""
+"\n"
+"            Condition For Online sales\n"
+"            - This is saleable from physical store only. For that You need to contact Us.\n"
+"        "
+msgstr ""
+"\n"
+"            Điều kiện bán hàng online\n"
+"- Chỉ bán tại cửa hàng vật lý. Để biết thêm thông tin, vui lòng liên hệ với "
+"chúng tôi.\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_11
+msgid ""
+"\n"
+"            Digitally printed cotton fabric\n"
+"\n"
+"            Size: 16 x 4 x 15 inches\n"
+"            Material: Cotton\n"
+"            Product Code: DP TOTE\n"
+"\n"
+"            Inspired by: Brocade Pichwai Fragment (c.1850)\n"
+"        "
+msgstr ""
+"\n"
+"            Vải cotton in kỹ thuật số\n"
+"\n"
+"Kích thước: 16 x 4 x 15 inch\n"
+"Chất liệu: Cotton\n"
+"Mã sản phẩm: DP TOTE\n"
+"\n"
+"Lấy cảm hứng từ: Vải Brocade Pichwai (khoảng năm 1850)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_12
+msgid ""
+"\n"
+"            Lightweight Travel Bag\n"
+"\n"
+"            Size: Large 15 x 4.5 x 20.5 inches , Small 9.5 x 4.5 x 15\n"
+"            Material: Pongee\n"
+"            Product Code: PK CB/L , PK CB/S\n"
+"\n"
+"            Inspired by: Japanese Patchwork Jacket (late 19th - early 20th century)\n"
+"        "
+msgstr ""
+"\n"
+"            Túi du lịch nhẹ\n"
+"\n"
+"Kích thước: Lớn 15 x 4,5 x 20,5 inch, Nhỏ 9,5 x 4,5 x 15\n"
+"Chất liệu: Pongee\n"
+"Mã sản phẩm: PK CB/L, PK CB/S\n"
+"\n"
+"Lấy cảm hứng từ: Áo chắp vá của Nhật Bản (cuối thế kỷ 19 - đầu thế kỷ 20)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_22
+msgid ""
+"\n"
+"            Name : Set Of 5 Modern Art , 3d Scenery Wall Painting for Living Room Large Size with Frames for Wall Decor and Home Decoration, Hotel, Office ( 75 CM X 43 CM)\n"
+"            Material : MDF Wood\n"
+"            Type : Painting\n"
+"            Print or Pattern Type : Abstract\n"
+"            Frame Type : Framed\n"
+"            Paint Type : Acrylic\n"
+"            Product Length : 30.5 Inch\n"
+"            Product Height : 18 Inch\n"
+"            Product Breadth : 0.5 Inch\n"
+"            Net Quantity (N) : 5\n"
+"            Country of Origin : India\n"
+"        "
+msgstr ""
+"\n"
+"            Tên: Bộ 5 bức tranh nghệ thuật hiện đại, tranh tường phong cảnh "
+"3D cho phòng khách cỡ lớn có khung để trang trí tường và trang trí nhà cửa, "
+"khách sạn, văn phòng (75 CM X 43 CM)\n"
+"Chất liệu: Gỗ MDF\n"
+"Loại: Tranh\n"
+"Loại in hoặc họa tiết: Trừu tượng\n"
+"Loại khung: Có khung\n"
+"Loại sơn: Acrylic\n"
+"Chiều dài sản phẩm: 30,5 inch\n"
+"Chiều cao sản phẩm: 18 inch\n"
+"Chiều rộng sản phẩm: 0,5 inch\n"
+"Khối lượng tịnh (N): 5\n"
+"Nước xuất xứ: Ấn Độ\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_24
+msgid ""
+"\n"
+"            Number of Paint Shades: 36\n"
+"            Quantity: 36 ml\n"
+"            Paint Medium: Acrylic Color\n"
+"            Container Type: Tube\n"
+"            Set of 36\n"
+"        "
+msgstr ""
+"\n"
+"            Số lượng màu sơn: 36\n"
+"Số lượng: 36 ml\n"
+"Chất liệu sơn: Màu Acrylic\n"
+"Loại hộp đựng: Ống\n"
+"Bộ 36\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_13
+msgid ""
+"\n"
+"            Rectangular tray with faux suede backing\n"
+"\n"
+"            Size: Large 18.5 x 12.5 inches , Small 12.5 x 9 inches\n"
+"            Material: Acrylic\n"
+"            Product Code: WP T18 , WP T12\n"
+"\n"
+"            Inspired by: Painted Fabric by Jayashree Chakravarty (early 1990s)\n"
+"        "
+msgstr ""
+"\n"
+"            Khay hình chữ nhật có lớp lót bằng da lộn giả\n"
+"\n"
+"Kích thước: Lớn 18,5 x 12,5 inch, Nhỏ 12,5 x 9 inch\n"
+"Chất liệu: Acrylic\n"
+"Mã sản phẩm: WP T18, WP T12\n"
+"\n"
+"Lấy cảm hứng từ: Vải sơn của Jayashree Chakravarty (đầu những năm 1990)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_16
+msgid ""
+"\n"
+"            Set of 6 Acrylic Coasters in 6 designs\n"
+"\n"
+"            Size: 3.5 x 3.5 inches\n"
+"            Material: Acrylic\n"
+"            Product Code: PXL CO/17\n"
+"            Inspired by: Brocade Sari (20th century)\n"
+"        "
+msgstr ""
+"\n"
+"            Bộ 6 miếng lót cốc Acrylic với 6 kiểu dáng\n"
+"\n"
+"Kích thước: 3,5 x 3,5 inch\n"
+"Chất liệu: Acrylic\n"
+"Mã sản phẩm: PXL CO/17\n"
+"Lấy cảm hứng từ: Brocade Sari (thế kỷ 20)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_14
+msgid ""
+"\n"
+"            Set of 6 Coasters in 6 designs\n"
+"\n"
+"            Size: 3.5 x 3.5 inches\n"
+"            Material: Acrylic\n"
+"            Product Code: WP CO\n"
+"            Inspired by: Drawing by Jogen Chowdhry (After 2000)\n"
+"        "
+msgstr ""
+"\n"
+"            Bộ 6 miếng lót cốc với 6 kiểu dáng\n"
+"\n"
+"Kích thước: 3,5 x 3,5 inch\n"
+"Chất liệu: Acrylic\n"
+"Mã sản phẩm: WP CO\n"
+"Lấy cảm hứng từ: Bản vẽ của Jogen Chowdhry (Sau năm 2000)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_10
+msgid ""
+"\n"
+"            Size: 15.5 x 19.5 inches , Handle Length 10 inches\n"
+"            Material: Pongee\n"
+"            Product Code: PK TOTE\n"
+"\n"
+"            Inspired by: Kashmir Jamawar Shawl (20th century)\n"
+"        "
+msgstr ""
+"\n"
+"            Kích thước: 15,5 x 19,5 inch, Chiều dài quai xách 10 inch\n"
+"Chất liệu: Pongee\n"
+"Mã sản phẩm: PK TOTE\n"
+"\n"
+"Lấy cảm hứng từ: Khăn choàng Kashmir Jamawar (thế kỷ 20)\n"
+"        "
+
+#. module: art_craft
+#: model:product.template,description_sale:art_craft.product_template_8
+msgid ""
+"\n"
+"        Made of virgin 200 GSM corrugated brown paper sections, hand-pasted\n"
+"        . Size: Large 18 × 8 × 14 inches , Small 12 × 5.5 × 9.5 inches\n"
+"        Material: Corrugated brown paper\n"
+"        Product Code: WPL NANDI , WPL NAN/S\n"
+"        . Inspired by: Nandi sculpture (20th century)\n"
+"        "
+msgstr ""
+"\n"
+"        Được làm từ các phần giấy nâu gợn sóng 200 GSM nguyên chất, dán bằng "
+"tay\n"
+". Kích thước: Lớn 18 × 8 × 14 inch, Nhỏ 12 × 5,5 × 9,5 inch\n"
+"Chất liệu: Giấy nâu gợn sóng\n"
+"Mã sản phẩm: WPL NANDI, WPL NAN/S\n"
+". Lấy cảm hứng từ: Tác phẩm điêu khắc Nandi (thế kỷ 20)\n"
+"        "
+
+#. module: art_craft
+#: model:loyalty.reward,description:art_craft.loyalty_reward_2
+msgid "10% on your order"
+msgstr "10% cho đơn hàng của bạn"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_5
+msgid "108X108"
+msgstr "108X108"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_16
+msgid "30x22"
+msgstr "30x22"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_18
+msgid "33x28"
+msgstr "33x28"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_19
+msgid "38x32"
+msgstr "38x32"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_8
+msgid "3D Corrugated Nandi"
+msgstr "Nandi gợn sóng 3D"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_22
+msgid "3d Scenery Wall Painting - Set Of 5 Modern Art"
+msgstr "Tranh treo tường phong cảnh 3D - Bộ 5 bức tranh nghệ thuật hiện đại"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_13
+msgid "40.5X51.3"
+msgstr "40.5X51.3"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_14
+msgid "40.5X53"
+msgstr "40.5X53"
+
+#. module: art_craft
+#: model:loyalty.reward,description:art_craft.loyalty_reward_3
+msgid "5% on your order"
+msgstr "5% cho đơn hàng của bạn"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_7
+msgid "60X108"
+msgstr "60X108"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_8
+msgid "60X90"
+msgstr "60X90"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_17
+msgid "72.5X63.5"
+msgstr "72.5X63.5"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_15
+msgid "88x66"
+msgstr "88x66"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_6
+msgid "91X108"
+msgstr "91X108"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "<b>Photoshoot / June 2021</b>"
+msgstr "<b>Nhiếp ảnh/Tháng 6 năm 2021</b>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "<b>Typographic collection / March 2021</b>"
+msgstr "<b>Bộ sưu tập typography/Tháng 3 năm 2021</b>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "<b>Want to discover more?</b>"
+msgstr "<b>Bạn muốn khám phá thêm?</b>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<i class=\"fa fa-1x fa-fw fa-envelope me-2\" data-bs-original-title=\"\" title=\"\" aria-describedby=\"tooltip697723\"/>\n"
+"                                                <span>artscrafts@example.com</span>"
+msgstr ""
+"<i class=\"fa fa-1x fa-fw fa-envelope me-2\" data-bs-original-title=\""
+"\" title=\"\" aria-describedby=\"tooltip697723\"/>\n"
+"                                                "
+"<span>artscrafts@example.com</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                                                <span class=\"o_force_ltr\">675 Avenue Of The Americas,New&amp;nbsp; &amp;nbsp;\n"
+"                                                    &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;York(US)&amp;nbsp;&amp;nbsp;10010\n"
+"                                                    • United States\n"
+"                                                </span>"
+msgstr ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+"                                                <span class=\"o_force_ltr\""
+">675 Avenue Of The Americas,New&amp;nbsp; &amp;nbsp;\n"
+"                                                    &amp;nbsp; &amp;nbsp; "
+"&amp;nbsp; &amp;nbsp;York(US)&amp;nbsp;&amp;nbsp;10010\n"
+"                                                    • Hoa Kỳ\n"
+"                                                </span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+"                                                <span class=\"o_force_ltr\">+1&amp;nbsp;(646) 259-3910</span>"
+msgstr ""
+"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+"                                                <span class=\"o_force_ltr\""
+">+1&amp;nbsp;(646) 259-3910</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<select class=\"form-select s_website_form_input\" name=\"Product\" id=\"optsta67awlb\" style=\"\">\n"
+"                                                                        <option value=\"None\" selected=\"selected\">None\n"
+"                                                                        </option>\n"
+"                                                                        <option value=\"Manorath Painting\">Manorath Painting</option>\n"
+"                                                                        <option value=\"A Girl\">A Girl</option>\n"
+"                                                                        <option value=\"Naidu Painting\">Naidu Painting</option>\n"
+"                                                                        <option value=\"Radha and Krishna with Female Attendants and Musicians\">Radha and Krishna with Female Attendants and Musicians</option>\n"
+"                                                                    </select>"
+msgstr ""
+"<select class=\"form-select s_website_form_input\" name=\"Product\" id="
+"\"optsta67awlb\" style=\"\">\n"
+"                                                                        "
+"<option value=\"Không\" selected=\"selected\">Không\n"
+"                                                                        "
+"</option>\n"
+"                                                                        "
+"<option value=\"Tranh Manorath\">Tranh Manorath</option>\n"
+"                                                                        "
+"<option value=\"Cô gái\">Cô gái</option>\n"
+"                                                                        "
+"<option value=\"Tranh Naidu\">Tranh Naidu</option>\n"
+"                                                                        "
+"<option value=\"Radha và Krishna cùng với những người hầu và nhạc công nữ\""
+">Radha và Krishna cùng những người hầu và nhạc công nữ</option>\n"
+"                                                                    </select>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Tiếp</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\"/>\n"
+"                                    <span class=\"visually-hidden\">Trước</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Company\n"
+"                                                                    </span>\n"
+"                                                                    <span class=\"s_website_form_mark\">*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Công ty\n"
+"                                                                    </span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email\n"
+"                                                                    </span>\n"
+"                                                                    <span class=\"s_website_form_mark\">*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Email\n"
+"                                                                    </span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name\n"
+"                                                                    </span>\n"
+"                                                                    <span class=\"s_website_form_mark\">*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Tên\n"
+"                                                                    </span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Số điện thoại</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Product\n"
+"                                                                    </span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Sản phẩm\n"
+"                                                                    </span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Question</span>\n"
+"                                                                    <span class=\"s_website_form_mark\">*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Câu hỏi</span>\n"
+"                                                                    <span class=\"s_website_form_mark\">*</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject\n"
+"                                                                    </span>\n"
+"                                                                    <span class=\"s_website_form_mark\">*</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Tiêu đề\n"
+"                                                                    </span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.report_saleorder_document_inherit
+msgid "<span>Image</span>"
+msgstr "<span>Hình ảnh</span>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"<strong>\n"
+"                                                            <font class=\"text-100 \" style=\"background-color: inherit;\">\n"
+"                                                                Welcome in Art world !!!\n"
+"                                                            </font>\n"
+"                                                        </strong>"
+msgstr ""
+"<strong>\n"
+"                                                            <font class="
+"\"text-100 \" style=\"background-color: inherit;\">\n"
+"                                                                Chào mừng "
+"bạn đến với thế giới Nghệ thuật!!!\n"
+"                                                            </font>\n"
+"                                                        </strong>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid "<strong><span class=\"fa fa-bullhorn me-2\"/>Note:</strong>"
+msgstr "<strong><span class=\"fa fa-bullhorn me-2\"/>Ghi chú:</strong>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"<strong><span class=\"fa fa-shopping-bag me-2\" data-bs-original-title=\"\" title=\"\" aria-describedby=\"tooltip68195\"/>Shop only open between:\n"
+"                                            </strong>"
+msgstr ""
+"<strong><span class=\"fa fa-shopping-bag me-2\" data-bs-original-title=\""
+"\" title=\"\" aria-describedby=\"tooltip68195\"/>Cửa hàng chỉ mở cửa trong:\n"
+"                                            </strong>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "<strong>Hand Crafts&amp;nbsp;</strong>"
+msgstr "<strong>Đồ Thủ Công&amp;nbsp;</strong>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid "<strong>The Arts and Crafts Shop</strong>"
+msgstr "<strong>Cửa hàng thủ công mỹ nghệ</strong>"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_19
+msgid "A Girl"
+msgstr "Cô gái"
+
+#. module: art_craft
+#: model:website.menu,name:art_craft.website_menu_9
+msgid "About Us"
+msgstr "Giới thiệu"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "About me"
+msgstr "Giới thiệu"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "About us"
+msgstr "Về chúng tôi"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_8
+#: model:product.public.category,name:art_craft.product_public_category_65
+msgid "Acrylic"
+msgstr "Acrylic"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_13
+msgid "Acrylic Tray"
+msgstr "Khay acrylic"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Aline Turner, CTO"
+msgstr "Aline Turner, CTO"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Aline is one of the iconic people in life who can say they love\n"
+"                                                        what they do. She mentors 100+ in-house developers and looks\n"
+"                                                        after the community of thousands of developers."
+msgstr ""
+"Aline là một trong những hình mẫu yêu mến công việc\n"
+"tiêu biểu trong cuộc sống. Cô ấy cố vấn cho hơn 100 nhà phát triển nội bộ "
+"và\n"
+"hỗ trợ cộng đồng hàng nghìn nhà phát triển."
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_1
+#: model:product.public.category,name:art_craft.product_public_category_40
+msgid "All"
+msgstr "Tất cả"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_9
+msgid "Aluminium - Mahatma Gandhi"
+msgstr "Nhôm - Mahatma Gandhi"
+
+#. module: art_craft
+#: model:product.pricelist,name:art_craft.product_pricelist_2
+msgid "B2B Pricelist"
+msgstr "Bảng giá B2B"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_10
+msgid "Bag - Shopping Bag with a Pouch"
+msgstr "Túi - Túi mua sắm kèm túi nhỏ"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_11
+msgid "Bag - Tote Bag"
+msgstr "Túi - Túi tote"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_12
+msgid "Bag - Travel Bag"
+msgstr "Túi - Túi du lịch"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_3
+#: model:product.public.category,name:art_craft.product_public_category_61
+msgid "Bags"
+msgstr "Túi"
+
+#. module: art_craft
+#: model:pos.payment.method,name:art_craft.pos_payment_method_1
+msgid "Cash"
+msgstr "Tiền mặt"
+
+#. module: art_craft
+#: model:account.journal,name:art_craft.cash
+msgid "Cash (Art Craft)"
+msgstr "Tiền mặt (Nghệ thuật thủ công)"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_9
+msgid "Coasters"
+msgstr "Đế lót cốc"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Contact me"
+msgstr "Liên hệ với tôi"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Contact me for a visit of my studio."
+msgstr "Hãy liên hệ để tham quan studio của tôi."
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Contact us"
+msgstr "Liên hệ"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"Contact us about anything related to our company or services.\n"
+"                                            <br/>\n"
+"                                            We'll do our best to get back to you as soon as possible."
+msgstr ""
+"Hãy liên hệ khi bạn gặp bất cứ vấn đề nào liên quan đến công ty hoặc dịch vụ "
+"của chúng tôi.<br/>\n"
+"                                    Chúng tôi sẽ cố gắng phản hồi trong thời "
+"gian sớm nhất."
+
+#. module: art_craft
+#: model:product.public.category,name:art_craft.product_public_category_62
+msgid "Costers"
+msgstr "Đế lót cốc"
+
+#. module: art_craft
+#: model:loyalty.program,portal_point_name:art_craft.loyalty_program_2
+#: model:loyalty.program,portal_point_name:art_craft.loyalty_program_3
+msgid "Coupon point(s)"
+msgstr "Điểm phiếu giảm giá"
+
+#. module: art_craft
+#: model:pos.payment.method,name:art_craft.pos_payment_method_7
+msgid "Credit card"
+msgstr "Thẻ"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_6
+msgid "Crockery"
+msgstr "Đồ gốm"
+
+#. module: art_craft
+#: model:pos.payment.method,name:art_craft.pos_payment_method_2
+msgid "Customer Account"
+msgstr "Tài khoản khách hàng"
+
+#. module: art_craft
+#: model:pos.payment.method,name:art_craft.pos_payment_method_8
+msgid "Debit Card"
+msgstr "Thẻ ghi nợ"
+
+#. module: art_craft
+#: model:product.pricelist,name:art_craft.product_pricelist_3
+msgid "Default Pricelist B2C"
+msgstr "Bảng giá B2C mặc định"
+
+#. module: art_craft
+#: model:product.attribute,name:art_craft.product_attribute_2
+msgid "Dimension"
+msgstr "Kích thước"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Discover"
+msgstr "Khám phá"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Discover more"
+msgstr "Tìm hiểu thêm"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Discover<br/>my works"
+msgstr "Khám phá<br/>tác phẩm của tôi"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_14
+msgid "Drawing Coasters - Set of 6"
+msgstr "Đế lót cốc vẽ tay - Bộ 6 chiếc"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_12
+msgid "Drawing coasters"
+msgstr "Đế lót cốc vẽ tay"
+
+#. module: art_craft
+#: model:ir.actions.server,name:art_craft.action_server_set_owner_for_consignemnt_purchase
+msgid "Execute Code"
+msgstr "Thực thi mã"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"Formerly a corporate accountant, I started a professional transition\n"
+"                                                    10 years ago."
+msgstr ""
+"Từng là một kế toán viên doanh nghiệp, tôi đã bắt đầu chuyển nghề nghiệp "
+"cách đây \n"
+"10 năm."
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Founder and chief visionary, Tony is the driving force behind\n"
+"                                                        the company. He loves\n"
+"                                                        to keep his hands full by participating in the development of\n"
+"                                                        the software,\n"
+"                                                        marketing, and customer experience strategies."
+msgstr ""
+"Là nhà sáng lập và có tầm nhìn xa trông rộng, Tony là động lực phát triển\n"
+"của công ty. Anh thích tạo sự bận rộn cho bản thân bằng cách tham gia phát "
+"triển phần mềm,\n"
+"marketing, và các chiến lược về trải nghiệm khách hàng."
+
+#. module: art_craft
+#: model:product.attribute,name:art_craft.product_attribute_4
+msgid "Frame"
+msgstr "Khung"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_6
+msgid "Gift Card"
+msgstr "Thẻ quà tặng"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_25
+msgid "Gold Membership - 10% off"
+msgstr "Thành viên hạng vàng - giảm 10%"
+
+#. module: art_craft
+#: model:loyalty.program,name:art_craft.loyalty_program_2
+msgid "Gold Membership Programme - 10% Off"
+msgstr "Chương trình thành viên hạng vàng - Giảm 10%"
+
+#. module: art_craft
+#: model:product.public.category,name:art_craft.product_public_category_42
+msgid "Handmade"
+msgstr "Đồ thủ công"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Here is a selection of my works, exhibited in my studio."
+msgstr ""
+"Đây là bộ sưu tập các tác phẩm do chính tay tôi tạo ra và trưng bày trong "
+"studio của mình."
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_10
+msgid "Historical art work"
+msgstr "Tác phẩm nghệ thuật lịch sử"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_7
+msgid "Home Decor"
+msgstr "Trang trí nhà cửa"
+
+#. module: art_craft
+#: model:product.public.category,name:art_craft.product_public_category_47
+msgid "Home decor"
+msgstr "Trang trí nhà cửa"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_2
+msgid "Homemade"
+msgstr "Đồ tự làm"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid ""
+"If you want buy the painting for that you need to come at store as\n"
+"                                            above mentioned time !!!\n"
+"                                            <br/>"
+msgstr ""
+"Nếu bạn muốn mua bức tranh đó, bạn cần đến cửa hàng vào thời gian\n"
+"đã nêu ở trên!!!\n"
+"                                            <br/>"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Iris Joe, CFO"
+msgstr "Iris Joe, CFO"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Iris, with her international experience, helps us easily\n"
+"                                                        understand the numbers and improves them. She is determined to\n"
+"                                                        drive success and delivers her professional acumen to bring the\n"
+"                                                        company to the next level."
+msgstr ""
+"Iris, với kinh nghiệm quốc tế của mình, giúp chúng tôi dễ dàng\n"
+"hiểu các con số và cải thiện chúng. Cô quyết tâm thúc đẩy\n"
+"thành công và thể hiện sự nhạy bén trong nghề nghiệp của mình\n"
+"để đưa công ty phát triển lên một tầm cao mới."
+
+#. module: art_craft
+#: model:ir.model.fields,field_description:art_craft.field_stock_picking_x_is_it_consignee
+#: model_terms:ir.ui.view,arch_db:art_craft.view_purchase_order_form_inherit
+msgid "Is Consignee"
+msgstr "Là người nhận hàng"
+
+#. module: art_craft
+#: model:ir.model.fields,field_description:art_craft.field_purchase_order_x_is_it_consignee
+msgid "Is consignee"
+msgstr "Là người nhận hàng"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "It's all about perception"
+msgstr "Tất cả đều hướng về nhận thức"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Learn more"
+msgstr "Tìm hiểu thêm"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Let yourself<br/>be transported"
+msgstr "Hãy để tâm hồn bạn <br/>bay bổng"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_18
+msgid "Manorath Painting"
+msgstr "Tranh Manorath"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_11
+#: model:product.public.category,name:art_craft.product_public_category_50
+msgid "Material"
+msgstr "Nguyên liệu/Máy móc"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Mich Stark, COO"
+msgstr "Mich Stark, COO"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Mich loves taking on challenges. With his multi-year experience\n"
+"                                                        as Commercial Director in the software industry, Mich has helped\n"
+"                                                        the company to get where it is today. Mich is among the best\n"
+"                                                        minds."
+msgstr ""
+"Mich rất thích thử thách. Với kinh nghiệm nhiều năm làm\n"
+"Giám đốc Thương mại, Mich đã giúp công ty có được vị trí như ngày\n"
+"hôm nay. Mich là một trong số những người tài giỏi nhất."
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid "Monday to Friday at 10Am - 7PM"
+msgstr "Thứ hai đến Thứ sáu từ 10h sáng - 7h tối"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_24
+msgid ""
+"Mont Marte Acrylic Colour Paint Set Signature 36pc x 36ml (Set of 36, "
+"Multicolor)"
+msgstr ""
+"Bộ sơn màu Acrylic Mont Marte Signature 36 chiếc x 36ml (Bộ 36 chiếc, nhiều "
+"màu)"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "More details"
+msgstr "Thêm thông tin"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_9
+msgid "Multi Print"
+msgstr "Nhiều hình in"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "My artistic process"
+msgstr "Quá trình nghệ thuật của tôi"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "My work"
+msgstr "Tác phẩm của tôi"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_20
+msgid "Naidu"
+msgstr "Naidu"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Next"
+msgstr "Tiếp theo"
+
+#. module: art_craft
+#: model:product.public.category,name:art_craft.product_public_category_63
+msgid "Others"
+msgstr "Khác"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_5
+#: model:product.public.category,name:art_craft.product_public_category_51
+msgid "Paintings"
+msgstr "Tranh"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Previous"
+msgstr "Trước đó"
+
+#. module: art_craft
+#: model:product.attribute,name:art_craft.product_attribute_3
+msgid "Print name"
+msgstr "In tên"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_21
+msgid "Radha and Krishna with Female Attendants and Musicians"
+msgstr "Radha và Krishna cùng những người hầu và nhạc công nữ"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_16
+msgid "Red Coasters - Set of 6"
+msgstr "Đế lót cốc đỏ - Bộ 6 chiếc"
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_11
+msgid "Red coasters"
+msgstr "Đế lót cốc màu đỏ"
+
+#. module: art_craft
+#: model:uom.uom,name:art_craft.uom_uom_28
+msgid "Set"
+msgstr "Cài đặt"
+
+#. module: art_craft
+#: model:base.automation,name:art_craft.automation_assign_owner_for_consignement_purchase
+msgid "Set Vendor Name in Assign Owner"
+msgstr "Chọn tên nhà cung cấp trong phần Chỉ định bên sở hữu"
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_26
+msgid "Silver Membership - 5% Off"
+msgstr "Thành viên hạng bạc - giảm 5%"
+
+#. module: art_craft
+#: model:loyalty.program,name:art_craft.loyalty_program_3
+msgid "Silver Membership Programme - 5% Off"
+msgstr "Chương trình thành viên hạng bạc - Giảm 5%"
+
+#. module: art_craft
+#: model:product.attribute,name:art_craft.product_attribute_1
+msgid "Size"
+msgstr "Kích thước"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Start with the customer – find out what they want and give it to\n"
+"                                                them."
+msgstr ""
+"Bắt đầu với khách hàng – tìm hiểu những gì họ muốn và mang đến cho họ\n"
+"điều đó."
+
+#. module: art_craft
+#: model:product.template,name:art_craft.product_template_23
+msgid "Stationerie Artists’ Acrylic Painting Kit Combo"
+msgstr "Combo bộ dụng cụ vẽ tranh acrylic nghệ sĩ Stationerie"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.contactus
+msgid "Submit"
+msgstr "Gửi"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"The choice of materials, colours are not insignificant, discover\n"
+"                                                    more about my artistic process."
+msgstr ""
+"Khâu lựa chọn vật liệu, màu sắc không hề đơn giản, hãy khám phá\n"
+"thêm về quá trình sáng tạo của tôi."
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid "Tony Fred, CEO"
+msgstr "Tony Fred, CEO"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"Transform your ideas into reality.\n"
+"                                            <br/>"
+msgstr ""
+"Biến ý tưởng thành hiện thực.\n"
+"                                            <br/>"
+
+#. module: art_craft
+#: model:uom.uom,name:art_craft.uom_uom_27
+msgid "Tray"
+msgstr ""
+
+#. module: art_craft
+#: model:pos.payment.method,name:art_craft.pos_payment_method_4
+msgid "UPI Pay"
+msgstr ""
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid "Vincam"
+msgstr "Vincam"
+
+#. module: art_craft
+#: model:pos.category,name:art_craft.pos_category_10
+msgid "Water Colours"
+msgstr "Màu nước"
+
+#. module: art_craft
+#: model:product.public.category,name:art_craft.product_public_category_66
+msgid "Water colour"
+msgstr "Màu nước"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Welcome to my online home. I invite you to come in, learn more about me\n"
+"                                                and my work, and stop to embrace the slow pleasure of art and beauty."
+msgstr ""
+"Chào mừng đến với ngôi nhà online của tôi. Xin mời bạn vào nhà để tìm hiểu "
+"thêm về tôi\n"
+"và công việc của tôi, đồng thời dừng lại để tận hưởng niềm hân hoan chậm rãi "
+"của nghệ thuật và cái đẹp."
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"Welcome to my online home. I invite you to come in, learn more about me and\n"
+"                                            my work, and stop to embrace the slow pleasure of art and beauty."
+msgstr ""
+"Chào mừng đến với ngôi nhà online của tôi. Xin mời bạn vào nhà để tìm hiểu "
+"thêm về tôi\n"
+"và công việc của tôi, đồng thời dừng lại để tận hưởng niềm hân hoan chậm rãi "
+"của nghệ thuật và cái đẹp."
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.about-us
+msgid ""
+"Write one or two paragraphs describing your product or services. To be\n"
+"                                                successful your content needs to be useful to your readers."
+msgstr ""
+"Viết một hoặc hai đoạn văn mô tả sản phẩm hoặc dịch vụ của bạn. Để\n"
+"thành công, nội dung của bạn cần phải hữu ích cho người đọc."
+
+#. module: art_craft
+#: model:product.attribute.value,name:art_craft.product_attribute_value_4
+msgid "XL"
+msgstr "XL"
+
+#. module: art_craft
+#: model_terms:ir.ui.view,arch_db:art_craft.homepage
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed because\n"
+"                                        you did not provided both a filter and a template to use.\n"
+"                                        <br/>"
+msgstr ""
+"Đoạn snippet động của bạn sẽ được hiển thị ở đây... Thông báo này được hiển "
+"thị vì\n"
+"bạn không cung cấp cả bộ lọc và mẫu để sử dụng.\n"
+"<br/>"

@@ -29,7 +29,10 @@ COPY --chown=root:root addons/ /usr/lib/python3/dist-packages/odoo/addons/
 
 
 # ── Módulos propios y raíces de addons adicionales ───────────────────────────
-COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
+# OJO: la imagen oficial declara VOLUME /mnt/extra-addons. Copiar los módulos ahí los deja
+# TAPADOS por un volumen anónimo (y Compose reutiliza el del contenedor anterior al recrear),
+# además de desaparecer si alguien monta un volumen vacío. Van a /opt/addons, que es del image.
+COPY --chown=odoo:odoo addons_custom/ /opt/addons/
 # (este proyecto no tiene raíces de addons adicionales)
 
 

@@ -1,1 +1,107 @@
 # Falsos positivos verificados a mano. Rutas RELATIVAS al repo (gitleaks dir . desde la raiz).
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_eg_edi_eta/tests/common.py:generic-api-key:29
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_es_edi_sii/demo/certificates/aeat_1234.p12:pkcs12-file:0
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_es_edi_tbai/demo/certificates/araba_1234.p12:pkcs12-file:0
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_es_edi_tbai/demo/certificates/gipuzkoa_Iz3np32024.p12:pkcs12-file:0
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_es_edi_tbai/demo/certificates/Bizkaia-IZDesa2021.p12:pkcs12-file:0
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_es_edi_tbai/models/res_company.py:generic-api-key:92
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_sa_edi/models/account_journal.py:generic-api-key:40
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_sa_edi/models/account_journal.py:generic-api-key:632
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_sa_edi/models/account_journal.py:generic-api-key:632
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_sa_edi/models/account_journal.py:generic-api-key:633
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_sa_edi/models/account_journal.py:generic-api-key:633
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/l10n_sa_edi/models/account_journal.py:generic-api-key:39
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_microsoft_event.py:generic-api-key:354
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:22
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:73
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:89
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:91
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:106
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:123
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:125
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:150
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:169
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:181
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:202
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:203
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:206
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:272
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:278
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/microsoft_calendar/tests/test_sync_microsoft2odoo.py:generic-api-key:280
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/payment_aps/tests/common.py:generic-api-key:42
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/payment_flutterwave/tests/common.py:generic-api-key:14
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/payment_flutterwave/tests/common.py:generic-api-key:37
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/payment_stripe/tests/common.py:stripe-access-token:13
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/payment_stripe/tests/common.py:generic-api-key:14
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/payment_stripe/tests/common.py:generic-api-key:15
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/point_of_sale/tools/posbox/overwrite_after_init/etc/ssl/private/nginx-cert.key:private-key:1
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/survey/tests/test_survey_ui_feedback.py:generic-api-key:179
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/survey/tests/test_survey_ui_certification.py:generic-api-key:16
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/test_mail/data/test_mail_data.py:generic-api-key:1303
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/test_website_slides_full/tests/test_ui_wslides.py:generic-api-key:68
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/web/static/src/views/fields/reference/reference_field.xml:generic-api-key:19
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website/tests/test_website_visitor.py:generic-api-key:292
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website/tests/test_website_visitor.py:generic-api-key:298
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_crm/tests/test_website_visitor.py:generic-api-key:27
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_crm/tests/test_website_visitor.py:generic-api-key:81
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_crm/tests/test_crm_lead_merge.py:generic-api-key:26
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_crm/tests/test_crm_lead_merge.py:generic-api-key:30
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_event_track/tests/test_website_visitor.py:generic-api-key:28
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_livechat/tests/test_ui.py:generic-api-key:14
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+addons/website_sale_autocomplete/tests/test_ui.py:generic-api-key:8
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+odoo/addons/base/tests/test_mail_examples.py:generic-api-key:249
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+odoo/addons/base/tests/test_mail.py:generic-api-key:868
+# codigo upstream de Odoo: material de prueba publico (certificados sandbox, fixtures)
+odoo/addons/base/tests/test_mail.py:generic-api-key:872

@@ -1,13 +1,16 @@
-# Hallazgos de secretos detectados durante el snapshot
+# Hallazgos de secretos del snapshot
 
-Ninguna credencial se ha versionado: los valores se sustituyeron por `REDACTED-BY-SNAPSHOT-POLICY`.
+Gate: `gitleaks dir . -c .gitleaks.toml` (politica versionada en el repo).
 
-| Archivo | Línea | Regla | Acción |
+| Archivo | Linea | Regla | Accion |
 |---|---|---|---|
-| `addons_custom/osynx_loan/controllers/facebook.py` | 8 | generic-api-key | REDACTED |
-| `addons_custom/osynx_loan/controllers/facebook.py` | 59 | generic-api-key | REDACTED |
+| - | - | - | sin hallazgos |
 
-## Acción requerida en el servidor de origen
+## Rutas allowlistadas (no son codigo propio)
 
-El valor real sigue en el árbol de producción (`/opt`). Rotarlo en el proveedor
-correspondiente y moverlo a `ir.config_parameter` o variable de entorno; nunca a código.
+`addons/`, `odoo/`, `patches/`, `/static/lib/`, `*.min.js`.
+
+## Accion en el servidor de origen
+
+Los valores reales siguen en `/opt`: rotarlos en el proveedor y moverlos a
+`ir.config_parameter` o variable de entorno, nunca a codigo.

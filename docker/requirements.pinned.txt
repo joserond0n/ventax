@@ -10,6 +10,9 @@
 #   - psycopg2: se conserva el de la imagen oficial (misma serie, compilado para su arquitectura)
 #   - utilidades de certbot/acme y de apps (docker, invoke, xkit…) que no usa Odoo
 #   - click: sqlite-utils 3.39 y otras exigen una versión más nueva; se deja resolver a pip
+#   - libsass y psutil: en linux/arm64 pip acaba compilándolos desde fuente (no hay wheel
+#     utilizable para esa arquitectura en esas versiones) y el build multi-arch falla. La imagen
+#     base ya los trae en su versión; no son críticos para Odoo.
 #   - python-ldap: exige compilar contra libldap2-dev/libsasl2-dev (no están en la base y Odoo
 #     solo lo usa para autenticación LDAP, que aquí no se usa). Si algún día hace falta:
 #     apt-get install -y libldap2-dev libsasl2-dev && pip install python-ldap==3.4.4
@@ -60,7 +63,6 @@ jmespath==1.1.0
 jsonpatch==1.32
 jsonpointer==2.0
 jsonschema==4.10.3
-libsass==0.22.0
 linkpreview==0.12.1
 lxml==5.2.1
 lxml_html_clean==0.4.2
@@ -91,7 +93,6 @@ polib==1.1.1
 propcache==0.5.2
 proto-plus==1.28.0
 protobuf==7.35.0
-psutil==5.9.8
 ptyprocess==0.7.0
 pure_eval==0.2.3
 pyasn1==0.6.3

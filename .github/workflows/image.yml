@@ -20,6 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      # El runner trae ~14 GB libres y aquí se construyen DOS arquitecturas de una imagen de ~4 GB.
+      # Sin esto el export falla con "no space left on device" al escribir las capas.
+      - name: Liberar espacio del runner
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL                       /usr/local/share/boost /usr/share/swift /opt/az /usr/lib/jvm 2>/dev/null || true
+          sudo apt-get clean
+          df -h /
       # QEMU permite construir arm64 desde un runner x86 sin runners ARM de pago.
       - uses: docker/setup-qemu-action@c7c53464625b32c7a7e944ae62b3e17d2b600130 # v3
         with:
@@ -42,5 +49,5 @@ jobs:
           tags: |
             ghcr.io/joserond0n/ventax:28
             ghcr.io/joserond0n/ventax:28-${{ github.sha }}
+          # Sin cache-to: con dos arquitecturas el caché local agota el disco del runner.
           cache-from: type=gha
-          cache-to: type=gha,mode=max

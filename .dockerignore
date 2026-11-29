@@ -1,5 +1,9 @@
-# El contexto de build es la raíz del repo; solo entra lo necesario.
+# El contexto de build es la raíz del repo: solo entra lo que la imagen necesita.
+# IMPORTANTE: el core va en el contexto (`odoo/` y `addons/`), si falta el build falla con
+# "/addons: not found". Cualquier raíz de addons adicional se añade aquí abajo.
 *
+!odoo/
+!addons/
 !addons_custom/
 !docker/
 !docker/Dockerfile
@@ -7,6 +11,8 @@
 !docker/requirements.txt
 **/__pycache__
 **/*.py[cod]
+**/*.pyo
 **/node_modules
 **/*.zip
 **/*.tar.gz
+**/*.tgz

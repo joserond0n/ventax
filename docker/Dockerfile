@@ -1,7 +1,10 @@
 # syntax=docker/dockerfile:1.7
-# Imagen personalizada VentaX 27 — Odoo 17.0 CE + módulos propios.
-# Construir desde la raíz del repositorio:
-#   docker build -f docker/Dockerfile -t ghcr.io/joserond0n/ventax:27 --build-arg ODOO_SERIES=17.0 .
+# Imagen personalizada VentaX 27 — Odoo 17.0 CE con el ÁRBOL COMPLETO del despliegue
+# (core `odoo/` + `addons/` + módulos propios), no solo los módulos.
+# Multi-arquitectura: la base `odoo:<serie>` existe para linux/amd64 y linux/arm64 y el core se copia
+# como código Python, así la MISMA imagen sirve en x86 y en ARM sin recompilar.
+#   docker build -f docker/Dockerfile -t ghcr.io/joserond0n/ventax:27 .
+#   docker buildx build --platform linux/amd64,linux/arm64 -f docker/Dockerfile -t ... --push .
 ARG ODOO_SERIES=17.0
 FROM odoo:${ODOO_SERIES}
 
@@ -15,8 +18,20 @@ RUN if ! command -v curl >/dev/null 2>&1; then \
       && rm -rf /var/lib/apt/lists/* ; \
     fi
 
-# Módulos propios del proyecto, tal como están en producción (sin venv, sin caché).
+# ── Core EXACTO del despliegue ───────────────────────────────────────────────
+# Se borra el core de la imagen oficial y se copia el del servidor: mismo código, mismos parches
+# de branding y mismas versiones de módulos base. Odoo es Python puro aquí, así que vale igual en
+# amd64 y arm64 (las extensiones compiladas viven en site-packages y vienen de la base oficial).
+RUN rm -rf /usr/lib/python3/dist-packages/odoo
+COPY --chown=root:root odoo/ /usr/lib/python3/dist-packages/odoo/
+# Módulos base de la serie (los 474-605 de `addons/`), junto a `odoo/addons/base`.
+COPY --chown=root:root addons/ /usr/lib/python3/dist-packages/odoo/addons/
+
+
+# ── Módulos propios y raíces de addons adicionales ───────────────────────────
 COPY --chown=odoo:odoo addons_custom/ /mnt/extra-addons/
+# (este proyecto no tiene raíces de addons adicionales)
+
 
 # Dependencias Python declaradas por los propios módulos.
 # INSTALL_EXTRA_REQUIREMENTS=0 permite una imagen mínima sin el stack de IA.
@@ -53,6 +68,8 @@ LABEL org.opencontainers.image.title="ghcr.io/joserond0n/ventax" \
       org.opencontainers.image.licenses="LGPL-3.0-or-later" \
       com.armultis.snapshot="ventax27-server" \
       com.armultis.odoo-series="17.0" \
-      com.armultis.snapshot-origin="/opt/ventax27/ventax27-server"
+      com.armultis.snapshot-origin="/opt/ventax27/ventax27-server" \
+      com.armultis.tree="full" \
+      org.opencontainers.image.architecture="${TARGETARCH}"
 
 EXPOSE 8069

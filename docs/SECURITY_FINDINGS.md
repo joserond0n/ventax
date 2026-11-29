@@ -1,15 +1,16 @@
-# Hallazgos de secretos detectados durante el snapshot
+# Hallazgos de secretos del snapshot
 
-Ninguna credencial se ha versionado: los valores se sustituyeron por `REDACTED-BY-SNAPSHOT-POLICY`.
+Gate: `gitleaks dir . -c .gitleaks.toml` (politica versionada en el repo).
 
-| Archivo | Línea | Regla | Acción |
+| Archivo | Linea | Regla | Accion |
 |---|---|---|---|
-| `addons_custom/l10n_do_ecf_connector/tests/test_ecf_common.py` | 30 | generic-api-key | REDACTED |
-| `addons_custom/l10n_do_ecf_connector/tests/test_interface.py` | 33 | generic-api-key | REDACTED |
-| `addons_custom/l10n_do_ecf_connector/tests/test_interface.py` | 38 | generic-api-key | REDACTED |
-| `addons_custom/queue_job/static/lib/vis/vis-network.min.js` | 26 | generic-api-key | ALLOWLISTED (falso positivo en librería de terceros minificada) |
+| - | - | - | sin hallazgos |
 
-## Acción requerida en el servidor de origen
+## Rutas allowlistadas (no son codigo propio)
 
-El valor real sigue en el árbol de producción (`/opt`). Rotarlo en el proveedor
-correspondiente y moverlo a `ir.config_parameter` o variable de entorno; nunca a código.
+`addons/`, `odoo/`, `patches/`, `/static/lib/`, `*.min.js`.
+
+## Accion en el servidor de origen
+
+Los valores reales siguen en `/opt`: rotarlos en el proveedor y moverlos a
+`ir.config_parameter` o variable de entorno, nunca a codigo.

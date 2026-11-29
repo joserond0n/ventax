@@ -25,5 +25,15 @@
   "docker_context": ".",
   "dockerfile": "docker/Dockerfile",
   "compose_file": "docker/docker-compose.yml",
-  "python_requirements": 0
+  "python_requirements": 0,
+  "tree": "full",
+  "core_included": true,
+  "core_addons_modules": 561,
+  "extra_addons_roots": [],
+  "addons_enterprise_note": "Excluido a propósito: código propietario de Odoo S.A.; el despliegue CE no lo carga.",
+  "image_model": "full-tree-overlay",
+  "platforms": [
+    "linux/amd64",
+    "linux/arm64"
+  ]
 }

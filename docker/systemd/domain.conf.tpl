@@ -1,6 +1,24 @@
 # Plantilla de server block por dominio. La rellena acme-dns-issue.sh sustituyendo __DOMAIN__.
 # Un fichero por certificado en /etc/nginx/conf.d/domains/, incluido desde nginx.conf.
 server {
+    listen 80;
+    server_name __DOMAIN__;
+
+    # Validación ACME por HTTP-01 (webroot). Va con ^~ para que gane al redirect a HTTPS.
+    # DNS-01 no la necesita; sirve para emitir/renovar cuando no haya API DNS disponible.
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/www/html;
+        allow all;
+        default_type "text/plain";
+        try_files $uri =404;
+    }
+
+    location / {
+        return 301 https://$host$request_uri;
+    }
+}
+
+server {
     listen 443 ssl http2;
     server_name __DOMAIN__;
 

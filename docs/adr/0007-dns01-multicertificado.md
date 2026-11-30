@@ -29,6 +29,36 @@ Cada certificado genera su propio `server` block en `/etc/nginx/conf.d/domains/<
 (plantilla `docker/systemd/domain.conf.tpl`), y `nginx -t` + `systemctl reload nginx` se ejecutan
 solo si la configuración es válida. `cert.sh list` muestra dominio, fecha de caducidad y server blocks.
 
+## Reto ACME por HTTP-01 (vía alternativa, ya cableada)
+
+Aunque el camino por defecto es DNS-01, nginx sirve el reto en las **tres** configuraciones
+(server `:80` base, server `:443` y cada server por dominio):
+
+```nginx
+location ^~ /.well-known/acme-challenge/ {
+    root /var/www/html;
+    allow all;
+    default_type "text/plain";
+    try_files $uri =404;
+}
+```
+
+`^~` es deliberado: gana al `return 301 https://…` que redirige el resto del tráfico, de modo que la
+validación funciona por HTTP sin exponer nada más. Medido: reto → **200 `text/plain`** con el contenido
+correcto; `/web/login` por HTTP → **301** a HTTPS, como debe.
+
+Con eso, `acme-dns-issue.sh <dominio> --http` (o `cert.sh issue <dominio> --http`) emite por webroot
+cuando no haya API DNS disponible. `--http` **no admite `--wildcard`** (los comodines exigen DNS-01) y
+el script lo rechaza en el acto.
+
+### Sobre el «token DNS»: no confundir dos cosas
+
+- El **reto** (token + valor del registro TXT) es único y efímero por solicitud. Lo calcula el cliente
+  ACME, lo publica por la API del proveedor, espera propagación, valida y **lo elimina**. Eso ocurre en
+  cada emisión y en cada renovación, sin intervención manual.
+- El **`CF_Token`** es la credencial persistente de la API del proveedor DNS, lo que permite escribir
+  y borrar ese TXT. No se genera por solicitud ni caduca con ella.
+
 ## Configuración
 
 ```dotenv

@@ -27,7 +27,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       openssl \
       procps less curl ca-certificates \
     && rm -rf /var/lib/apt/lists/* \
-    && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /etc/nginx/conf.d/domains /var/log/supervisor \
+    && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /etc/nginx/conf.d/domains /var/www/html/.well-known/acme-challenge /var/log/supervisor \
     && rm -f /etc/nginx/sites-enabled/default \
     && ssh-keygen -A
 

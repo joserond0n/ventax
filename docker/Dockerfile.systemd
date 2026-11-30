@@ -130,7 +130,7 @@ RUN printf '#!/bin/sh\nexec python3 /opt/odoo/odoo-bin "$@"\n' > /usr/local/bin/
         /usr/local/bin/entrypoint-systemd.sh /usr/local/bin/certs.sh /usr/local/bin/acme-setup.sh \
  && chmod 0600 /etc/ssh/sshd_config.d/10-ventax.conf \
  && ssh-keygen -A \
- && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /etc/nginx/conf.d/domains /var/log/nginx /var/log/odoo \
+ && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /etc/nginx/conf.d/domains /var/www/html/.well-known/acme-challenge /var/log/nginx /var/log/odoo \
  && rm -f /etc/nginx/sites-enabled/default \
  && printf 'PermitRootLogin yes\nPasswordAuthentication no\nKbdInteractiveAuthentication no\n' \
       > /etc/ssh/sshd_config.d/05-runtime.conf \

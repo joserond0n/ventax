@@ -16,10 +16,18 @@ Publicación: **2222→22**, **80→80**, **443→443**. Odoo (9800) y el websoc
 publican**: solo se alcanzan desde dentro del contenedor y la red de compose.
 
 **SSH root directo (`PermitRootLogin yes`) por decisión del propietario**, con entrada por clave
-pública. La contraseña NO se abre por defecto: `PasswordAuthentication` queda en `no` y solo pasa a
-`yes` si se arranca con `SSH_ALLOW_PASSWORD=1` **y** `ROOT_PASSWORD`, en cuyo caso el entrypoint
-ejecuta `chpasswd`. El entrypoint escribe esa decisión en `/etc/ssh/sshd_config.d/05-runtime.conf`,
-que sshd evalúa **antes** que `10-minivps.conf` (sshd usa el primer valor que encuentra).
+pública **y por contraseña**. Publicado en el **host como 9809 → 22 interno**.
+
+La contraseña de root **no se versiona**: vive en el `.env` (modo 600, ignorado por git) como
+`ROOT_PASSWORD`, y solo se aplica si `SSH_ALLOW_PASSWORD=1`; en ese caso el entrypoint ejecuta
+`chpasswd` y escribe `/etc/ssh/sshd_config.d/05-runtime.conf`, que sshd evalúa **antes** que
+`10-minivps.conf` (sshd usa el primer valor que encuentra). Con `SSH_ALLOW_PASSWORD=0`
+—el valor por defecto— la contraseña queda inerte y solo entra la clave.
+
+**Riesgo declarado:** con contraseña activa y el puerto en `0.0.0.0`, sshd queda expuesto a fuerza
+bruta. Mitigación pendiente si se mantiene: `fail2ban` en el contenedor, puerto no estándar (ya:
+9809), y restringir el origen en el host. La contraseña solo se cambia en el `.env` + `docker compose
+up -d --force-recreate`.
 
 Imagen publicada aparte como **`ghcr.io/joserond0n/ventax:28-minivps`** (workflow `minivps`),
 construida `FROM ghcr.io/joserond0n/ventax:28` — nunca reconstruye la de producción.
@@ -51,7 +59,11 @@ construida `FROM ghcr.io/joserond0n/ventax:28` — nunca reconstruye la de produ
 | Consumo | Odoo **308 MB**/4 GiB · PostgreSQL **63 MB**/1 GiB · CPU ~0 % |
 | `sshd -T` con la configuración por defecto | `permitrootlogin yes` · `passwordauthentication no` · `pubkeyauthentication yes` · `authorizedkeysfile /etc/ssh/authorized_keys/%u` |
 | Entrada como root con clave | `root` · `total_control_ok` |
-| Con `SSH_ALLOW_PASSWORD=1` + `ROOT_PASSWORD` | `passwordauthentication yes` y log `SSH con contraseña ACTIVADO` (probado en contenedor desechable) |
+| Con `SSH_ALLOW_PASSWORD=1` + `ROOT_PASSWORD` | `passwordauthentication yes` y log `SSH con contraseña ACTIVADO` |
+| Login root **por contraseña** en el host `9809` | `password_login_ok` · `id -un` = `root` |
+| Contraseña incorrecta | `Permission denied (publickey,password,keyboard-interactive)` |
+| Clave pública tras activar contraseña | sigue entrando: `key_login_ok: root` |
+| Trampa medida: rotar `DB_PASSWORD` con volumen existente | Odoo entra en bucle (`STARTING`) porque el volumen conserva la clave vieja → `ALTER USER odoo WITH PASSWORD …` en el contenedor de BD |
 
 ## Qué controla y qué NO controla el `ufw` interno
 

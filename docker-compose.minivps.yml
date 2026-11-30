@@ -56,8 +56,11 @@ services:
       GEVENT_PORT: ${GEVENT_PORT:-8078}
       UFW_ENABLE: ${UFW_ENABLE:-1}
       TLS_CN: ${TLS_CN:-ventax.local}
+      # Acceso root por SSH: con contraseña SOLO si se pide explícitamente.
+      SSH_ALLOW_PASSWORD: ${SSH_ALLOW_PASSWORD:-0}
+      ROOT_PASSWORD: ${ROOT_PASSWORD:-}
     ports:
-      - "${SSH_BIND:-0.0.0.0}:${SSH_PORT:-2222}:22"     # sshd
+      - "${SSH_BIND:-0.0.0.0}:${SSH_PORT:-9809}:22"     # sshd (host 9809 → contenedor 22)
       - "${HTTP_BIND:-0.0.0.0}:${WEB_HTTP_PORT:-80}:80"  # nginx http → redirige a https
       - "${HTTP_BIND:-0.0.0.0}:${WEB_HTTPS_PORT:-443}:443" # nginx https
     volumes:

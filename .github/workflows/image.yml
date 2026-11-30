@@ -7,6 +7,16 @@ on:
         description: "Plataformas (amd64 por defecto; arm64 exige compilar ruedas nativas)"
         required: false
         default: "linux/amd64"
+  pull_request:
+    branches: ["28"]
+    paths:
+      - "addons_custom/**"
+      - "addons/**"
+      - "odoo/**"
+      - "requirements.txt"
+      - "docker/**"
+      - ".dockerignore"
+      - ".github/workflows/image.yml"
   push:
     branches: ["28"]
     paths:
@@ -48,7 +58,8 @@ jobs:
         with:
           context: .
           file: docker/Dockerfile
-          push: true
+          # En PR se construye y verifica, pero no se publica en GHCR.
+          push: ${{ github.event_name != 'pull_request' }}
           platforms: ${{ github.event.inputs.platforms || 'linux/amd64' }}
           build-args: |
             PYTHON_TAG=3.12-slim-bookworm

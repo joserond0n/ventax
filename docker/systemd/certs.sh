@@ -25,6 +25,32 @@ if [ "$MODE" = "existing" ]; then
 fi
 
 # ¿Ya hay un certificado de Let's Encrypt emitido por acme.sh para el dominio?
+# ── Modo DNS-01: emite (o reutiliza) un certificado por cada dominio de SSL_DOMAINS ──
+if [ "$MODE" = "dns" ]; then
+  DOMAINS=$(printf '%s' "${SSL_DOMAINS:-}" | tr ',' ' ')
+  if [ -z "${DOMAINS// /}" ]; then
+    log "ERROR: SSL_MODE=dns sin SSL_DOMAINS (lista separada por comas). Se usa autofirmado."
+    MODE=selfsigned
+  else
+    for d in $DOMAINS; do
+      if [ -s "/etc/nginx/tls/$d.crt" ]; then
+        log "certificado ya presente para $d"
+      else
+        /usr/local/bin/acme-dns-issue.sh "$d" || log "AVISO: no se pudo emitir para $d"
+      fi
+    done
+    # El server por defecto usa el certificado del primer dominio disponible
+    FIRST=${DOMAINS%% *}
+    if [ -s "/etc/nginx/tls/$FIRST.crt" ]; then
+      install -m 0644 "/etc/nginx/tls/$FIRST.crt" "$CRT"
+      install -m 0600 "/etc/nginx/tls/$FIRST.key" "$KEY"
+      log "certificado por defecto del 443: $FIRST"
+      exit 0
+    fi
+    MODE=selfsigned
+  fi
+fi
+
 if [ "$MODE" = "acme" ]; then
   DOMAIN="${SSL_DOMAIN:-}"
   if [ -z "$DOMAIN" ]; then

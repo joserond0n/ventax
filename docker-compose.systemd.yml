@@ -51,6 +51,9 @@ services:
     cgroup: host
     privileged: true
     stop_signal: SIGRTMIN+3
+    # Permite pasar credenciales del proveedor DNS (CF_Token, AWS_*, etc.) sin escribirlas aquí.
+    env_file:
+      - .env
     environment:
       DB_HOST: db
       DB_PORT: "5432"
@@ -64,7 +67,10 @@ services:
       SSH_ALLOW_PASSWORD: ${SSH_ALLOW_PASSWORD:-0}
       ROOT_PASSWORD: ${ROOT_PASSWORD:-}
       # Certificados
-      SSL_MODE: ${SSL_MODE:-selfsigned}
+      SSL_MODE: ${SSL_MODE:-dns}
+      SSL_DOMAINS: ${SSL_DOMAINS:-}
+      DNS_PROVIDER: ${DNS_PROVIDER:-dns_cf}
+      DNS_SLEEP: ${DNS_SLEEP:-}
       SSL_DOMAIN: ${SSL_DOMAIN:-}
       ACME_MODE: ${ACME_MODE:-webroot}
       ACME_EMAIL: ${ACME_EMAIL:-admin@example.com}

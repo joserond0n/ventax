@@ -117,6 +117,8 @@ COPY --chown=root:root docker/systemd/odoo.service /etc/systemd/system/odoo.serv
 COPY --chown=root:root docker/systemd/webmin.service /etc/systemd/system/webmin.service
 COPY --chown=root:root docker/systemd/acme-setup.sh /usr/local/bin/acme-setup.sh
 COPY --chown=root:root docker/systemd/certs.sh /usr/local/bin/certs.sh
+COPY --chown=root:root docker/systemd/acme-dns-issue.sh /usr/local/bin/acme-dns-issue.sh
+COPY --chown=root:root docker/systemd/domain.conf.tpl /etc/nginx/domain.conf.tpl
 COPY --chown=root:root docker/systemd/fail2ban-jail.local /etc/fail2ban/jail.local
 COPY --chown=root:root docker/systemd/fail2ban-webmin-401.conf /etc/fail2ban/filter.d/webmin-401.conf
 COPY --chown=root:root docker/minivps/nginx.conf /etc/nginx/nginx.conf
@@ -124,11 +126,11 @@ COPY --chown=root:root docker/minivps/sshd_config /etc/ssh/sshd_config.d/10-vent
 
 # Lanzador odoo + sistema de ficheros de systemd listo para arrancar en contenedor.
 RUN printf '#!/bin/sh\nexec python3 /opt/odoo/odoo-bin "$@"\n' > /usr/local/bin/odoo \
- && chmod 0755 /usr/local/bin/odoo /usr/local/bin/entrypoint.sh \
+ && chmod 0755 /usr/local/bin/odoo /usr/local/bin/entrypoint.sh /usr/local/bin/acme-dns-issue.sh \
         /usr/local/bin/entrypoint-systemd.sh /usr/local/bin/certs.sh /usr/local/bin/acme-setup.sh \
  && chmod 0600 /etc/ssh/sshd_config.d/10-ventax.conf \
  && ssh-keygen -A \
- && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /var/log/nginx /var/log/odoo \
+ && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /etc/nginx/conf.d/domains /var/log/nginx /var/log/odoo \
  && rm -f /etc/nginx/sites-enabled/default \
  && printf 'PermitRootLogin yes\nPasswordAuthentication no\nKbdInteractiveAuthentication no\n' \
       > /etc/ssh/sshd_config.d/05-runtime.conf \

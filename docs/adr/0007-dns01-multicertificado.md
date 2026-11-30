@@ -1,0 +1,64 @@
+# ADR-0007 — Certificados Let's Encrypt por DNS-01, multicertificado y modo manual
+
+- **Estado:** aceptado e implementado en `:28-systemd`
+- **Fecha:** 2026-11-30
+- **Requisito del propietario:** los dominios se validan por **DNS**, y debe poder pedir
+  **varios certificados** cuando haga falta — por nginx, por acme.sh o **manualmente**.
+
+## Por qué DNS-01 y no HTTP-01
+
+HTTP-01 exige que el puerto 80 del dominio sea alcanzable desde Internet y que ese dominio apunte al
+servidor. DNS-01 valida publicando un registro TXT y **no necesita abrir nada**, así que:
+
+- se pueden emitir certificados para dominios que aún no apuntan al servidor,
+- se puede emitir **wildcard** (`*.dominio.com`), imposible con HTTP-01,
+- no hay que exponer el 80 para validar.
+
+A cambio, hace falta un **token de API del proveedor DNS** (Cloudflare, Route53, Azure, GoDaddy…).
+
+## Tres caminos, todos soportados
+
+| Camino | Comando | Cuándo |
+|---|---|---|
+| **DNS-01 automático** | `./scripts/cert.sh issue <dominio> [--wildcard]` | lo normal: Let's Encrypt, renovación por cron |
+| **Al arrancar** | `SSL_MODE=dns` + `SSL_DOMAINS=a.com,b.com` en el `.env` | despliegue desde cero |
+| **Manual** | `./scripts/cert.sh import <dominio> <fullchain.pem> <key.pem>` | certificado comprado, CA interna, wildcard de otro proveedor |
+| Renovación | cron de acme.sh (21:53 diario) o `./scripts/cert.sh renew` | los emitidos por acme.sh; los importados **no** se renuevan solos |
+
+Cada certificado genera su propio `server` block en `/etc/nginx/conf.d/domains/<dominio>.conf`
+(plantilla `docker/systemd/domain.conf.tpl`), y `nginx -t` + `systemctl reload nginx` se ejecutan
+solo si la configuración es válida. `cert.sh list` muestra dominio, fecha de caducidad y server blocks.
+
+## Configuración
+
+```dotenv
+SSL_MODE=dns
+SSL_DOMAINS=ventax.midominio.com,cliente2.midominio.com
+DNS_PROVIDER=dns_cf            # dns_cf | dns_aws | dns_azure | dns_dgon | dns_gd …
+DNS_SLEEP=                     # vacío = lo que decida acme.sh
+CF_Token=...                   # credencial del proveedor; NUNCA se versiona
+```
+
+Las credenciales entran por `env_file: .env` del compose (modo 600, ignorado por git). acme.sh las
+guarda en `/root/.acme.sh/account.conf` la primera vez, dentro del volumen `acme-data`.
+
+## Riesgos y límites
+
+- **Un token de DNS con permiso de escritura es muy poderoso**: con él se pueden alterar registros de
+  la zona. Crear un token limitado a `Zone.DNS:Edit` de la zona concreta, no de toda la cuenta.
+- **Límites de Let's Encrypt**: 50 certificados por dominio registrado por semana y 5 duplicados
+  idénticos por semana. Emitir "por si acaso" gasta cupo; `acme.sh` reutiliza el certificado si no
+  toca renovarlo (90 días, renueva a los 60).
+- **Los importados a mano no se renuevan**: `cert.sh list` muestra la caducidad para no olvidarlo.
+- El `server` por defecto del 443 sigue usando `/etc/nginx/tls/ventax.crt`: si `SSL_DOMAINS` tiene
+  dominios, se copia el certificado del primero para que también sea válido por defecto.
+- Sin credenciales, `SSL_MODE=dns` **no rompe el arranque**: registra el fallo y cae a autofirmado.
+
+## Verificación (laboratorio, sin credenciales reales)
+
+- `acme.sh` con los plugins `dnsapi` presentes y CA por defecto Let's Encrypt.
+- `acme-dns-issue.sh` valida argumentos y prefijo `dns_`, y **falla con mensaje explícito** si el
+  proveedor rechaza (sin token), sin dejar el contenedor roto.
+- `cert.sh import` comprobado con un par certificado/clave real: valida que se corresponden
+  (`modulus`), copia, genera server block, `nginx -t` y recarga.
+- Emisión real con Let's Encrypt: **pendiente del token DNS del propietario**.

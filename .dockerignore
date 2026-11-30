@@ -1,18 +1,26 @@
-# El contexto de build es la raíz del repo: solo entra lo que la imagen necesita.
-# IMPORTANTE: el core va en el contexto (`odoo/` y `addons/`), si falta el build falla con
-# "/addons: not found". Cualquier raíz de addons adicional se añade aquí abajo.
+# El contexto de build es la raíz del repo. Entra TODO el árbol del despliegue
+# (core `odoo/`, `addons/` de la serie y `addons_custom/`) porque la imagen es propia:
+# no se hereda nada de una imagen de Odoo.
 *
 !odoo/
+!odoo-bin
 !addons/
 !addons_custom/
+!requirements.txt
 !docker/
 !docker/Dockerfile
 !docker/odoo.conf
+!docker/entrypoint.sh
 !docker/requirements.txt
+!docker/requirements.pinned.txt
+!docker/verify_pins.py
 **/__pycache__
 **/*.py[cod]
 **/*.pyo
 **/node_modules
+**/.git
 **/*.zip
 **/*.tar.gz
 **/*.tgz
+**/*.db
+**/*.dump

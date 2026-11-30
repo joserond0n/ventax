@@ -1,0 +1,106 @@
+name: systemd
+
+# Variante Ubuntu 24.04 + systemd + acme.sh → ghcr.io/joserond0n/ventax:28-systemd
+# Multi-arquitectura a demanda: workflow_dispatch con platforms=linux/amd64,linux/arm64.
+# En ARM bajo QEMU el build es MUY lento (compila lxml/gevent/psycopg2 en emulación):
+# usar un runner ARM nativo si está disponible.
+on:
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: "Plataformas a construir"
+        required: false
+        default: "linux/amd64"
+      extra_requirements:
+        description: "1 = stack IA completo, 0 = imagen mínima"
+        required: false
+        default: "0"
+  push:
+    branches: ["feat/minivps-ubuntu-systemd"]
+    paths:
+      - "docker/Dockerfile.systemd"
+      - "docker/systemd/**"
+      - "docker/minivps/nginx.conf"
+      - "docker/minivps/sshd_config"
+      - "docker-compose.systemd.yml"
+      - ".github/workflows/systemd.yml"
+  pull_request:
+    branches: ["28"]
+    paths:
+      - "docker/Dockerfile.systemd"
+      - "docker/systemd/**"
+      - "docker-compose.systemd.yml"
+      - ".github/workflows/systemd.yml"
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-systemd:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Liberar espacio del runner
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL \
+                      /usr/local/share/boost /usr/share/swift /opt/az /usr/lib/jvm 2>/dev/null || true
+          sudo apt-get clean
+          df -h /
+      - uses: docker/setup-qemu-action@c7c53464625b32c7a7e944ae62b3e17d2b600130 # v3
+        with:
+          platforms: arm64
+      - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
+      - uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: .
+          file: docker/Dockerfile.systemd
+          push: ${{ github.event_name != 'pull_request' }}
+          load: ${{ github.event_name == 'pull_request' }}
+          platforms: ${{ github.event.inputs.platforms || 'linux/amd64' }}
+          build-args: |
+            UBUNTU_TAG=24.04
+            INSTALL_EXTRA_REQUIREMENTS=${{ github.event.inputs.extra_requirements || '0' }}
+          tags: |
+            ghcr.io/joserond0n/ventax:28-systemd
+            ghcr.io/joserond0n/ventax:28-systemd-${{ github.sha }}
+          cache-from: type=gha,scope=systemd
+          cache-to: type=gha,mode=max,scope=systemd
+
+      - name: Verificar systemd, nginx, ssh y acme.sh dentro del contenedor
+        run: |
+          set -euo pipefail
+          IMG=ghcr.io/joserond0n/ventax:28-systemd-${{ github.sha }}
+          docker image inspect "$IMG" >/dev/null 2>&1 || docker pull "$IMG"
+          # systemd como PID 1 EXIGE --privileged (medido: con --cap-add sale 255 y no arranca)
+          docker run -d --name vx-systemd-ci \
+            --privileged --cgroupns=host \
+            -v /sys/fs/cgroup:/sys/fs/cgroup:rw --tmpfs /run --tmpfs /run/lock \
+            -e DB_HOST=invalid -e DB_PASSWORD=x -e ODOO_ADMIN_PASSWD=ci-only \
+            -e UFW_ENABLE=0 -e SSL_MODE=selfsigned "$IMG" >/dev/null
+          for i in $(seq 1 45); do
+            docker exec vx-systemd-ci systemctl is-system-running 2>/dev/null | grep -qE "running|degraded" && break
+            sleep 2
+          done
+          echo "--- systemd ---"
+          docker exec vx-systemd-ci systemctl is-system-running || true
+          docker exec vx-systemd-ci systemd-analyze --version | head -1
+          echo "--- unidades ---"
+          docker exec vx-systemd-ci systemctl is-enabled nginx ssh cron odoo
+          docker exec vx-systemd-ci systemctl is-active nginx ssh cron || true
+          echo "--- zona horaria ---"
+          docker exec vx-systemd-ci timedatectl | grep -iE "time zone" || docker exec vx-systemd-ci cat /etc/timezone
+          echo "--- sshd ---"
+          docker exec vx-systemd-ci sshd -T | grep -E "^(permitrootlogin|passwordauthentication)"
+          echo "--- nginx ---"
+          docker exec vx-systemd-ci nginx -t
+          echo "--- acme.sh y CA por defecto ---"
+          docker exec vx-systemd-ci /bin/sh -c 'test -x /root/.acme.sh/acme.sh && /root/.acme.sh/acme.sh --version | head -1; /root/.acme.sh/acme.sh --info 2>/dev/null | grep -i "DEFAULT_CA\|CA" | head -2'
+          echo "--- cron instalado por acme-setup ---"
+          docker exec vx-systemd-ci crontab -l | grep -c "acme.sh" || true
+          docker rm -f vx-systemd-ci >/dev/null

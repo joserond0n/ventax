@@ -1,0 +1,39 @@
+[Unit]
+Description=VentaX 28 — Odoo 18.0 CE (árbol completo, módulos propios)
+Documentation=https://github.com/joserond0n/ventax/tree/28
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=odoo
+Group=odoo
+WorkingDirectory=/var/lib/odoo
+EnvironmentFile=/etc/odoo/odoo.env
+# Sin esto el servicio arranca con el python del sistema y falla con
+# ModuleNotFoundError: No module named 'psycopg2' (medido).
+Environment=PATH=/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+Environment=VIRTUAL_ENV=/opt/venv
+Environment=PYTHONPATH=/opt/odoo
+ExecStart=/usr/local/bin/entrypoint.sh
+Restart=always
+RestartSec=5
+# Odoo gestiona sus propios workers (workers = 4 en el .conf): no se mata el grupo entero
+# de golpe, pero se garantiza que la parada no deja huérfanos.
+KillMode=mixed
+TimeoutStartSec=0
+TimeoutStopSec=60
+LimitNOFILE=65536
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=odoo
+
+# Endurecimiento del servicio (el contenedor ya está sin privilegios extra para este proceso)
+NoNewPrivileges=yes
+PrivateTmp=no
+ProtectSystem=full
+ProtectHome=no
+ReadWritePaths=/var/lib/odoo
+
+[Install]
+WantedBy=multi-user.target

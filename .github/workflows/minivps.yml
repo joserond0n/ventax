@@ -1,0 +1,89 @@
+name: minivps
+
+# Publica la variante "mini-VPS" (sshd + ufw + nginx) como ghcr.io/joserond0n/ventax:28-minivps.
+# Se construye SOBRE la imagen de producción :28 (la descarga del registro, no la reconstruye),
+# así la variante nunca diverge del artefacto verificado.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["28", "feat/minivps-ssh"]
+    paths:
+      - "docker/Dockerfile.minivps"
+      - "docker/minivps/**"
+      - "docker-compose.minivps.yml"
+      - ".github/workflows/minivps.yml"
+  pull_request:
+    branches: ["28"]
+    paths:
+      - "docker/Dockerfile.minivps"
+      - "docker/minivps/**"
+      - "docker-compose.minivps.yml"
+      - ".github/workflows/minivps.yml"
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-minivps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Liberar espacio del runner
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL \
+                      /usr/local/share/boost /usr/share/swift /opt/az /usr/lib/jvm 2>/dev/null || true
+          sudo apt-get clean
+          df -h /
+      - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
+      - uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: .
+          file: docker/Dockerfile.minivps
+          # En PR se construye y verifica sin publicar; en push/dispatch publica.
+          push: ${{ github.event_name != 'pull_request' }}
+          load: ${{ github.event_name == 'pull_request' }}
+          build-args: |
+            BASE=ghcr.io/joserond0n/ventax:28
+          tags: |
+            ghcr.io/joserond0n/ventax:28-minivps
+            ghcr.io/joserond0n/ventax:28-minivps-${{ github.sha }}
+          cache-from: type=gha,scope=minivps
+          cache-to: type=gha,mode=max,scope=minivps
+
+      - name: Verificar la variante
+        run: |
+          set -euo pipefail
+          IMG=ghcr.io/joserond0n/ventax:28-minivps-${{ github.sha }}
+          docker image inspect "$IMG" >/dev/null 2>&1 || docker pull "$IMG"
+
+          # La verificación pasa por el ARRANQUE REAL (entrypoint → supervisord), que es donde
+          # se generan certificado y 05-runtime.conf. Sin BD disponible el programa odoo falla
+          # y supervisord lo reintenta: no importa, aquí se valida sshd/nginx/árbol.
+          docker run -d --name minivps-ci \
+            -e DB_HOST=invalid -e DB_PORT=5432 -e DB_USER=x -e DB_PASSWORD=x \
+            -e DB_WAIT_TIMEOUT=1 -e ODOO_ADMIN_PASSWD=ci-only -e UFW_ENABLE=0 "$IMG" >/dev/null
+          for i in $(seq 1 30); do
+            docker exec minivps-ci test -s /etc/nginx/tls/ventax.crt 2>/dev/null && break
+            sleep 2
+          done
+          docker exec minivps-ci /bin/sh -c '
+            set -e
+            for bin in /usr/sbin/sshd /usr/sbin/nginx /usr/sbin/ufw /usr/bin/supervisord /opt/odoo/odoo-bin; do
+              test -x "$bin" || { echo "FALLA: falta $bin"; exit 1; }
+            done
+            echo "--- sshd efectivo ---"
+            sshd -T | grep -E "^(permitrootlogin|passwordauthentication|pubkeyauthentication|authorizedkeysfile)"
+            echo "--- certificado del arranque ---"
+            test -s /etc/nginx/tls/ventax.crt && echo "cert OK"
+            echo "--- nginx ---"
+            nginx -t
+            echo "--- árbol de Odoo ---"
+            test -d /opt/addons-custom && echo "addons_custom OK"
+          '
+          docker rm -f minivps-ci >/dev/null

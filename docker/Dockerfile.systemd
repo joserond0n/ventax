@@ -1,0 +1,166 @@
+# syntax=docker/dockerfile:1.7
+# ═══════════════════════════════════════════════════════════════════════════════
+# VentaX 28 — variante Ubuntu 24.04 + systemd + acme.sh (EXPERIMENTAL)
+#
+# Diferencias con la imagen de producción (Debian + tini + supervisor):
+#   · Base REAL Ubuntu 24.04 LTS (Python 3.12 del sistema, en venv para respetar PEP 668)
+#   · systemd como PID 1 → `systemctl` funciona de verdad (requiere cgroupns host + SYS_ADMIN)
+#   · unidades nativas: odoo.service, nginx.service, ssh.service, cron.service
+#   · zona horaria America/Santo_Domingo en /etc/localtime + /etc/timezone + TZ
+#   · acme.sh con CA Let's Encrypt, renovación por cron
+#
+# COSTE DE SEGURIDAD: systemd como PID 1 obliga a ceder cgroups del host y capacidades
+# (SYS_ADMIN). Es el precio de tener `systemctl`; queda registrado en docs/adr/0005.
+#
+#   docker build -f docker/Dockerfile.systemd -t ventax:28-systemd .
+#   docker buildx build --platform linux/arm64 -f docker/Dockerfile.systemd -t ventax:28-systemd .
+# ═══════════════════════════════════════════════════════════════════════════════
+ARG UBUNTU_TAG=24.04
+
+# ───────────────────── Etapa 1: dependencias Python en venv ───────────────────
+FROM ubuntu:${UBUNTU_TAG} AS pybuild
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    VIRTUAL_ENV=/opt/venv \
+    PATH=/opt/venv/bin:$PATH
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      python3 python3-venv python3-dev python3-pip \
+      build-essential \
+      libpq-dev \
+      libxml2-dev libxslt1-dev \
+      libjpeg-turbo8-dev libpng-dev libtiff-dev libfreetype6-dev \
+      libsasl2-dev libldap2-dev libssl-dev \
+      libffi-dev zlib1g-dev libevent-dev libopenjp2-7-dev \
+      git ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python3 -m venv "$VIRTUAL_ENV" && pip install --upgrade pip setuptools wheel
+COPY requirements.txt /tmp/odoo-requirements.txt
+RUN pip install -r /tmp/odoo-requirements.txt
+
+ARG INSTALL_EXTRA_REQUIREMENTS=1
+COPY docker/requirements.txt /tmp/modules-requirements.txt
+RUN if [ "$INSTALL_EXTRA_REQUIREMENTS" = "1" ]; then \
+      pip install -r /tmp/modules-requirements.txt ; \
+    else \
+      echo "INSTALL_EXTRA_REQUIREMENTS=0: stack de módulos omitido" ; \
+    fi
+
+# ───────────────────────── Etapa 2: Ubuntu + systemd ──────────────────────────
+FROM ubuntu:${UBUNTU_TAG} AS runtime
+
+LABEL org.opencontainers.image.title="VentaX 28 — Ubuntu 24.04 + systemd" \
+      org.opencontainers.image.description="Odoo 18.0 CE con árbol completo sobre Ubuntu 24.04, systemd como PID 1 y acme.sh (Let's Encrypt)." \
+      org.opencontainers.image.version="28-systemd" \
+      org.opencontainers.image.source="https://github.com/joserond0n/ventax/tree/28" \
+      org.opencontainers.image.licenses="LGPL-3.0-or-later" \
+      com.armultis.variant="ubuntu-systemd" \
+      com.armultis.odoo-series="18.0"
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    VIRTUAL_ENV=/opt/venv \
+    PATH=/opt/venv/bin:$PATH \
+    PYTHONPATH=/opt/odoo \
+    ODOO_RC=/etc/odoo/odoo.conf \
+    ODOO_DATA_DIR=/var/lib/odoo \
+    TZ=America/Santo_Domingo \
+    LANG=C.UTF-8 \
+    container=docker
+
+# Usuario de Odoo ANTES de instalar paquetes: si se crea después, algún paquete ya ha tomado
+# el GID 999 y `groupadd` aborta el build (medido en Ubuntu 24.04).
+RUN groupadd --gid 999 odoo \
+ && useradd --uid 999 --gid 999 --create-home --home-dir /var/lib/odoo --shell /usr/sbin/nologin odoo \
+ && install -d -o odoo -g odoo -m 0750 /var/lib/odoo
+
+# systemd necesita dbus; nginx/ssh/cron/acme.sh sus dependencias; se instala en UNA capa.
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      systemd systemd-sysv dbus \
+      python3 python3-venv \
+      libpq5 libxml2 libxslt1.1 libjpeg-turbo8 libpng16-16t64 libtiff6 libfreetype6 \
+      libopenjp2-7 libsasl2-2 libldap2 libssl3t64 libmagic1t64 zlib1g libevent-2.1-7t64 \
+      curl ca-certificates socat cron logrotate tzdata fail2ban python3-systemd \
+      openssh-server nginx ufw iptables nftables iproute2 procps less \
+      postgresql-client wkhtmltopdf fonts-dejavu-core fonts-liberation \
+    && rm -rf /var/lib/apt/lists/*
+
+# ── Webmin (panel de administración) ─────────────────────────────────────────
+# Repo oficial de Webmin + paquete. En el build NO hay systemd activo, así que el postinst
+# no crea la unidad: se aporta docker/systemd/webmin.service y se habilita aquí.
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
+ && curl -sSL -o /tmp/webmin-setup-repo.sh \
+      https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh \
+ && sh /tmp/webmin-setup-repo.sh -f >/tmp/webmin-repo.log 2>&1 \
+ && apt-get install -y --no-install-recommends webmin >/tmp/webmin-install.log 2>&1 \
+ && test -x /usr/bin/webmin \
+ && rm -f /tmp/webmin-setup-repo.sh /tmp/webmin-repo.log /tmp/webmin-install.log \
+ && rm -rf /var/lib/apt/lists/*
+
+# Zona horaria del propietario, fijada en el build (equivalente a timedatectl set-timezone).
+RUN ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && echo "$TZ" > /etc/timezone
+
+COPY --from=pybuild /opt/venv /opt/venv
+COPY --chown=root:root odoo/ /opt/odoo/odoo/
+COPY --chown=root:root odoo-bin /opt/odoo/odoo-bin
+COPY --chown=root:root addons/ /opt/addons/
+COPY --chown=root:root addons_custom/ /opt/addons-custom/
+
+COPY --chown=root:root docker/odoo.conf /etc/odoo/odoo.conf
+COPY --chown=root:root docker/entrypoint.sh /usr/local/bin/entrypoint.sh
+COPY --chown=root:root docker/systemd/entrypoint-systemd.sh /usr/local/bin/entrypoint-systemd.sh
+COPY --chown=root:root docker/systemd/odoo.service /etc/systemd/system/odoo.service
+COPY --chown=root:root docker/systemd/webmin.service /etc/systemd/system/webmin.service
+COPY --chown=root:root docker/systemd/acme-setup.sh /usr/local/bin/acme-setup.sh
+COPY --chown=root:root docker/systemd/certs.sh /usr/local/bin/certs.sh
+COPY --chown=root:root docker/systemd/acme-issue.sh /usr/local/bin/acme-issue.sh
+COPY --chown=root:root docker/systemd/domain.conf.tpl /etc/nginx/domain.conf.tpl
+COPY --chown=root:root docker/systemd/fail2ban-jail.local /etc/fail2ban/jail.local
+COPY --chown=root:root docker/systemd/fail2ban-webmin-401.conf /etc/fail2ban/filter.d/webmin-401.conf
+COPY --chown=root:root docker/minivps/nginx.conf /etc/nginx/nginx.conf
+COPY --chown=root:root docker/minivps/sshd_config /etc/ssh/sshd_config.d/10-ventax.conf
+
+# Lanzador odoo + sistema de ficheros de systemd listo para arrancar en contenedor.
+RUN printf '#!/bin/sh\nexec python3 /opt/odoo/odoo-bin "$@"\n' > /usr/local/bin/odoo \
+ && chmod 0755 /usr/local/bin/odoo /usr/local/bin/entrypoint.sh /usr/local/bin/acme-issue.sh \
+        /usr/local/bin/entrypoint-systemd.sh /usr/local/bin/certs.sh /usr/local/bin/acme-setup.sh \
+ && chmod 0600 /etc/ssh/sshd_config.d/10-ventax.conf \
+ && ssh-keygen -A \
+ && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /etc/nginx/conf.d/domains /var/www/html/.well-known/acme-challenge /var/log/nginx /var/log/odoo \
+ && rm -f /etc/nginx/sites-enabled/default \
+ && printf 'PermitRootLogin yes\nPasswordAuthentication no\nKbdInteractiveAuthentication no\n' \
+      > /etc/ssh/sshd_config.d/05-runtime.conf \
+ && chmod 0600 /etc/ssh/sshd_config.d/05-runtime.conf \
+ && echo "ACME_EMAIL=${ACME_EMAIL:-admin@example.com}" > /etc/acme.conf \
+ # Unidades que no tienen sentido en un contenedor: se enmascaran para que systemd arranque limpio.
+ && systemctl mask --now systemd-logind.service getty@.service console-getty.service \
+      systemd-udevd.service systemd-udev-trigger.service systemd-modules-load.service \
+      systemd-journald-audit.socket >/dev/null 2>&1 || true \
+ # fail2ban usa la acción `nftables` por defecto en Ubuntu 24.04: sin el binario, el ban se
+ # registra pero NO se aplica (medido: "nft: not found" y la conexión seguía entrando).
+ && test -x /usr/sbin/nft \
+ && mkdir -p /var/run/fail2ban /var/webmin \
+ && touch /var/webmin/miniserv.log \
+ # Validación offline: `fail2ban-client -t` NO puede pasar en el build porque la jaula sshd usa el
+ # journal de systemd (no existe aún). Se valida el filtro de Webmin con una línea de log real.
+ && printf '172.21.0.1 - - [30/Nov/2026:12:53:22 -0400] "POST /session_login.cgi HTTP/1.1" 401 6163\n' > /tmp/f2b-sample.log \
+ && fail2ban-regex /tmp/f2b-sample.log /etc/fail2ban/filter.d/webmin-401.conf > /tmp/f2b-regex.out 2>&1 \
+ && grep -q "1 matched" /tmp/f2b-regex.out \
+ && rm -f /tmp/f2b-sample.log /tmp/f2b-regex.out \
+ && { systemctl enable fail2ban.service odoo.service nginx.service ssh.service cron.service webmin.service >/dev/null 2>&1 || true; } \
+ && ln -sf /etc/systemd/system/webmin.service /etc/systemd/system/multi-user.target.wants/webmin.service
+
+EXPOSE 22 80 443 9800 8078
+
+# /web/health valida proceso + conexión a la base.
+HEALTHCHECK --interval=30s --timeout=5s --start-period=150s --retries=5 \
+  CMD curl -fsS "http://127.0.0.1:${HTTP_PORT:-9800}/web/health" >/dev/null || exit 1
+
+# systemd espera SIGRTMIN+3 para apagarse ordenadamente.
+STOPSIGNAL SIGRTMIN+3
+ENTRYPOINT ["/usr/local/bin/entrypoint-systemd.sh"]
+CMD ["/sbin/init"]

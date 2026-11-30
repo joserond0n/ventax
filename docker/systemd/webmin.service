@@ -1,0 +1,23 @@
+[Unit]
+Description=Webmin — panel de administración del contenedor
+Documentation=https://webmin.com/docs/
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=forking
+# El paquete solo instala /etc/init.d/webmin: se reutiliza su arranque, que levanta
+# miniserv.pl en el puerto 10000 con SSL propio.
+ExecStart=/etc/init.d/webmin start
+ExecStop=/etc/init.d/webmin stop
+ExecReload=/etc/init.d/webmin restart
+PIDFile=/var/webmin/miniserv.pid
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=60
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=webmin
+
+[Install]
+WantedBy=multi-user.target

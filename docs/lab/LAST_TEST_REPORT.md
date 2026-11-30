@@ -92,12 +92,31 @@ $ echo $?
 | Secretos en el contenido versionado | `gitleaks dir … -c .gitleaks.toml` sobre `git archive HEAD` | **0 hallazgos** |
 | Secretos solo en el `.env` local no versionado | ídem sobre `docker/.env` | 2 (esperado: es el entorno de ejecución, `git check-ignore` lo confirma ignorado) |
 | SAST (Dockerfile, entrypoint, workflow) | `semgrep scan --config p/dockerfile --config p/bash --config p/ci` | **0 hallazgos** |
-| DAST OWASP ZAP baseline | `zap-baseline.py -t http://odoo:9800/web/login -I` | **0 alertas High** · 8 Medium · 6 Low · 7 Informational (21 alertas) |
+| DAST OWASP ZAP baseline | `zap-baseline.py -t http://odoo:9800/web/login -I` | `FAIL-NEW: 0` · `WARN-NEW: 14` (8 Medium + 6 Low) · `PASS: 54` · 0 High |
 | Vulnerabilidades de la imagen | `trivy image --severity HIGH,CRITICAL` | ver §5 |
 
 Alertas Medium de ZAP: CSP ausente/wildcard/`unsafe-inline`, ausencia de anti-clickjacking, CSRF en
 endpoints sin sesión, `Cross-Domain Misconfiguration`. Son defectos de cabeceras que se resuelven en
 el proxy inverso (TLS + CSP + `X-Frame-Options`), no en Odoo; quedan abiertos y documentados.
+
+### 4.1 Hallazgo medido: el gestor de bases de datos está expuesto
+
+ZAP alcanzó **sin autenticación** las cuatro rutas del gestor (`list_db` efectivo `True`):
+
+```
+http://odoo:9800/web/database/manager          (200 OK)  ← 5 instancias, sin token CSRF
+http://odoo:9800/web/database/create           (200 OK)
+http://odoo:9800/web/database/restore          (200 OK)  ← permite subir un respaldo
+http://odoo:9800/web/database/change_password  (200 OK)
+```
+
+Consecuencia: con la contraseña maestra (`admin_passwd`) conocida, cualquiera que llegue al puerto
+9800 puede **listar, crear, restaurar y borrar** bases. `/web/database/restore` acepta un archivo
+subido por el cliente: es la vía de entrada más grave de todo el stack.
+
+**No es un riesgo teórico: está medido.** Remediación (pendiente de autorización del propietario):
+`list_db = False` en el `.conf`. Mitigación inmediata sin tocar Odoo: no publicar 9800 (`HTTP_BIND=127.0.0.1`)
+y poner el proxy delante con TLS y restricción de `/web/database/*`.
 
 ## 5. Vulnerabilidades de la imagen (trivy)
 
@@ -110,6 +129,10 @@ Debian; la completa solo añade wheels de Python).
 | HIGH | 207 | **202** |
 | MEDIUM / LOW / UNKNOWN | 368 / 303 / 55 | 364 / 303 / 55 |
 | HIGH+CRITICAL únicos | 215 | **210** · con parche disponible **52**, sin parche **158** |
+
+La imagen **completa** (`ventax:28`, medida aparte): 8 CRITICAL · 207 HIGH · 215 únicos — misma base
+Debian; el stack de IA añade 4 HIGH (y sus fixtures: trivy reporta 16 `private-key`/`gcp-service-account`
+frente a 5 en la mínima, todos material de prueba de terceros).
 
 Desglose accionable (después del upgrade):
 

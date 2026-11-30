@@ -36,7 +36,10 @@ Evidencia y comando reproducible: `docs/lab/LAST_TEST_REPORT.md` §5.
 ## Riesgos abiertos que exigen decisión del propietario
 
 1. `list_db` efectivo **True** (comentado en el `.conf`) + contraseña maestra conocida ⇒ el gestor de
-   BD permite crear/restaurar/borrar bases. Recomendado: `list_db = False`.
+   BD permite crear/restaurar/borrar bases. **Confirmado por DAST el 2026-11-30**: ZAP obtuvo 200 sin
+   sesión en `/web/database/manager`, `/web/database/create`, `/web/database/restore` y
+   `/web/database/change_password` (incluido el formulario de restauración de respaldos).
+   Recomendado: `list_db = False` y bloquear `/web/database/*` en el proxy.
 2. Sin proxy ni TLS delante en el compose de referencia: el puerto 9800 se publica en claro.
 
 ## Si encuentras un secreto versionado

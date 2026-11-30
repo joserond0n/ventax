@@ -30,7 +30,7 @@
 | **S**poofing | Login por `dbfilter = ^%h`: un Host falso apunta a otra BD del catálogo | Validación de Host en el proxy + `dbfilter` con lista cerrada en producción | ⚠️ pendiente en proxy |
 | **T**ampering | Imagen construida desde un árbol modificado | Build reproducible desde la rama `28`; `git` como fuente de verdad; labels OCI con commit | ✅ |
 | **R**epudiation | Acciones de administrador sin traza | `auditlog` presente en `addons_custom`; activar en producción | ⚠️ activar |
-| **I**nformation disclosure | Gestor de BD expuesto con `admin_passwd` conocida (`list_db` efectivo = True) | **Riesgo aceptado por el propietario**; mitigación lista: `list_db = False` + rotación de `admin_passwd` | ❌ riesgo abierto |
+| **I**nformation disclosure | Gestor de BD expuesto con `admin_passwd` conocida (`list_db` efectivo = True) | **Riesgo aceptado por el propietario**; mitigación lista: `list_db = False` + rotación de `admin_passwd` | ❌ **confirmado por DAST**: `/web/database/{manager,create,restore,change_password}` responden 200 sin autenticar |
 | **D**enial of service | `workers = 4`, `limit_memory_hard` 2,5 GiB, `db_maxcon` inválido | `mem_limit: 4g`, `cpus: 2.0`, `limit_time_*`; rate limiting en proxy pendiente | ⚠️ parcial |
 | **E**levation of privilege | Módulos propios con `sudo()` o sin ACL | Revisión de ACL por módulo en el PR de cada módulo; contenedor sin capabilities | ⚠️ por módulo |
 | **I**nformation disclosure (2) | Claves de IA en `ir.config_parameter` visibles a usuarios con ajustes | `groups=` en parámetros; no versionar claves | ⚠️ por módulo |
@@ -44,10 +44,13 @@
 
 ## Riesgos abiertos (requieren decisión del propietario)
 
-1. **`admin_passwd` fija en el repositorio público `joserond0n/ventax`.** Al estar versionada, deja
-   de ser secreta: cualquiera que lea el repo conoce la contraseña maestra, y con `list_db` activo
-   el gestor permite operar sobre las BD. Acción propuesta: rotar y mover a entorno.
-2. **`list_db` sin desactivar** (`#list_db = True` comentado en el `.conf`). Acción propuesta:
-   `list_db = False` salvo que el modelo reseller lo exija.
+1. **Contraseña maestra y gestor de BD.** Evidencia del 2026-11-30: ZAP alcanzó
+   `/web/database/manager`, `/web/database/create`, `/web/database/restore` y
+   `/web/database/change_password` con **200 OK y sin sesión**. Con `admin_passwd` conocida, eso
+   permite crear, restaurar y borrar bases desde Internet. Mitigación aplicada en el código: la
+   contraseña **no se versiona**, se inyecta por `ODOO_ADMIN_PASSWD` y el contenedor no arranca sin
+   ella. Acción pendiente: `list_db = False` y restringir `/web/database/*` en el proxy.
+2. **`list_db` sin desactivar** (`#list_db = True` comentado en el `.conf`, efectivo **True**,
+   confirmado por DAST). Acción propuesta: `list_db = False` salvo que el modelo reseller lo exija.
 3. **Sin TLS ni proxy delante** en el compose de referencia: el puerto 9800 se publica en claro.
    En producción, terminar TLS en el proxy y no exponer 9800 directamente.

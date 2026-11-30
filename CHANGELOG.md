@@ -47,7 +47,8 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) · versiona
 ### Riesgos abiertos
 
 - `list_db` sin desactivar (comentado en el `.conf`, efectivo **True**) y contraseña maestra
-  conocida: el gestor de BD permite crear/restaurar/borrar bases. Mitigación propuesta en
-  `docs/threat-model.md` (`list_db = False` + rotación).
+  conocida: **medido con ZAP el 2026-11-30** — `/web/database/manager`, `/web/database/create`,
+  `/web/database/restore` y `/web/database/change_password` responden 200 sin autenticar. Mitigación
+  propuesta en `docs/threat-model.md` (`list_db = False` + restricción en el proxy).
 - `db_maxcon` es un typo inerte (la clave válida es `db_maxconn`); Odoo no avisa. Se conserva por
   ser configuración del propietario.

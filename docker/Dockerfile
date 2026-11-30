@@ -83,6 +83,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       postgresql-client \
       wkhtmltopdf \
       fonts-dejavu-core fonts-liberation fonts-noto-core \
+    && apt-get upgrade -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Usuario sin privilegios (uid fijo para que los volúmenes no exijan chown).

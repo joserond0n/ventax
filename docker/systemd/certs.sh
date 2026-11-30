@@ -2,7 +2,10 @@
 # certs.sh — certificado de nginx para VentaX 28 (Ubuntu + systemd)
 #
 # Modos (SSL_MODE en el entorno):
-#   selfsigned  (por defecto) → autofirmado, funciona sin dominio público.
+#   selfsigned  → autofirmado, funciona sin dominio público.
+#   http        (POR DEFECTO) → HTTP-01 por webroot. No toca DNS ni necesita token:
+#                 Let's Encrypt lee /var/www/html/.well-known/acme-challenge/<token>
+#                 vía http://<dominio>/. Requiere dominio público y 80 alcanzable.
 #   acme        → emisión real con acme.sh + Let's Encrypt. REQUIERE:
 #                   SSL_DOMAIN = dominio público que resuelva a este servidor
 #                   ACME_MODE  = webroot | standalone | dns
@@ -15,7 +18,7 @@ set -uo pipefail
 TLS_DIR=/etc/nginx/tls
 CRT="$TLS_DIR/ventax.crt"
 KEY="$TLS_DIR/ventax.key"
-MODE="${SSL_MODE:-selfsigned}"
+MODE="${SSL_MODE:-http}"
 log() { printf '[certs] %s\n' "$*"; }
 mkdir -p "$TLS_DIR"
 
@@ -25,7 +28,32 @@ if [ "$MODE" = "existing" ]; then
 fi
 
 # ¿Ya hay un certificado de Let's Encrypt emitido por acme.sh para el dominio?
-# ── Modo DNS-01: emite (o reutiliza) un certificado por cada dominio de SSL_DOMAINS ──
+# ── Modo HTTP-01 (prioritario): webroot, sin tocar la zona DNS ──────────────
+if [ "$MODE" = "http" ]; then
+  DOMAINS=$(printf '%s' "${SSL_DOMAINS:-}" | tr ',' ' ')
+  if [ -z "${DOMAINS// /}" ]; then
+    log "AVISO: SSL_MODE=http sin SSL_DOMAINS; se usa autofirmado"
+    MODE=selfsigned
+  else
+    for d in $DOMAINS; do
+      if [ -s "/etc/nginx/tls/$d.crt" ]; then
+        log "certificado ya presente para $d"
+      else
+        /usr/local/bin/acme-issue.sh "$d" || log "AVISO: HTTP-01 falló para $d (¿el 80 llega desde Internet?)"
+      fi
+    done
+    FIRST=${DOMAINS%% *}
+    if [ -s "/etc/nginx/tls/$FIRST.crt" ]; then
+      install -m 0644 "/etc/nginx/tls/$FIRST.crt" "$CRT"
+      install -m 0600 "/etc/nginx/tls/$FIRST.key" "$KEY"
+      log "certificado por defecto del 443: $FIRST (HTTP-01)"
+      exit 0
+    fi
+    MODE=selfsigned
+  fi
+fi
+
+# ── Modo DNS-01: alternativa cuando no hay 80 público o se quiere wildcard ──
 if [ "$MODE" = "dns" ]; then
   DOMAINS=$(printf '%s' "${SSL_DOMAINS:-}" | tr ',' ' ')
   if [ -z "${DOMAINS// /}" ]; then
@@ -36,7 +64,7 @@ if [ "$MODE" = "dns" ]; then
       if [ -s "/etc/nginx/tls/$d.crt" ]; then
         log "certificado ya presente para $d"
       else
-        /usr/local/bin/acme-dns-issue.sh "$d" || log "AVISO: no se pudo emitir para $d"
+        /usr/local/bin/acme-issue.sh "$d" --dns || log "AVISO: no se pudo emitir para $d"
       fi
     done
     # El server por defecto usa el certificado del primer dominio disponible

@@ -67,7 +67,7 @@ services:
       SSH_ALLOW_PASSWORD: ${SSH_ALLOW_PASSWORD:-0}
       ROOT_PASSWORD: ${ROOT_PASSWORD:-}
       # Certificados
-      SSL_MODE: ${SSL_MODE:-dns}
+      SSL_MODE: ${SSL_MODE:-http}
       SSL_DOMAINS: ${SSL_DOMAINS:-}
       DNS_PROVIDER: ${DNS_PROVIDER:-dns_cf}
       DNS_SLEEP: ${DNS_SLEEP:-}

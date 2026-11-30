@@ -1,11 +1,27 @@
-# ADR-0007 — Certificados Let's Encrypt por DNS-01, multicertificado y modo manual
+# ADR-0007 — Certificados Let's Encrypt: HTTP-01 prioritario, DNS-01 alternativo, modo manual
 
 - **Estado:** aceptado e implementado en `:28-systemd`
 - **Fecha:** 2026-11-30
-- **Requisito del propietario:** los dominios se validan por **DNS**, y debe poder pedir
-  **varios certificados** cuando haga falta — por nginx, por acme.sh o **manualmente**.
+- **Requisito del propietario:** poder pedir **varios certificados** cuando haga falta — por nginx,
+  acme.sh o **manualmente** — y validar **por HTTP-01 como método prioritario**, porque no exige
+  credenciales de la API DNS ni permite que un script externo edite la zona.
 
-## Por qué DNS-01 y no HTTP-01
+## Método prioritario: HTTP-01 (webroot)
+
+`SSL_MODE=http` es el valor por defecto. Let's Encrypt descarga
+`http://<dominio>/.well-known/acme-challenge/<token>` desde `/var/www/html` y **nunca toca la zona
+DNS**. No hay token de proveedor que custodiar, y por tanto no existe el riesgo de una credencial con
+permiso de escritura sobre el DNS.
+
+Requisitos, que son también su límite: el dominio debe resolver a este servidor y **el puerto 80 tiene
+que ser alcanzable desde Internet** durante la validación. No admite comodines.
+
+## Método alternativo: DNS-01
+
+Se usa cuando no hay 80 público, cuando el dominio aún no apunta al servidor, o cuando se necesita
+`*.dominio.com`. Exige un token de API del proveedor (persistente), con el riesgo asociado.
+
+## Por qué existía DNS-01
 
 HTTP-01 exige que el puerto 80 del dominio sea alcanzable desde Internet y que ese dominio apunte al
 servidor. DNS-01 valida publicando un registro TXT y **no necesita abrir nada**, así que:

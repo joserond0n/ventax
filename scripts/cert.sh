@@ -1,7 +1,8 @@
 #!/bin/bash
 # cert.sh — gestión de certificados de la variante Ubuntu+systemd de VentaX 28.
 # Tres caminos, todos válidos:
-#   1) DNS-01 automático (acme.sh + Let's Encrypt):  ./scripts/cert.sh issue <dominio> [--wildcard]
+#   1) HTTP-01 por webroot (PRIORITARIO, sin token DNS):  ./scripts/cert.sh issue <dominio>
+#   1b) DNS-01 (alternativa, wildcard):                    ./scripts/cert.sh issue <dominio> --dns [--wildcard]
 #   2) Manual con certificado propio (comprado, interno, wildcard de otro CA):
 #                                                    ./scripts/cert.sh import <dominio> <fullchain.pem> <privkey.pem>
 #   3) Renovación / inspección:                      ./scripts/cert.sh renew | list
@@ -39,7 +40,7 @@ case "${1:-}" in
     DOM="${2:-}"; [ -n "$DOM" ] || die "uso: $0 issue <dominio> [--wildcard]"
     shift 2 || true
     C=$(need_running)
-    docker exec "$C" /usr/local/bin/acme-dns-issue.sh "$DOM" "$@"
+    docker exec "$C" /usr/local/bin/acme-issue.sh "$DOM" "$@"
     ;;
 
   import)
@@ -92,7 +93,7 @@ case "${1:-}" in
     cat <<'USO'
 Uso: scripts/cert.sh <comando>
 
-  issue  <dominio> [--wildcard]        emite/renueva por DNS-01 (acme.sh + Let's Encrypt)
+  issue  <dominio> [--dns|--wildcard]  emite por HTTP-01 (defecto) o DNS-01 (acme.sh + LE)
   import <dominio> <crt.pem> <key.pem> instala un certificado propio (manual, sin Let's Encrypt)
   renew                                fuerza la renovación de todos y recarga nginx
   list                                 muestra certificados, caducidad y server blocks

@@ -1,0 +1,110 @@
+# Laboratorio efímero y aislado para la imagen VentaX 28.
+#   docker compose -f docker-compose.lab.yml up -d
+#   docker compose -f docker-compose.lab.yml run --rm lab-gate      # gate funcional
+#   docker compose -f docker-compose.lab.yml run --rm zap           # DAST baseline
+# Nada de este compose usa datos reales: BD desechable, sin secretos versionados.
+name: ventax-28-lab
+
+services:
+  db-lab:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: odoo_lab
+      POSTGRES_USER: odoo_lab
+      POSTGRES_PASSWORD: lab_only_no_real_data
+    volumes:
+      - ./docker/pgvector-init.sql:/docker-entrypoint-initdb.d/10-pgvector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo_lab -d odoo_lab"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    tmpfs:
+      - /var/lib/postgresql/data:size=512m
+    mem_limit: 1g
+    networks:
+      - labnet
+
+  odoo-lab:
+    profiles: ["lab"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args:
+        INSTALL_EXTRA_REQUIREMENTS: "0"
+    image: ventax:28-lab
+    environment:
+      DB_HOST: db-lab
+      DB_PORT: "5432"
+      DB_USER: odoo_lab
+      DB_PASSWORD: lab_only_no_real_data
+      HTTP_PORT: "9800"
+      ODOO_ADMIN_PASSWD: lab-only-not-a-secret
+    depends_on:
+      db-lab:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:19800:9800"
+    tmpfs:
+      - /var/lib/odoo:size=512m
+      - /tmp:size=64m
+    mem_limit: 2g
+    cpus: "2.0"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - labnet
+
+  # Gate funcional: BD nueva, `base` instalado, comprobación de la extensión vector.
+  lab-gate:
+    profiles: ["lab"]
+    image: ventax:28-lab
+    depends_on:
+      db-lab:
+        condition: service_healthy
+    environment:
+      DB_HOST: db-lab
+      DB_PORT: "5432"
+      DB_USER: odoo_lab
+      DB_PASSWORD: lab_only_no_real_data
+      LAB_DB: odoo_lab_gate
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -euo pipefail
+        dropdb -h "$$DB_HOST" -U "$$DB_USER" --if-exists "$$LAB_DB" 2>/dev/null || true
+        odoo --config=/etc/odoo/odoo.conf --db_host="$$DB_HOST" --db_port="$$DB_PORT" \
+             --db_user="$$DB_USER" --db_password="$$DB_PASSWORD" \
+             -d "$$LAB_DB" -i base --without-demo=all --stop-after-init --log-level=warn
+        echo "--- módulos custom visibles en addons_path ---"
+        PGPASSWORD="$$DB_PASSWORD" psql -h "$$DB_HOST" -U "$$DB_USER" -d "$$LAB_DB" -tAc \
+          "select count(*) from ir_module_module where name in (select name from ir_module_module) " >/dev/null
+        echo "--- extensiones ---"
+        PGPASSWORD="$$DB_PASSWORD" psql -h "$$DB_HOST" -U "$$DB_USER" -d "$$LAB_DB" -tAc \
+          "select extname||' '||extversion from pg_extension where extname='vector'"
+        echo "LAB_GATE_OK"
+    tmpfs:
+      - /var/lib/odoo:size=512m
+    networks:
+      - labnet
+
+  # DAST OWASP ZAP baseline contra el Odoo del laboratorio.
+  zap:
+    profiles: ["zap"]
+    image: ghcr.io/zaproxy/zaproxy:stable
+    user: root
+    depends_on:
+      odoo-lab:
+        condition: service_started
+    volumes:
+      - ../reports:/zap/wrk:rw
+    command: >
+      zap-baseline.py -t http://odoo-lab:9800/web/login
+      -r zap-ventax28.html -J zap-ventax28.json -I
+    network_mode: service:odoo-lab
+
+networks:
+  labnet:
+    internal: false

@@ -1,17 +1,21 @@
-# Stack de referencia para la imagen ghcr.io/joserond0n/ventax:28 (Odoo 18.0 CE).
-# Secretos SOLO por entorno: cp docker/.env.example docker/.env
+# Stack VentaX 28 — imagen propia Odoo 18.0 CE + PostgreSQL 16 + pgvector.
+# Secretos SOLO por entorno: cp docker/.env.example docker/.env && chmod 600 docker/.env
+#   DB_PASSWORD=$(openssl rand -hex 32)
 name: ventax-28
 
 services:
   db:
-    image: postgres:15
+    # PostgreSQL 16 con pgvector (los módulos llm_* requieren la extensión `vector`).
+    image: pgvector/pgvector:pg16
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${DB_NAME:-odoo}
       POSTGRES_USER: ${DB_USER:-odoo}
       POSTGRES_PASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
+      POSTGRES_INITDB_ARGS: "--data-checksums"
     volumes:
       - db-data:/var/lib/postgresql/data
+      - ./pgvector-init.sql:/docker-entrypoint-initdb.d/10-pgvector.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-odoo} -d ${DB_NAME:-odoo}"]
       interval: 10s
@@ -21,47 +25,51 @@ services:
     security_opt:
       - no-new-privileges:true
     networks:
-      - dbnet
+      - dbnet   # servicio de datos: NO se publica ningún puerto
 
   odoo:
     build:
       context: ..
       dockerfile: docker/Dockerfile
       args:
-        ODOO_SERIES: "18.0"
+        PYTHON_TAG: "3.12-slim-bookworm"
         INSTALL_EXTRA_REQUIREMENTS: "${INSTALL_EXTRA_REQUIREMENTS:-1}"
-    image: ${IMAGE_REF:-ghcr.io/joserond0n/ventax:28}
+    image: ${IMAGE_REF:-ventax:28}
     restart: unless-stopped
     depends_on:
       db:
         condition: service_healthy
     environment:
-      # Nombres que consume el entrypoint de la imagen oficial.
-      HOST: db
-      PORT: "5432"
-      USER: ${DB_USER:-odoo}
-      PASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
-      # Nombres que consume libpq/wait-for-psql.py y que Odoo 19 lee de forma nativa.
-      PGHOST: db
-      PGPORT: "5432"
-      PGUSER: ${DB_USER:-odoo}
-      PGPASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_USER: ${DB_USER:-odoo}
+      DB_PASSWORD: ${DB_PASSWORD:?falta DB_PASSWORD en docker/.env}
+      # Contraseña maestra (admin_passwd) del .conf: se renderiza desde entorno.
+      ODOO_ADMIN_PASSWD: ${ODOO_ADMIN_PASSWD:?falta ODOO_ADMIN_PASSWD en docker/.env}
+      # Puerto del .conf; el healthcheck y el mapeo de puertos lo respetan.
+      HTTP_PORT: ${HTTP_PORT:-9800}
     ports:
-      - "127.0.0.1:${HTTP_PORT:-8069}:8069"
+      # Aplicación: publicada en 0.0.0.0 para no atarla a la IP de la VM (política de exposición).
+      - "${HTTP_BIND:-0.0.0.0}:${HTTP_PORT:-9800}:${HTTP_PORT:-9800}"
+      # gevent/websocket (el .conf usa 8078).
+      - "${HTTP_BIND:-0.0.0.0}:${GEVENT_PORT:-8078}:${GEVENT_PORT:-8078}"
     volumes:
       - odoo-data:/var/lib/odoo
-    mem_limit: 2g
+    # workers=4 + limit_memory_hard=2,5 GB del .conf: 4 GB de techo real (ver docs/adr/0002).
+    mem_limit: 4g
     cpus: "2.0"
     cap_drop:
       - ALL
     security_opt:
       - no-new-privileges:true
-    # read_only no es viable: Odoo escribe filestore y sesiones (ver docs/BUILD.md).
+    # read_only no es viable: Odoo escribe filestore y sesiones en /var/lib/odoo.
+    tmpfs:
+      - /tmp:size=64m,mode=1777
     healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8069/web/health >/dev/null || exit 1"]
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:${HTTP_PORT:-9800}/web/health >/dev/null || exit 1"]
       interval: 30s
       timeout: 5s
-      start_period: 90s
+      start_period: 120s
       retries: 5
     networks:
       - dbnet

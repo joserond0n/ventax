@@ -8,3 +8,7 @@ node_modules/
 *.tgz
 *.log
 .env
+
+# Claves del contenedor mini-VPS: nunca se versionan
+docker/minivps/keys/*
+!docker/minivps/keys/README.md

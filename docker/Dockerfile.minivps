@@ -1,0 +1,50 @@
+# syntax=docker/dockerfile:1.7
+# ═══════════════════════════════════════════════════════════════════════════════
+# VARIANTE "mini-VPS" de VentaX 28 — EXPERIMENTAL / NO PRODUCCIÓN
+#
+# Añade a la imagen ya verificada (ghcr.io/joserond0n/ventax:28) lo que convierte el
+# contenedor en un servidor manejable:
+#   · sshd  (acceso remoto, solo clave pública)
+#   · ufw   (firewall interno del contenedor, requiere NET_ADMIN)
+#   · nginx (80/443, TLS, cabeceras de seguridad, proxy a Odoo 9800 y websocket 8078)
+#   · supervisor como init (arranca los tres + Odoo y los reinicia si mueren)
+#
+# COSTE DE SEGURIDAD, declarado: necesita cap_add [NET_ADMIN, NET_RAW], corre el
+# supervisord como root y publica el 22. La imagen de producción NO lleva nada de esto.
+#   docker build -f docker/Dockerfile.minivps -t ventax:28-minivps .
+# ═══════════════════════════════════════════════════════════════════════════════
+ARG BASE=ghcr.io/joserond0n/ventax:28
+FROM ${BASE}
+
+USER root
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      openssh-server \
+      nginx \
+      supervisor \
+      ufw iptables nftables iproute2 \
+      openssl \
+      procps less curl ca-certificates \
+    && rm -rf /var/lib/apt/lists/* \
+    && mkdir -p /run/sshd /etc/ssh/authorized_keys /etc/nginx/tls /var/log/supervisor \
+    && rm -f /etc/nginx/sites-enabled/default \
+    && ssh-keygen -A
+
+# sshd: solo clave pública, sin root con contraseña, claves en /etc/ssh/authorized_keys/<usuario>
+COPY docker/minivps/sshd_config /etc/ssh/sshd_config.d/10-minivps.conf
+COPY docker/minivps/nginx.conf /etc/nginx/nginx.conf
+COPY docker/minivps/supervisord.conf /etc/supervisor/conf.d/minivps.conf
+COPY docker/minivps/entrypoint.sh /usr/local/bin/entrypoint-minivps.sh
+COPY docker/minivps/ufw-setup.sh /usr/local/bin/ufw-setup.sh
+
+RUN chmod 0755 /usr/local/bin/entrypoint-minivps.sh /usr/local/bin/ufw-setup.sh \
+ && chmod 0600 /etc/ssh/sshd_config.d/10-minivps.conf
+
+EXPOSE 22 80 443 9800 8078
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=120s --retries=5 \
+  CMD curl -fsS "http://127.0.0.1:${HTTP_PORT:-9800}/web/health" >/dev/null || exit 1
+
+ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/entrypoint-minivps.sh"]
+CMD []

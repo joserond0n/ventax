@@ -103,4 +103,8 @@ jobs:
           docker exec vx-systemd-ci /bin/sh -c 'test -x /root/.acme.sh/acme.sh && /root/.acme.sh/acme.sh --version | head -1; /root/.acme.sh/acme.sh --info 2>/dev/null | grep -i "DEFAULT_CA\|CA" | head -2'
           echo "--- cron instalado por acme-setup ---"
           docker exec vx-systemd-ci crontab -l | grep -c "acme.sh" || true
+          echo "--- webmin ---"
+          docker exec vx-systemd-ci systemctl is-enabled webmin
+          docker exec vx-systemd-ci systemctl is-active webmin || true
+          docker exec vx-systemd-ci curl -kfsS -o /dev/null -w "webmin https 10000 -> %{http_code}\n" https://127.0.0.1:10000/ || true
           docker rm -f vx-systemd-ci >/dev/null

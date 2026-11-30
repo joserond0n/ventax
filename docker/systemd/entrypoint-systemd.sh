@@ -61,7 +61,9 @@ if [ "${UFW_ENABLE:-1}" = "1" ]; then
   ufw allow 22/tcp  >/dev/null 2>&1
   ufw allow 80/tcp  >/dev/null 2>&1
   ufw allow 443/tcp >/dev/null 2>&1
-  ufw --force enable >/dev/null 2>&1 && log "ufw activo (22/80/443)" \
+  # Webmin: panel de administración. Si no se publica, conviene cerrarlo aquí también.
+  [ "${WEBMIN_ENABLE:-1}" = "1" ] && ufw allow "${WEBMIN_PORT:-10000}/tcp" >/dev/null 2>&1
+  ufw --force enable >/dev/null 2>&1 && log "ufw activo (22/80/443 y ${WEBMIN_PORT:-10000} si Webmin)" \
     || log "AVISO: ufw no se pudo activar (¿falta NET_ADMIN?)"
 else
   log "ufw desactivado por UFW_ENABLE=0"

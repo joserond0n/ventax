@@ -41,6 +41,10 @@ docker exec "$NAME" /bin/bash -c '
   grep -i "DEFAULT_ACME_SERVER" /root/.acme.sh/account.conf || true
   echo "--- cron de acme ---"
   crontab -l | grep -c "acme.sh" || true
+  echo "--- webmin ---"
+  systemctl is-enabled webmin
+  systemctl is-active webmin || true
+  curl -kfsS -o /dev/null -w "webmin https 10000 -> %{http_code}\n" https://127.0.0.1:10000/ || true
 ' || RC=1
 
 echo

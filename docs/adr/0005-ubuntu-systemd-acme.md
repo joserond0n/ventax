@@ -50,6 +50,33 @@ Es el precio exacto de tener `systemctl` dentro de un contenedor, no una elecci�
    - `existing`: montar certificados propios en `/etc/nginx/tls/`.
    Si la emisión falla, el arranque **no se rompe**: se cae a autofirmado y se registra el motivo.
 
+## Webmin (panel de administración)
+
+Instalado con el script oficial del propietario (`webmin-setup-repo.sh -f` + `apt install webmin`)
+durante el **build**, con el puerto **10000 publicado** (`0.0.0.0:10000`) y abierto en el `ufw` interno.
+
+Detalle técnico medido: el postinst **no crea unidad de systemd** cuando se instala sin systemd
+activo (solo deja `/etc/init.d/webmin`), así que la imagen aporta `docker/systemd/webmin.service`
+(`Type=forking`, `PIDFile=/var/webmin/miniserv.pid`, `ExecStart=/etc/init.d/webmin start`) y la
+habilita con un symlink en `multi-user.target.wants`.
+
+`webmin.service` arranca `miniserv.pl` (root) y autentica contra `/etc/shadow`, así que el acceso es
+**root + `ROOT_PASSWORD`**. Verificado: `session_login.cgi` → **302** y sesión autenticada con
+`<title>Webmin</title>`, «Ubuntu Linux» y «Webmin version».
+
+### Riesgo declarado (el más alto de todo el proyecto)
+
+1. **Webmin en un contenedor `privileged` equivale a root sobre el host**: el contenedor comparte
+   kernel y accede a `/sys`, dispositivos y cgroups del hipervisor. Un fallo en Webmin (histórico de
+   CVE críticos, p. ej. CVE-2019-15107 en `password_change.cgi`) no se queda dentro del contenedor.
+2. **Panel + contraseña en `0.0.0.0:10000`**: fuerza bruta y superficie de administración expuesta.
+3. Mitigaciones recomendadas, ninguna aplicada aún por decisión del propietario:
+   `WEBMIN_BIND=127.0.0.1` y túnel SSH; `ufw` limitando el origen a la LAN; `fail2ban`;
+   actualizar Webmin con cada release; y no usarlo como vía de administración del host.
+
+El puerto **10000 estaba libre** en el laboratorio (medido). Si vuelve Webmin/Virtualmin al host,
+habrá conflicto y hay que cambiar `WEBMIN_PORT`.
+
 ## ARM
 
 `QEMU` + `buildx` ya están en el workflow (`platforms: linux/amd64,linux/arm64`). Consecuencia real:

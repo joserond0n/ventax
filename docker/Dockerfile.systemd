@@ -89,6 +89,18 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       postgresql-client wkhtmltopdf fonts-dejavu-core fonts-liberation \
     && rm -rf /var/lib/apt/lists/*
 
+# ── Webmin (panel de administración) ─────────────────────────────────────────
+# Repo oficial de Webmin + paquete. En el build NO hay systemd activo, así que el postinst
+# no crea la unidad: se aporta docker/systemd/webmin.service y se habilita aquí.
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
+ && curl -sSL -o /tmp/webmin-setup-repo.sh \
+      https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh \
+ && sh /tmp/webmin-setup-repo.sh -f >/tmp/webmin-repo.log 2>&1 \
+ && apt-get install -y --no-install-recommends webmin >/tmp/webmin-install.log 2>&1 \
+ && test -x /usr/bin/webmin \
+ && rm -f /tmp/webmin-setup-repo.sh /tmp/webmin-repo.log /tmp/webmin-install.log \
+ && rm -rf /var/lib/apt/lists/*
+
 # Zona horaria del propietario, fijada en el build (equivalente a timedatectl set-timezone).
 RUN ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && echo "$TZ" > /etc/timezone
 
@@ -102,6 +114,7 @@ COPY --chown=root:root docker/odoo.conf /etc/odoo/odoo.conf
 COPY --chown=root:root docker/entrypoint.sh /usr/local/bin/entrypoint.sh
 COPY --chown=root:root docker/systemd/entrypoint-systemd.sh /usr/local/bin/entrypoint-systemd.sh
 COPY --chown=root:root docker/systemd/odoo.service /etc/systemd/system/odoo.service
+COPY --chown=root:root docker/systemd/webmin.service /etc/systemd/system/webmin.service
 COPY --chown=root:root docker/systemd/acme-setup.sh /usr/local/bin/acme-setup.sh
 COPY --chown=root:root docker/systemd/certs.sh /usr/local/bin/certs.sh
 COPY --chown=root:root docker/minivps/nginx.conf /etc/nginx/nginx.conf
@@ -123,7 +136,8 @@ RUN printf '#!/bin/sh\nexec python3 /opt/odoo/odoo-bin "$@"\n' > /usr/local/bin/
  && systemctl mask --now systemd-logind.service getty@.service console-getty.service \
       systemd-udevd.service systemd-udev-trigger.service systemd-modules-load.service \
       systemd-journald-audit.socket >/dev/null 2>&1 || true \
- && systemctl enable odoo.service nginx.service ssh.service cron.service >/dev/null 2>&1 || true
+ && { systemctl enable odoo.service nginx.service ssh.service cron.service webmin.service >/dev/null 2>&1 || true; } \
+ && ln -sf /etc/systemd/system/webmin.service /etc/systemd/system/multi-user.target.wants/webmin.service
 
 EXPOSE 22 80 443 9800 8078
 

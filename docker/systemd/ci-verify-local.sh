@@ -45,6 +45,11 @@ docker exec "$NAME" /bin/bash -c '
   systemctl is-enabled webmin
   systemctl is-active webmin || true
   curl -kfsS -o /dev/null -w "webmin https 10000 -> %{http_code}\n" https://127.0.0.1:10000/ || true
+  echo "--- fail2ban ---"
+  systemctl is-active fail2ban || true
+  fail2ban-client status | tail -2 || true
+  fail2ban-client status sshd | grep -E "Currently|Total" || true
+  fail2ban-client status webmin-auth | grep -E "Currently|Total" || true
 ' || RC=1
 
 echo

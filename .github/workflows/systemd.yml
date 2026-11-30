@@ -107,4 +107,9 @@ jobs:
           docker exec vx-systemd-ci systemctl is-enabled webmin
           docker exec vx-systemd-ci systemctl is-active webmin || true
           docker exec vx-systemd-ci curl -kfsS -o /dev/null -w "webmin https 10000 -> %{http_code}\n" https://127.0.0.1:10000/ || true
+          echo "--- fail2ban ---"
+          docker exec vx-systemd-ci systemctl is-active fail2ban || true
+          docker exec vx-systemd-ci fail2ban-client status | tail -2 || true
+          docker exec vx-systemd-ci fail2ban-client status sshd | grep -E "Currently|Total" || true
+          docker exec vx-systemd-ci fail2ban-client status webmin-auth | grep -E "Currently|Total" || true
           docker rm -f vx-systemd-ci >/dev/null

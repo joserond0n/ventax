@@ -44,7 +44,7 @@ services:
       db-lab:
         condition: service_healthy
     ports:
-      - "127.0.0.1:19800:9800"
+      - "${LAB_BIND:-0.0.0.0}:${LAB_HTTP_PORT:-19800}:9800"
     tmpfs:
       - /var/lib/odoo:size=512m
       - /tmp:size=64m

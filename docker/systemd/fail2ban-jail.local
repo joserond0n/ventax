@@ -1,0 +1,31 @@
+# jail.local — fail2ban para VentaX 28 (variante Ubuntu + systemd)
+# Bloqueo tras MÁS DE 5 intentos fallidos (maxretry = 5 dentro de findtime).
+# Puertos protegidos con contraseña activa: 22 (sshd, publicado en 9809) y 10000 (Webmin).
+
+[DEFAULT]
+bantime  = 3600
+findtime = 600
+maxretry = 5
+# Nunca se banea el propio contenedor ni localhost.
+ignoreip = 127.0.0.1/8 ::1
+# Ubuntu 24.04 no trae auth.log: sshd se lee del journal de systemd.
+backend = systemd
+
+[sshd]
+enabled  = true
+port     = 22
+maxretry = 5
+bantime  = 3600
+# Nota: el puerto publicado (9809) se traduce al 22 dentro del contenedor; fail2ban
+# actúa sobre el tráfico que entra al netns, así que el puerto interno es el correcto.
+backend  = systemd
+
+[webmin-auth]
+enabled  = true
+port     = 10000
+filter   = webmin-401
+logpath  = /var/webmin/miniserv.log
+backend  = auto
+maxretry = 5
+bantime  = 3600
+# Webmin responde 401 en /session_login.cgi con credenciales incorrectas (medido).

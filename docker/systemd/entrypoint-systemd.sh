@@ -69,6 +69,10 @@ else
   log "ufw desactivado por UFW_ENABLE=0"
 fi
 
+# ── 6b) Log de Webmin presente antes de fail2ban ───────────────────────────
+# Sin el fichero, fail2ban aborta con "Have not found any log file for webmin-auth jail" (medido).
+mkdir -p /var/webmin && touch /var/webmin/miniserv.log && chmod 0640 /var/webmin/miniserv.log
+
 # ── 7) systemd como PID 1 ───────────────────────────────────────────────────
 log "cediendo PID 1 a systemd…"
 exec /sbin/init

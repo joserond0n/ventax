@@ -84,8 +84,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       python3 python3-venv \
       libpq5 libxml2 libxslt1.1 libjpeg-turbo8 libpng16-16t64 libtiff6 libfreetype6 \
       libopenjp2-7 libsasl2-2 libldap2 libssl3t64 libmagic1t64 zlib1g libevent-2.1-7t64 \
-      curl ca-certificates socat cron logrotate tzdata \
-      openssh-server nginx ufw iptables iproute2 procps less \
+      curl ca-certificates socat cron logrotate tzdata fail2ban python3-systemd \
+      openssh-server nginx ufw iptables nftables iproute2 procps less \
       postgresql-client wkhtmltopdf fonts-dejavu-core fonts-liberation \
     && rm -rf /var/lib/apt/lists/*
 
@@ -117,6 +117,8 @@ COPY --chown=root:root docker/systemd/odoo.service /etc/systemd/system/odoo.serv
 COPY --chown=root:root docker/systemd/webmin.service /etc/systemd/system/webmin.service
 COPY --chown=root:root docker/systemd/acme-setup.sh /usr/local/bin/acme-setup.sh
 COPY --chown=root:root docker/systemd/certs.sh /usr/local/bin/certs.sh
+COPY --chown=root:root docker/systemd/fail2ban-jail.local /etc/fail2ban/jail.local
+COPY --chown=root:root docker/systemd/fail2ban-webmin-401.conf /etc/fail2ban/filter.d/webmin-401.conf
 COPY --chown=root:root docker/minivps/nginx.conf /etc/nginx/nginx.conf
 COPY --chown=root:root docker/minivps/sshd_config /etc/ssh/sshd_config.d/10-ventax.conf
 
@@ -136,7 +138,18 @@ RUN printf '#!/bin/sh\nexec python3 /opt/odoo/odoo-bin "$@"\n' > /usr/local/bin/
  && systemctl mask --now systemd-logind.service getty@.service console-getty.service \
       systemd-udevd.service systemd-udev-trigger.service systemd-modules-load.service \
       systemd-journald-audit.socket >/dev/null 2>&1 || true \
- && { systemctl enable odoo.service nginx.service ssh.service cron.service webmin.service >/dev/null 2>&1 || true; } \
+ # fail2ban usa la acción `nftables` por defecto en Ubuntu 24.04: sin el binario, el ban se
+ # registra pero NO se aplica (medido: "nft: not found" y la conexión seguía entrando).
+ && test -x /usr/sbin/nft \
+ && mkdir -p /var/run/fail2ban /var/webmin \
+ && touch /var/webmin/miniserv.log \
+ # Validación offline: `fail2ban-client -t` NO puede pasar en el build porque la jaula sshd usa el
+ # journal de systemd (no existe aún). Se valida el filtro de Webmin con una línea de log real.
+ && printf '172.21.0.1 - - [30/Nov/2026:12:53:22 -0400] "POST /session_login.cgi HTTP/1.1" 401 6163\n' > /tmp/f2b-sample.log \
+ && fail2ban-regex /tmp/f2b-sample.log /etc/fail2ban/filter.d/webmin-401.conf > /tmp/f2b-regex.out 2>&1 \
+ && grep -q "1 matched" /tmp/f2b-regex.out \
+ && rm -f /tmp/f2b-sample.log /tmp/f2b-regex.out \
+ && { systemctl enable fail2ban.service odoo.service nginx.service ssh.service cron.service webmin.service >/dev/null 2>&1 || true; } \
  && ln -sf /etc/systemd/system/webmin.service /etc/systemd/system/multi-user.target.wants/webmin.service
 
 EXPOSE 22 80 443 9800 8078

@@ -31,19 +31,35 @@ cp ../ventax28-server/config/odoo.conf.template /etc/odoo/odoo.conf   # exportar
 
 Detalle y límites: `docs/SNAPSHOT.md`.
 
-## Imagen Docker
+## Imagen Docker (100% propia)
 
-Rama **`28`** del repositorio `ventax` (serie Odoo 18.0 CE). Imagen: `ghcr.io/joserond0n/ventax:28`.
+Rama **`28`**. La imagen **no usa ninguna imagen de Odoo**: se construye en dos etapas sobre
+`python:3.12-slim-bookworm` y lleva el árbol del despliegue completo (core `odoo/`, `addons/` y
+`addons_custom/`), con los módulos propios por delante de los oficiales del mismo nombre.
+Base de datos: **PostgreSQL 16 + pgvector** (`pgvector/pgvector:pg16`).
 
 ```bash
 git clone -b 28 https://github.com/joserond0n/ventax.git ventax-28
 cd ventax-28
-docker build -f docker/Dockerfile -t ghcr.io/joserond0n/ventax:28 .
-cp docker/.env.example docker/.env && echo "DB_PASSWORD=$(openssl rand -hex 32)" >> docker/.env
-docker compose -f docker/docker-compose.yml up -d
+cp docker/.env.example docker/.env && chmod 600 docker/.env   # DB_PASSWORD y ODOO_ADMIN_PASSWD
+docker compose -f docker/docker-compose.yml up -d --build
+
+# primer arranque (BD vacía). dbfilter = ^%h ⇒ el nombre de la BD es el Host con el que se entra:
+docker compose -f docker/docker-compose.yml run --rm odoo \
+  -d localhost -i base --without-demo=all --stop-after-init
+curl -fsS -H 'Host: localhost' http://127.0.0.1:9800/web/login >/dev/null && echo OK
 ```
 
-Detalle y límites: `docs/BUILD.md`.
+| Dato | Valor |
+|---|---|
+| http | **9800** (`http_port` del `.conf`) |
+| gevent / websocket | **8078** |
+| PostgreSQL | 16.16 + pgvector 0.8.7, sin puertos publicados |
+| workers / límites | 4 procesos · `limit_memory_hard` 2,5 GiB · contenedor 4 GiB |
+| `dbfilter` | `^%h` (modo reseller: el host elige la base de datos) |
+| credenciales | `DB_PASSWORD` y `ODOO_ADMIN_PASSWD` por entorno (`docker/.env`, ignorado por git) |
+
+Detalle, ADRs y límites: `docs/BUILD.md`, `docs/adr/`, `docs/lab/LAST_TEST_REPORT.md`.
 
 ## Ramas de este repositorio
 

@@ -1,10 +1,11 @@
 # sshd — variante mini-VPS de VentaX 28
-# Solo clave pública. Sin contraseñas, sin root interactivo, sin reenvío de agentes.
+# Acceso directo como root (decisión del propietario), sin contraseñas por defecto:
+# la entrada es SIEMPRE con clave pública. Para habilitar contraseña de root hay que
+# arrancar con SSH_ALLOW_PASSWORD=1 y ROOT_PASSWORD=<valor>; el entrypoint genera
+# /etc/ssh/sshd_config.d/05-runtime.conf, que sshd evalúa ANTES que este fichero.
 Port 22
-PermitRootLogin prohibit-password
+PermitRootLogin yes
 PubkeyAuthentication yes
-PasswordAuthentication no
-KbdInteractiveAuthentication no
 PermitEmptyPasswords no
 UsePAM no
 X11Forwarding no
@@ -16,5 +17,4 @@ LoginGraceTime 30
 ClientAliveInterval 300
 ClientAliveCountMax 2
 AuthorizedKeysFile /etc/ssh/authorized_keys/%u
-# Se permite root porque es un entorno de laboratorio con clave; para producción,
-# usar un usuario con sudo y PermitRootLogin no.
+PrintMotd no

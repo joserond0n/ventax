@@ -15,6 +15,15 @@ Un solo contenedor con tres programas supervisados: `sshd`, `nginx` (proxy a Odo
 Publicación: **2222→22**, **80→80**, **443→443**. Odoo (9800) y el websocket (8078) **no se
 publican**: solo se alcanzan desde dentro del contenedor y la red de compose.
 
+**SSH root directo (`PermitRootLogin yes`) por decisión del propietario**, con entrada por clave
+pública. La contraseña NO se abre por defecto: `PasswordAuthentication` queda en `no` y solo pasa a
+`yes` si se arranca con `SSH_ALLOW_PASSWORD=1` **y** `ROOT_PASSWORD`, en cuyo caso el entrypoint
+ejecuta `chpasswd`. El entrypoint escribe esa decisión en `/etc/ssh/sshd_config.d/05-runtime.conf`,
+que sshd evalúa **antes** que `10-minivps.conf` (sshd usa el primer valor que encuentra).
+
+Imagen publicada aparte como **`ghcr.io/joserond0n/ventax:28-minivps`** (workflow `minivps`),
+construida `FROM ghcr.io/joserond0n/ventax:28` — nunca reconstruye la de producción.
+
 ## Coste de seguridad asumido (excepción registrada)
 
 | Control de la imagen de producción | En esta variante |
@@ -40,6 +49,9 @@ publican**: solo se alcanzan desde dentro del contenedor y la red de compose.
 | Instalar paquete por SSH | `apt-get install htop` → `htop 3.2.2` en `/usr/bin/htop` (1 fichero en la capa del contenedor) |
 | Reinicio del contenedor | los 3 programas vuelven solos, ufw reactivado, HTTPS **200** |
 | Consumo | Odoo **308 MB**/4 GiB · PostgreSQL **63 MB**/1 GiB · CPU ~0 % |
+| `sshd -T` con la configuración por defecto | `permitrootlogin yes` · `passwordauthentication no` · `pubkeyauthentication yes` · `authorizedkeysfile /etc/ssh/authorized_keys/%u` |
+| Entrada como root con clave | `root` · `total_control_ok` |
+| Con `SSH_ALLOW_PASSWORD=1` + `ROOT_PASSWORD` | `passwordauthentication yes` y log `SSH con contraseña ACTIVADO` (probado en contenedor desechable) |
 
 ## Qué controla y qué NO controla el `ufw` interno
 

@@ -16,7 +16,7 @@ on:
         required: false
         default: "0"
   push:
-    branches: ["feat/minivps-ubuntu-systemd"]
+    branches: ["28", "feat/minivps-ubuntu-systemd"]
     paths:
       - "docker/Dockerfile.systemd"
       - "docker/systemd/**"

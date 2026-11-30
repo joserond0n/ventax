@@ -6,7 +6,7 @@ name: minivps
 on:
   workflow_dispatch:
   push:
-    branches: ["feat/minivps-ssh"]
+    branches: ["28", "feat/minivps-ssh"]
     paths:
       - "docker/Dockerfile.minivps"
       - "docker/minivps/**"

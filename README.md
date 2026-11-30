@@ -58,6 +58,21 @@ curl -fsS -H 'Host: localhost' http://127.0.0.1:9800/web/login >/dev/null && ech
 | workers / límites | 4 procesos · `limit_memory_hard` 2,5 GiB · contenedor 4 GiB |
 | `dbfilter` | `^%h` (modo reseller: el host elige la base de datos) |
 | credenciales | `DB_PASSWORD` y `ODOO_ADMIN_PASSWD` por entorno (`docker/.env`, ignorado por git) |
+| imagen publicada | `ghcr.io/joserond0n/ventax:28` (GHCR, cuenta `joserond0n`) |
+
+### Usar la imagen ya publicada (sin construir)
+
+Cada push a `28` publica la imagen en GHCR con dos etiquetas: `28` y `28-<sha>`.
+
+```bash
+git clone -b 28 https://github.com/joserond0n/ventax.git ventax-28 && cd ventax-28
+cp docker/.env.example docker/.env && chmod 600 docker/.env   # DB_PASSWORD y ODOO_ADMIN_PASSWD
+docker compose -f docker/docker-compose.yml pull              # baja ghcr.io/joserond0n/ventax:28
+docker compose -f docker/docker-compose.yml up -d --no-build  # NO construye: usa la publicada
+```
+
+Para construir en tu máquina en vez de bajarla: `IMAGE_REF=ventax:28` en `docker/.env` y
+`docker compose -f docker/docker-compose.yml up -d --build`.
 
 Detalle, ADRs y límites: `docs/BUILD.md`, `docs/adr/`, `docs/lab/LAST_TEST_REPORT.md`.
 

@@ -15,7 +15,11 @@ docker build -f docker/Dockerfile -t ventax:28 .
 # imagen mínima (sin stack de IA): arranca Odoo y sirve para laboratorio
 docker build -f docker/Dockerfile --build-arg INSTALL_EXTRA_REQUIREMENTS=0 -t ventax:28-min .
 
-# subir a un registro
+# usar la imagen publicada en GHCR (no requiere construir ni clonar el árbol completo)
+docker compose -f docker/docker-compose.yml pull
+docker compose -f docker/docker-compose.yml up -d --no-build
+
+# publicar una construcción local en tu propio registro
 docker tag ventax:28 ghcr.io/joserond0n/ventax:28 && docker push ghcr.io/joserond0n/ventax:28
 ```
 

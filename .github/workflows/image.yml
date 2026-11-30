@@ -58,8 +58,9 @@ jobs:
         with:
           context: .
           file: docker/Dockerfile
-          # En PR se construye y verifica, pero no se publica en GHCR.
+          # En PR se construye y verifica en local; en push se publica en GHCR.
           push: ${{ github.event_name != 'pull_request' }}
+          load: ${{ github.event_name == 'pull_request' }}
           platforms: ${{ github.event.inputs.platforms || 'linux/amd64' }}
           build-args: |
             PYTHON_TAG=3.12-slim-bookworm
@@ -75,6 +76,8 @@ jobs:
         run: |
           set -euo pipefail
           IMG=ghcr.io/joserond0n/ventax:28-${{ github.sha }}
+          # En PR la imagen vive en el daemon local (load); en push hay que traerla del registro.
+          docker image inspect "$IMG" >/dev/null 2>&1 || docker pull "$IMG"
           docker run --rm --entrypoint /bin/sh "$IMG" -c '
             test "$(id -u)" = "999" || { echo "FALLA: no corre como odoo (999)"; exit 1; }
             test -d /opt/odoo/odoo/addons/base || { echo "FALLA: falta odoo/addons/base"; exit 1; }
